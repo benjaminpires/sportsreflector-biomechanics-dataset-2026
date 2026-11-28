@@ -1,0 +1,1501 @@
+trial_id,session_id,recorded_at,sport,movement,skill_level,form_score,main_mistake
+sr_c627b274,ses_adebadc9,2026-06-01T15:03:26Z,Gym - Bodyweight,Strict Pull-Up,Beginner,54.0,Kipping legs for chin clearance
+sr_f353be78,ses_dc7a85a8,2026-06-01T19:35:42Z,Golf,Driver Swing,Intermediate,76.2,None
+sr_427a66ba,ses_dc7a85a8,2026-06-01T19:37:18Z,Golf,Driver Swing,Intermediate,75.7,Early extension through impact
+sr_7a9f7032,ses_863bff3c,2026-06-02T10:04:32Z,Soccer,Inside-Foot Pass,Intermediate,68.4,Ankle not locked at impact
+sr_35439b12,ses_863bff3c,2026-06-02T10:06:16Z,Soccer,Inside-Foot Pass,Intermediate,67.1,Plant foot misaligned from target
+sr_603dccd7,ses_ca8f22a5,2026-06-02T13:07:51Z,Golf,Bunker Shot,Beginner,76.2,Steep digging entry angle
+sr_d920ae41,ses_72c12b8c,2026-06-02T13:27:20Z,Running,Hill Drive,Beginner,61.6,Shortened arm swing cadence
+sr_168d2d8e,ses_f5ca3d73,2026-06-02T22:50:16Z,MMA,Sprawl Defense,Intermediate,84.0,None
+sr_633c92e0,ses_f5ca3d73,2026-06-02T23:00:39Z,MMA,Sprawl Defense,Intermediate,82.5,None
+sr_53b6faf0,ses_f5ca3d73,2026-06-02T23:04:48Z,MMA,Sprawl Defense,Intermediate,87.4,Slow hip drop on level change
+sr_83fb2682,ses_f5ca3d73,2026-06-02T23:13:44Z,MMA,Sprawl Defense,Intermediate,96.4,None
+sr_f3a68a4c,ses_1f1d5d91,2026-06-03T08:00:13Z,Tennis,Two-Handed Backhand,Beginner,48.6,Shortened follow-through across shoulder
+sr_835ee5b0,ses_1f1d5d91,2026-06-03T08:06:35Z,Tennis,Two-Handed Backhand,Beginner,45.0,Shortened follow-through across shoulder
+sr_3685b5b2,ses_1f1d5d91,2026-06-03T08:17:27Z,Tennis,Two-Handed Backhand,Beginner,49.5,Dominant arm overpowering stroke
+sr_2b935512,ses_1f1d5d91,2026-06-03T08:19:02Z,Tennis,Two-Handed Backhand,Beginner,47.9,Dominant arm overpowering stroke
+sr_206d453c,ses_3aa5a4dd,2026-06-03T21:49:31Z,Pickleball,Underhand Serve,Advanced,81.1,Static weight on back foot
+sr_ecdb1865,ses_e5320dcf,2026-06-04T08:52:59Z,Golf,Driver Swing,Intermediate,62.6,Loss of spine angle
+sr_e2050042,ses_f9879152,2026-06-04T13:23:08Z,Tennis,First Serve,Beginner,61.0,Foot fault weight drift
+sr_14b577e9,ses_f9879152,2026-06-04T13:32:19Z,Tennis,First Serve,Beginner,62.1,Foot fault weight drift
+sr_3b8e27e2,ses_24a8e315,2026-06-04T15:34:52Z,Basketball,Crossover Dribble,Intermediate,68.9,Wide slow hand-transfer arc
+sr_60fda731,ses_24a8e315,2026-06-04T15:36:41Z,Basketball,Crossover Dribble,Intermediate,64.5,Wide slow hand-transfer arc
+sr_eea2785e,ses_dc52cfbb,2026-06-04T18:08:00Z,MMA,Cage Wall-Walk,Beginner,59.0,Hips drifting away from fence
+sr_e294200c,ses_dc52cfbb,2026-06-04T18:09:47Z,MMA,Cage Wall-Walk,Beginner,53.7,Hips drifting away from fence
+sr_5c300fb0,ses_39901c1c,2026-06-05T22:55:33Z,Baseball,Overhand Pitch,Intermediate,61.5,Shortened arm deceleration path
+sr_a732e251,ses_39901c1c,2026-06-05T23:01:54Z,Baseball,Overhand Pitch,Intermediate,55.4,Early trunk rotation
+sr_a7ff0550,ses_39901c1c,2026-06-05T23:05:17Z,Baseball,Overhand Pitch,Intermediate,60.9,Early trunk rotation
+sr_4a016f11,ses_e4ee1d12,2026-06-06T17:23:10Z,Gym - Free Weights,Barbell Back Squat,Intermediate,67.7,Knee valgus out of the hole
+sr_2ba29973,ses_e4ee1d12,2026-06-06T17:32:00Z,Gym - Free Weights,Barbell Overhead Press,Intermediate,72.5,Bar path looping forward around chin
+sr_897b7a6f,ses_65a94baf,2026-06-06T20:34:50Z,Volleyball,Forearm Pass,Beginner,78.0,Swinging arms upward at contact
+sr_d1a4c256,ses_65a94baf,2026-06-06T20:42:27Z,Volleyball,Forearm Pass,Beginner,77.0,None
+sr_f4267aaa,ses_168b3f86,2026-06-06T20:58:50Z,Baseball,Overhand Pitch,Beginner,62.9,Shortened arm deceleration path
+sr_78ebf1d4,ses_168b3f86,2026-06-06T21:07:45Z,Baseball,Overhand Pitch,Beginner,63.5,Early trunk rotation
+sr_e5d2206c,ses_2b667ac7,2026-06-07T06:57:55Z,Gym - Machines,Leg Press,Beginner,46.3,Lower back lifting off pad at bottom
+sr_2d4cf628,ses_0ade6d02,2026-06-07T11:37:24Z,MMA,Guard Pass,,63.9,Leaving elbow space for frames
+sr_3ecbfae3,ses_2f357fa2,2026-06-07T14:51:37Z,Soccer,Instep Shot,Intermediate,83.0,Shortened follow-through
+sr_0282ac03,ses_cd0b5824,2026-06-07T18:51:41Z,Muay Thai,Roundhouse Kick,Beginner,67.4,Standing foot not pivoting open
+sr_01d3fbcf,ses_cd0b5824,2026-06-07T18:58:09Z,Muay Thai,Roundhouse Kick,Beginner,67.6,Standing foot not pivoting open
+sr_27a8eb9f,ses_88e94c05,2026-06-08T12:02:44Z,Cricket,Cover Drive,Intermediate,92.8,None
+sr_5783b061,ses_dd8b5b08,2026-06-08T12:59:04Z,Soccer,Instep Shot,Intermediate,74.4,Plant foot too far behind ball
+sr_369661dc,ses_dd8b5b08,2026-06-08T13:04:45Z,Soccer,Instep Shot,Intermediate,80.0,None
+sr_e4fe7715,ses_dd8b5b08,2026-06-08T13:08:05Z,Soccer,Instep Shot,Intermediate,79.6,None
+sr_3a4e21fc,ses_bca3318d,2026-06-08T19:53:51Z,Baseball,Batting Swing,Beginner,47.5,Casting hands away from body
+sr_a1e6529d,ses_f02d286b,2026-06-08T22:27:11Z,Golf,Bunker Shot,Intermediate,80.0,Weight stuck on trail foot
+sr_415af8cf,ses_f02d286b,2026-06-08T22:30:54Z,Golf,Bunker Shot,Intermediate,79.9,Weight stuck on trail foot
+sr_9dd832dc,ses_5154a63b,2026-06-08T22:52:12Z,MMA,Jab-Cross Combo,Intermediate,73.0,Telegraphing cross with rear shoulder
+sr_d153cd74,ses_5154a63b,2026-06-08T23:01:06Z,MMA,Jab-Cross Combo,Intermediate,76.7,None
+sr_caf634eb,ses_03efca37,2026-06-09T00:46:42Z,Pickleball,Third-Shot Drop,Intermediate,53.7,Contact point too far behind body
+sr_612eb9f6,ses_e78df8d1,2026-06-09T00:57:58Z,Soccer,Inside-Foot Pass,Advanced,85.2,Plant foot misaligned from target
+sr_26031f40,ses_e78df8d1,2026-06-09T01:08:19Z,Soccer,Inside-Foot Pass,Advanced,86.6,None
+sr_2999b618,ses_e78df8d1,2026-06-09T01:16:34Z,Soccer,Inside-Foot Pass,Advanced,87.5,None
+sr_24e4f342,ses_c3d9343d,2026-06-09T15:23:02Z,Pickleball,Kitchen Dink,,54.8,Standing upright instead of knee bend
+sr_e8e2fbab,ses_c3d9343d,2026-06-09T15:28:55Z,Pickleball,Kitchen Dink,,50.6,Standing upright instead of knee bend
+sr_83c6a4e6,ses_c3d9343d,2026-06-09T15:37:29Z,Pickleball,Kitchen Dink,,47.0,Standing upright instead of knee bend
+sr_1bb22400,ses_6336d012,2026-06-09T17:11:34Z,Tennis,First Serve,Advanced,83.0,Low ball toss height
+sr_fa1f8627,ses_6336d012,2026-06-09T17:21:07Z,Tennis,First Serve,Advanced,81.7,Low ball toss height
+sr_aef328ca,ses_1e052e2f,2026-06-09T22:28:21Z,Muay Thai,Roundhouse Kick,Beginner,69.8,Standing foot not pivoting open
+sr_b9f875f5,ses_1e052e2f,2026-06-09T22:39:13Z,Muay Thai,Roundhouse Kick,Beginner,79.4,Dropping opposite guard hand
+sr_712ff199,ses_176bbf2f,2026-06-09T22:51:06Z,Soccer,Instep Shot,Advanced,88.1,Leaning backward on strike
+sr_80f7350a,ses_c1e29420,2026-06-10T01:39:12Z,Gym - Bodyweight,Push-Up,Beginner,40.3,Hips sagging below torso line
+sr_a1d0288a,ses_2b2f16b2,2026-06-10T22:30:48Z,Running,Hill Drive,Beginner,66.1,Hinging at waist instead of ankles
+sr_2dcfd2f2,ses_e69d9511,2026-06-11T00:38:40Z,Tennis,Split-Step Volley,Intermediate,84.9,None
+sr_dc6c8dac,ses_33e2e143,2026-06-11T02:46:50Z,Gym - Bodyweight,Strict Pull-Up,Beginner,50.8,Shortened bottom lockout
+sr_3d93ee15,ses_33e2e143,2026-06-11T02:54:03Z,Gym - Bodyweight,Strict Pull-Up,Beginner,50.4,Kipping legs for chin clearance
+sr_e04d453f,ses_f6ef4050,2026-06-11T02:55:25Z,Hyrox,Burpee Broad Jump,,56.0,Excessive pause on floor
+sr_848e6225,ses_f6ef4050,2026-06-11T03:00:12Z,Hyrox,Burpee Broad Jump,,56.4,Asymmetric landing knee alignment
+sr_d835b522,ses_82e6dcdc,2026-06-11T03:43:19Z,Hyrox,Sled Push,Beginner,70.7,Locked straight elbows absorbing shock
+sr_ae7ae257,ses_82e6dcdc,2026-06-11T03:45:11Z,Hyrox,Sled Push,Beginner,68.2,Locked straight elbows absorbing shock
+sr_103833e1,ses_82e6dcdc,2026-06-11T03:54:57Z,Hyrox,Sled Push,Beginner,62.5,None
+sr_c70ec317,ses_7555242b,2026-06-11T10:27:52Z,Running,Hill Drive,Beginner,53.6,Hinging at waist instead of ankles
+sr_0ba82e1c,ses_6e49c9bb,2026-06-11T21:45:17Z,Lacrosse,Cradle and Dodge,Beginner,50.6,Stick exposed on weak side
+sr_d676668d,ses_6e49c9bb,2026-06-11T21:53:12Z,Lacrosse,Overhand Shot,Beginner,52.5,Hands too close to body
+sr_f639ecc3,ses_6e49c9bb,2026-06-11T21:57:57Z,Lacrosse,Cradle and Dodge,Beginner,54.8,Stick exposed on weak side
+sr_cbf47ccb,ses_6e49c9bb,2026-06-11T22:00:54Z,Lacrosse,Cradle and Dodge,Beginner,61.2,High upright stance on plant
+sr_a028db85,ses_78bfb02a,2026-06-11T22:50:58Z,MMA,Double-Leg Takedown,Intermediate,65.2,Head positioned down instead of up
+sr_c8aa32b2,ses_78bfb02a,2026-06-11T22:53:27Z,MMA,Jab-Cross Combo,Intermediate,65.5,Narrow linear stance
+sr_ffe1b1fb,ses_78bfb02a,2026-06-11T22:58:41Z,MMA,Double-Leg Takedown,Intermediate,72.3,Head positioned down instead of up
+sr_534998df,ses_78bfb02a,2026-06-11T23:03:13Z,MMA,Double-Leg Takedown,Intermediate,72.0,Head positioned down instead of up
+sr_d0c1bc61,ses_7533923e,2026-06-12T00:31:11Z,Boxing,Slip and Counter,Intermediate,64.7,Bending at waist instead of knees
+sr_37d80746,ses_19cf9d89,2026-06-12T04:09:02Z,MMA,Double-Leg Takedown,Beginner,55.0,Reaching with arms before level change
+sr_bbe730b6,ses_19cf9d89,2026-06-12T04:18:42Z,MMA,Double-Leg Takedown,Beginner,53.2,Reaching with arms before level change
+sr_7d5edc15,ses_19cf9d89,2026-06-12T04:25:47Z,MMA,Double-Leg Takedown,Beginner,58.5,Reaching with arms before level change
+sr_86de61c3,ses_1afd005d,2026-06-12T12:25:24Z,Soccer,Defensive Jockey,Intermediate,71.2,Lunging prematurely on feint
+sr_cd22b90e,ses_1afd005d,2026-06-12T12:33:28Z,Soccer,Defensive Jockey,Intermediate,69.9,Lunging prematurely on feint
+sr_1ef2328f,ses_ca897858,2026-06-12T22:23:14Z,MMA,Sprawl Defense,Intermediate,73.3,Feet flat instead of shoelaces down
+sr_d107c0c8,ses_2fc0de6c,2026-06-13T07:46:07Z,Golf,Pitch Shot,Beginner,76.7,Excessive wrist flip
+sr_fb457bec,ses_70c45bdf,2026-06-13T15:42:52Z,Basketball,Crossover Dribble,Intermediate,76.0,High upright chest posture
+sr_a4ec6ddb,ses_a7e9cf1d,2026-06-13T16:03:01Z,Running,100m Sprint Start,Intermediate,74.2,Incomplete triple extension
+sr_4eca1756,ses_deaba585,2026-06-13T17:19:22Z,Soccer,Instep Shot,Beginner,54.8,None
+sr_b72780aa,ses_e92f1392,2026-06-13T18:00:40Z,Swimming,Freestyle Stroke,Beginner,54.3,Head lifting too high to breathe
+sr_f47a9cc5,ses_e92f1392,2026-06-13T18:11:01Z,Swimming,Freestyle Stroke,Beginner,62.4,Head lifting too high to breathe
+sr_cd817148,ses_e92f1392,2026-06-13T18:13:23Z,Swimming,Freestyle Stroke,Beginner,73.0,Head lifting too high to breathe
+sr_ee37c094,ses_6fa4e4ea,2026-06-13T20:36:50Z,Golf,7-Iron Approach,Beginner,66.5,Over-the-top downswing path
+sr_f833879a,ses_6fa4e4ea,2026-06-13T20:42:04Z,Golf,7-Iron Approach,Beginner,70.5,Over-the-top downswing path
+sr_db2dcc99,ses_10b5e833,2026-06-14T02:26:00Z,Baseball,Overhand Pitch,Advanced,91.3,None
+sr_6185aff3,ses_10b5e833,2026-06-14T02:31:37Z,Baseball,Overhand Pitch,Advanced,95.0,None
+sr_c7327387,ses_10b5e833,2026-06-14T02:34:50Z,Baseball,Overhand Pitch,Advanced,92.8,None
+sr_ce073785,ses_cf41b60e,2026-06-14T16:45:12Z,Tennis,Forehand Topspin,Beginner,51.6,Late hip rotation
+sr_ce273fdf,ses_cf41b60e,2026-06-14T16:50:58Z,Tennis,Forehand Topspin,Beginner,56.1,Arm-only swing without torso coil
+sr_ae56a275,ses_f32eb126,2026-06-14T17:41:14Z,Tennis,Two-Handed Backhand,Beginner,60.5,Open stance on contact
+sr_b0ac16ef,ses_f32eb126,2026-06-14T17:48:54Z,Tennis,Two-Handed Backhand,Beginner,59.9,Open stance on contact
+sr_654c0e73,ses_f32eb126,2026-06-14T17:57:53Z,Tennis,Two-Handed Backhand,Beginner,56.0,Dominant arm overpowering stroke
+sr_9d9f6f83,ses_0e68696a,2026-06-14T18:19:22Z,Pickleball,Kitchen Dink,Beginner,63.6,Reaching with arm instead of footwork
+sr_f002da9e,ses_0e68696a,2026-06-14T18:29:33Z,Pickleball,Kitchen Dink,Beginner,68.7,Reaching with arm instead of footwork
+sr_eb88dfc4,ses_14d63287,2026-06-14T18:36:51Z,Running,Distance Stride,Intermediate,74.6,Heel striking ahead of center of mass
+sr_e49107f0,ses_4bc3f179,2026-06-14T19:53:49Z,Basketball,Free Throw,Beginner,73.5,Incomplete wrist follow-through
+sr_257a10f9,ses_4bc3f179,2026-06-14T19:58:23Z,Basketball,Free Throw,Beginner,69.4,Incomplete wrist follow-through
+sr_751fbca4,ses_f682be35,2026-06-15T01:28:52Z,Golf,Driver Swing,Beginner,63.6,Early extension through impact
+sr_b26882c2,ses_0642135d,2026-06-15T03:02:51Z,Pickleball,Underhand Serve,Intermediate,66.9,Static weight on back foot
+sr_7421ed04,ses_54f85044,2026-06-15T07:25:14Z,Boxing,Lead Hook,Intermediate,76.0,No lead-foot pivot on rotation
+sr_8842ce07,ses_54f85044,2026-06-15T07:29:15Z,Boxing,Lead Hook,Intermediate,79.4,None
+sr_f1fc0dcb,ses_a6043d54,2026-06-15T22:09:38Z,Tennis,First Serve,Intermediate,69.5,Low ball toss height
+sr_38032ddb,ses_a6043d54,2026-06-15T22:12:47Z,Tennis,First Serve,Intermediate,72.6,Low ball toss height
+sr_c68930ac,ses_c54850c0,2026-06-16T05:59:54Z,Soccer,Inside-Foot Pass,Beginner,56.2,Ankle not locked at impact
+sr_6bd7327c,ses_c54850c0,2026-06-16T06:06:59Z,Soccer,Inside-Foot Pass,Beginner,59.5,Stiff hips limiting pace
+sr_c1b6b08f,ses_c54850c0,2026-06-16T06:12:05Z,Soccer,Inside-Foot Pass,Beginner,60.3,Ankle not locked at impact
+sr_288fd653,ses_e21581d7,2026-06-16T12:31:55Z,Soccer,Corner Kick,Intermediate,73.1,Approach angle too straight
+sr_fb69a092,ses_e21581d7,2026-06-16T12:35:33Z,Soccer,Corner Kick,Intermediate,77.5,Plant foot slipping past ball
+sr_75fbc157,ses_e21581d7,2026-06-16T12:43:27Z,Soccer,Corner Kick,Intermediate,81.0,Plant foot slipping past ball
+sr_9c73f7d9,ses_e21581d7,2026-06-16T12:53:31Z,Soccer,Corner Kick,Intermediate,78.6,Plant foot slipping past ball
+sr_d3f6befa,ses_e21581d7,2026-06-16T13:03:04Z,Soccer,Corner Kick,Intermediate,76.5,Plant foot slipping past ball
+sr_7bd3cc0e,ses_7437078d,2026-06-16T19:47:59Z,Skateboarding,Kickflip,Advanced,86.8,None
+sr_af913a5a,ses_7d8f9464,2026-06-17T16:20:21Z,Running,100m Sprint Start,Beginner,44.4,Popping torso upright too early
+sr_93c39e06,ses_9bfe0d0e,2026-06-17T16:40:00Z,Cycling,Seated Climb Cadence,Intermediate,87.0,None
+sr_7dcbcaed,ses_346b45c8,2026-06-17T19:11:32Z,Snowboarding,Ollie Takeoff,Beginner,67.0,Jumping with both feet simultaneously
+sr_c286000e,ses_17e97c55,2026-06-17T23:05:30Z,Tennis,Two-Handed Backhand,Intermediate,78.0,Open stance on contact
+sr_2640c098,ses_3d528204,2026-06-18T10:31:22Z,Swimming,Breaststroke Kick,Intermediate,84.0,Asymmetric ankle dorsiflexion
+sr_143f46d7,ses_3d528204,2026-06-18T10:38:46Z,Swimming,Breaststroke Kick,Intermediate,93.4,Asymmetric ankle dorsiflexion
+sr_4c80f209,ses_28ea9055,2026-06-18T23:10:58Z,Soccer,Inside-Foot Pass,Advanced,73.1,Ankle not locked at impact
+sr_2167ec09,ses_28ea9055,2026-06-18T23:21:13Z,Soccer,Inside-Foot Pass,Advanced,66.5,Ankle not locked at impact
+sr_05a01566,ses_f07801c7,2026-06-19T07:13:09Z,Basketball,Jump Shot,Advanced,94.7,None
+sr_8c875707,ses_f07801c7,2026-06-19T07:18:06Z,Basketball,Jump Shot,Advanced,98.5,None
+sr_5bfd033b,ses_1cba8e32,2026-06-19T15:29:52Z,Swimming,Breaststroke Kick,Intermediate,72.7,Knees dropping too wide on recovery
+sr_56151896,ses_0639e29c,2026-06-19T20:59:10Z,Running,Distance Stride,Beginner,63.2,Heel striking ahead of center of mass
+sr_0dbeade8,ses_0639e29c,2026-06-19T21:04:58Z,Running,Distance Stride,Beginner,64.9,Heel striking ahead of center of mass
+sr_37f68ee8,ses_a20c6543,2026-06-20T12:31:49Z,Basketball,Free Throw,Intermediate,62.6,Incomplete wrist follow-through
+sr_58afa5dd,ses_a20c6543,2026-06-20T12:40:23Z,Basketball,Free Throw,Intermediate,63.0,Incomplete wrist follow-through
+sr_a7536295,ses_a20c6543,2026-06-20T12:43:02Z,Basketball,Free Throw,Intermediate,67.9,Incomplete wrist follow-through
+sr_447b59d5,ses_ad9afbcb,2026-06-20T14:48:21Z,Basketball,Crossover Dribble,Advanced,93.3,None
+sr_c1822f82,ses_ad9afbcb,2026-06-20T14:56:19Z,Basketball,Free Throw,Advanced,91.0,None
+sr_65353118,ses_ad9afbcb,2026-06-20T15:04:27Z,Basketball,Crossover Dribble,Advanced,88.6,Wide slow hand-transfer arc
+sr_4f48fa0a,ses_ad9afbcb,2026-06-20T15:07:15Z,Basketball,Jump Shot,Advanced,95.8,None
+sr_de2a9c46,ses_ad9afbcb,2026-06-20T15:14:15Z,Basketball,Crossover Dribble,Advanced,92.0,High upright chest posture
+sr_ca750c48,ses_b672e8bc,2026-06-20T15:33:11Z,Baseball,Overhand Pitch,Intermediate,86.4,Early trunk rotation
+sr_0aa3b14a,ses_10116af7,2026-06-20T15:56:34Z,Golf,Driver Swing,Advanced,88.9,None
+sr_c68a823b,ses_c66e7f12,2026-06-20T15:58:16Z,Golf,7-Iron Approach,Beginner,53.0,Over-the-top downswing path
+sr_5b03c555,ses_c66e7f12,2026-06-20T16:06:09Z,Golf,7-Iron Approach,Beginner,45.0,Early wrist release (casting)
+sr_7b2d86e7,ses_db7947ee,2026-06-20T19:40:46Z,Swimming,Breaststroke Kick,Intermediate,30.5,Partial camera frame occlusion
+sr_b0c09fca,ses_db7947ee,2026-06-20T19:51:45Z,Swimming,Breaststroke Kick,Intermediate,86.2,None
+sr_66558a44,ses_183017f2,2026-06-21T06:22:42Z,Golf,Bunker Shot,Beginner,66.4,Steep digging entry angle
+sr_c9b532de,ses_183017f2,2026-06-21T06:27:35Z,Golf,Bunker Shot,Beginner,68.7,Decelerating through sand
+sr_e4ff6f53,ses_183017f2,2026-06-21T06:33:31Z,Golf,Bunker Shot,Beginner,62.9,Steep digging entry angle
+sr_44a033ff,ses_281cf499,2026-06-21T10:05:49Z,Muay Thai,Teep Push Kick,Intermediate,77.4,Low knee chamber
+sr_64f50d77,ses_751878c6,2026-06-21T10:35:31Z,Cycling,Aero Tuck Posture,Beginner,63.5,Hips rocking laterally on saddle
+sr_33a23a7e,ses_1099075e,2026-06-21T15:12:53Z,Soccer,Instep Shot,Advanced,96.3,None
+sr_10bf1f66,ses_1099075e,2026-06-21T15:16:03Z,Soccer,Instep Shot,Advanced,87.0,None
+sr_cecd32bf,ses_310b77e5,2026-06-21T16:33:07Z,Baseball,Batting Swing,Beginner,67.2,Lunging front shoulder ahead of hips
+sr_d295a337,ses_310b77e5,2026-06-21T16:39:06Z,Baseball,Batting Swing,Beginner,69.6,Back elbow dropping into slot early
+sr_27e5e6f8,ses_c0ee844c,2026-06-21T16:55:48Z,Baseball,Batting Swing,Advanced,90.5,None
+sr_85e4ef1d,ses_c0ee844c,2026-06-21T17:01:56Z,Baseball,Batting Swing,Advanced,91.0,None
+sr_dde92e87,ses_6a9f4b51,2026-06-21T17:59:43Z,Cricket,Pull Shot,Beginner,72.5,Weight drifting onto back heel
+sr_4fa3d838,ses_6a9f4b51,2026-06-21T18:01:43Z,Cricket,Pull Shot,Beginner,69.0,Weight drifting onto back heel
+sr_7b816437,ses_6a9f4b51,2026-06-21T18:10:58Z,Cricket,Pull Shot,Beginner,76.5,None
+sr_402d39df,ses_f441d6ae,2026-06-21T19:04:13Z,Hockey,Wrist Shot,Beginner,51.9,Incomplete weight transfer
+sr_26121de9,ses_f441d6ae,2026-06-21T19:13:17Z,Hockey,Wrist Shot,Beginner,57.5,Incomplete weight transfer
+sr_70d54b33,ses_f441d6ae,2026-06-21T19:20:30Z,Hockey,Wrist Shot,Beginner,58.4,Incomplete weight transfer
+sr_48b34484,ses_f441d6ae,2026-06-21T19:26:21Z,Hockey,Wrist Shot,Beginner,54.0,Incomplete weight transfer
+sr_9446b8e5,ses_1a829936,2026-06-22T15:08:47Z,Soccer,First-Touch Control,Beginner,54.0,Stiff receiving foot bounce
+sr_56374781,ses_1a829936,2026-06-22T15:14:39Z,Soccer,First-Touch Control,Beginner,63.1,Stiff receiving foot bounce
+sr_625c929d,ses_1a829936,2026-06-22T15:19:36Z,Soccer,First-Touch Control,Beginner,60.8,Body closed off from field view
+sr_2994adce,ses_1a829936,2026-06-22T15:28:40Z,Soccer,First-Touch Control,Beginner,60.4,Body closed off from field view
+sr_7edee99c,ses_bbc84892,2026-06-22T19:36:59Z,Soccer,Corner Kick,Beginner,60.0,Approach angle too straight
+sr_036ab9ff,ses_bbc84892,2026-06-22T19:43:09Z,Soccer,Corner Kick,Beginner,63.0,Insufficient hip wrap on whip
+sr_1fb2e2cc,ses_bbc84892,2026-06-22T19:50:34Z,Soccer,Corner Kick,Beginner,62.3,Insufficient hip wrap on whip
+sr_69ce6d51,ses_bbc84892,2026-06-22T19:55:38Z,Soccer,Corner Kick,Beginner,64.6,Approach angle too straight
+sr_0231f9e2,ses_17d7ce75,2026-06-22T22:25:39Z,Tennis,First Serve,Beginner,66.0,Low ball toss height
+sr_2c577dd2,ses_dfe1ab57,2026-06-23T09:11:49Z,Soccer,Defensive Jockey,Intermediate,81.0,Center of gravity too high
+sr_4b884518,ses_dfe1ab57,2026-06-23T09:18:35Z,Soccer,Defensive Jockey,Intermediate,83.6,Center of gravity too high
+sr_839fb7c7,ses_44ee995f,2026-06-23T12:56:42Z,Football,Quarterback Throw,Intermediate,76.1,Front shoulder flying open early
+sr_0d9fcba2,ses_8e82e798,2026-06-23T13:54:50Z,Swimming,Freestyle Stroke,Beginner,70.7,None
+sr_dc46e1f3,ses_8e82e798,2026-06-23T13:59:19Z,Swimming,Freestyle Stroke,Beginner,64.8,Crossing centerline on hand entry
+sr_3067045f,ses_7f284b74,2026-06-23T18:57:45Z,Soccer,Instep Shot,Intermediate,78.0,Leaning backward on strike
+sr_7c9909d5,ses_593fd1d1,2026-06-24T08:24:21Z,Soccer,Instep Shot,Beginner,71.0,Shortened follow-through
+sr_bd3bcd2f,ses_f130d62c,2026-06-24T09:35:26Z,Soccer,Instep Shot,Intermediate,85.1,None
+sr_10da13f2,ses_f130d62c,2026-06-24T09:41:59Z,Soccer,Instep Shot,Intermediate,83.3,None
+sr_313fb016,ses_91332be8,2026-06-24T13:14:31Z,Pilates,Reformer Footwork,Intermediate,90.3,None
+sr_f8813369,ses_4afb3f6f,2026-06-24T15:11:11Z,Pickleball,Third-Shot Drop,Beginner,64.0,Contact point too far behind body
+sr_ef3dde04,ses_4afb3f6f,2026-06-24T15:18:08Z,Pickleball,Third-Shot Drop,Beginner,63.0,Hitting while moving forward
+sr_6690a311,ses_fad0b01c,2026-06-24T20:17:49Z,Swimming,Flip Turn Push-Off,Beginner,42.9,Tucking too far from wall
+sr_d0d00b03,ses_fad0b01c,2026-06-24T20:21:47Z,Swimming,Freestyle Stroke,Beginner,50.8,Dropped elbow during catch phase
+sr_849367bb,ses_fad0b01c,2026-06-24T20:23:49Z,Swimming,Flip Turn Push-Off,Beginner,52.5,Tucking too far from wall
+sr_a6ba3c18,ses_f27ec435,2026-06-25T12:39:15Z,Football,Route Break,Beginner,44.0,Rounding break instead of sharp plant
+sr_6e151a1c,ses_35118e40,2026-06-25T19:31:30Z,Soccer,First-Touch Control,Advanced,92.9,None
+sr_8e103596,ses_1efd6237,2026-06-25T21:32:25Z,Golf,Driver Swing,Advanced,81.3,Over-the-top downswing path
+sr_78743506,ses_26791944,2026-06-25T22:07:08Z,Gym - Free Weights,Conventional Deadlift,Advanced,92.9,Lumbar flexion off the floor
+sr_14621c94,ses_6907d724,2026-06-26T07:28:17Z,Golf,Driver Swing,Intermediate,68.6,Early extension through impact
+sr_efcdb896,ses_6907d724,2026-06-26T07:30:20Z,Golf,Driver Swing,Intermediate,68.6,Early extension through impact
+sr_498caf61,ses_f8e687b9,2026-06-27T16:31:00Z,MMA,Double-Leg Takedown,Intermediate,76.1,Head positioned down instead of up
+sr_36f4f9f5,ses_28dcc433,2026-06-27T18:19:05Z,Golf,7-Iron Approach,,58.9,Over-the-top downswing path
+sr_8f895cda,ses_28dcc433,2026-06-27T18:25:39Z,Golf,7-Iron Approach,,67.1,Early wrist release (casting)
+sr_092c2199,ses_74888b93,2026-06-28T09:11:45Z,Table Tennis,Pendulum Serve,Beginner,47.6,Inconsistent toss verticality
+sr_948c8736,ses_83155604,2026-06-28T11:31:14Z,Golf,7-Iron Approach,Advanced,84.9,Over-the-top downswing path
+sr_47aeaad7,ses_1c7fdb98,2026-06-28T14:12:33Z,Basketball,Crossover Dribble,Advanced,79.3,None
+sr_58badc17,ses_1c7fdb98,2026-06-28T14:15:12Z,Basketball,Crossover Dribble,Advanced,77.5,Eyes locked down on ball
+sr_40c2bedc,ses_3cada35e,2026-06-28T15:18:46Z,MMA,Guard Pass,Beginner,61.8,Posture broken forward too low
+sr_fa29d16a,ses_dbd19b48,2026-06-28T19:29:15Z,Basketball,Free Throw,Advanced,87.0,Incomplete wrist follow-through
+sr_a59d65ae,ses_82787b7a,2026-06-29T00:20:57Z,Golf,Driver Swing,Beginner,46.5,Early extension through impact
+sr_5fe59824,ses_11f55fa4,2026-06-29T16:47:02Z,Golf,Pitch Shot,Advanced,78.7,Decelerating through impact zone
+sr_f4d2d24d,ses_11f55fa4,2026-06-29T16:52:24Z,Golf,Putting Stroke,Advanced,75.7,Wrist breakdown at impact
+sr_04949d3d,ses_11f55fa4,2026-06-29T16:57:19Z,Golf,Pitch Shot,Advanced,83.5,Decelerating through impact zone
+sr_0dc4536a,ses_11f55fa4,2026-06-29T16:58:51Z,Golf,Pitch Shot,Advanced,89.2,Decelerating through impact zone
+sr_ecb035ed,ses_c7275cc8,2026-06-29T17:06:34Z,Table Tennis,Forehand Loop,Beginner,46.2,Standing upright without knee load
+sr_6c0c589f,ses_a8fec570,2026-06-29T17:40:33Z,Running,Distance Stride,Advanced,30.1,Excessive vertical oscillation
+sr_51f571e8,ses_34f5fc48,2026-06-29T19:22:24Z,Lacrosse,Cradle and Dodge,Intermediate,84.5,Telegraphing split dodge
+sr_74d886c3,ses_34f5fc48,2026-06-29T19:26:33Z,Lacrosse,Cradle and Dodge,Intermediate,81.2,Stick exposed on weak side
+sr_014241b7,ses_34f5fc48,2026-06-29T19:31:07Z,Lacrosse,Cradle and Dodge,Intermediate,83.9,Stick exposed on weak side
+sr_7b8f1808,ses_5fdf8339,2026-06-29T21:13:30Z,Pickleball,Kitchen Dink,Beginner,52.8,Standing upright instead of knee bend
+sr_9e3263c0,ses_5fdf8339,2026-06-29T21:24:00Z,Pickleball,Kitchen Dink,Beginner,48.2,Popping paddle face open at impact
+sr_b59f923e,ses_5fdf8339,2026-06-29T21:28:30Z,Pickleball,Forehand Drive,Beginner,47.3,Late paddle preparation
+sr_d4f58aa9,ses_cce6bea2,2026-06-29T22:54:34Z,Soccer,Instep Shot,Beginner,58.3,Leaning backward on strike
+sr_e894546c,ses_cce6bea2,2026-06-29T22:56:13Z,Soccer,Instep Shot,Beginner,54.0,Plant foot too far behind ball
+sr_7c5e5949,ses_4c684d2d,2026-06-30T10:28:16Z,Muay Thai,Horizontal Elbow,Intermediate,63.5,Opposite guard dropping during strike
+sr_268f4101,ses_4c684d2d,2026-06-30T10:30:31Z,Muay Thai,Horizontal Elbow,Intermediate,59.5,Opposite guard dropping during strike
+sr_a5946436,ses_4c684d2d,2026-06-30T10:33:46Z,Muay Thai,Horizontal Elbow,Intermediate,56.1,None
+sr_283957b0,ses_4b363087,2026-06-30T11:00:45Z,Golf,Putting Stroke,Beginner,76.4,Wrist breakdown at impact
+sr_2c8598f1,ses_4b363087,2026-06-30T11:04:45Z,Golf,Putting Stroke,Beginner,74.0,Wrist breakdown at impact
+sr_28728b93,ses_4b363087,2026-06-30T11:10:35Z,Golf,Putting Stroke,Beginner,72.7,Wrist breakdown at impact
+sr_0174e41b,ses_4b363087,2026-06-30T11:14:08Z,Golf,Pitch Shot,Beginner,76.5,None
+sr_6820298e,ses_53b489a7,2026-06-30T18:20:13Z,Golf,7-Iron Approach,Intermediate,76.2,Thin contact posture rise
+sr_a7dcd60a,ses_eeb31785,2026-06-30T20:37:54Z,Pilates,Roll-Up,Beginner,65.7,Rib cage popping open
+sr_f47f2621,ses_eeb31785,2026-06-30T20:42:04Z,Pilates,Roll-Up,Beginner,66.8,Rib cage popping open
+sr_30f8e8c5,ses_eeb31785,2026-06-30T20:47:55Z,Pilates,The Hundred,Beginner,64.5,Lower back arching off mat
+sr_07973994,ses_eeb31785,2026-06-30T20:50:51Z,Pilates,Roll-Up,Beginner,68.0,Rib cage popping open
+sr_a2c2f3ec,ses_eeb31785,2026-06-30T20:57:02Z,Pilates,Roll-Up,Beginner,65.5,Rib cage popping open
+sr_36571378,ses_1e2f4008,2026-06-30T21:53:28Z,Golf,7-Iron Approach,Beginner,57.5,Over-the-top downswing path
+sr_2dea68f5,ses_1e2f4008,2026-06-30T21:57:01Z,Golf,7-Iron Approach,Beginner,58.2,Over-the-top downswing path
+sr_7fe0cf07,ses_6beba049,2026-07-01T01:39:50Z,Tennis,Forehand Topspin,Intermediate,70.4,Late hip rotation
+sr_88361a8a,ses_6beba049,2026-07-01T01:41:46Z,Tennis,Forehand Topspin,Intermediate,73.7,Contact point behind front hip
+sr_a42dedda,ses_6beba049,2026-07-01T01:44:38Z,Tennis,Forehand Topspin,Intermediate,73.7,Arm-only swing without torso coil
+sr_5d76f283,ses_63dc776b,2026-07-01T12:58:41Z,Gym - Free Weights,Flat Bench Press,Intermediate,77.0,None
+sr_0e61f3d6,ses_1c98f38c,2026-07-01T16:45:21Z,Soccer,Inside-Foot Pass,,54.2,Ankle not locked at impact
+sr_c0db4add,ses_56089886,2026-07-01T20:41:30Z,MMA,Jab-Cross Combo,Beginner,61.0,Dropping lead hand after jab
+sr_ee684b25,ses_6f718923,2026-07-02T11:37:07Z,Soccer,First-Touch Control,Beginner,63.2,Body closed off from field view
+sr_3b51e984,ses_989b2063,2026-07-02T12:22:56Z,Running,Distance Stride,Intermediate,77.1,Heel striking ahead of center of mass
+sr_7ccd6d76,ses_27c57b1d,2026-07-02T18:32:14Z,Baseball,Batting Swing,Intermediate,73.3,Back elbow dropping into slot early
+sr_b2d64112,ses_95822002,2026-07-02T23:08:26Z,Golf,Pitch Shot,Beginner,56.3,Decelerating through impact zone
+sr_efe05f4d,ses_95822002,2026-07-02T23:12:51Z,Golf,Pitch Shot,Beginner,50.5,Decelerating through impact zone
+sr_4803d161,ses_512bcc76,2026-07-03T10:47:47Z,Pickleball,Forehand Drive,Beginner,52.0,Late paddle preparation
+sr_8f681db0,ses_512bcc76,2026-07-03T10:57:23Z,Pickleball,Kitchen Dink,Beginner,50.3,Standing upright instead of knee bend
+sr_0065a6d7,ses_512bcc76,2026-07-03T10:58:53Z,Pickleball,Forehand Drive,Beginner,54.9,Late paddle preparation
+sr_4b428fe9,ses_512bcc76,2026-07-03T11:03:38Z,Pickleball,Forehand Drive,Beginner,55.1,Over-swinging past contact zone
+sr_cfd70983,ses_70bb0d4f,2026-07-04T18:48:49Z,Running,Distance Stride,Beginner,55.7,Heel striking ahead of center of mass
+sr_d149fabb,ses_2abcf940,2026-07-05T17:02:41Z,Golf,Bunker Shot,Intermediate,64.6,Weight stuck on trail foot
+sr_f62a96f1,ses_41707ad4,2026-07-05T17:04:00Z,Soccer,First-Touch Control,Intermediate,67.5,Body closed off from field view
+sr_2dbbc7a8,ses_2abcf940,2026-07-05T17:06:28Z,Golf,Bunker Shot,Intermediate,70.5,Weight stuck on trail foot
+sr_ae18a827,ses_41707ad4,2026-07-05T17:08:14Z,Soccer,First-Touch Control,Intermediate,70.0,Stiff receiving foot bounce
+sr_c8df8b24,ses_217dd9f6,2026-07-05T19:48:50Z,Gym - Free Weights,Flat Bench Press,Beginner,63.9,Elbows flaring past 75 degrees
+sr_a18a95f5,ses_d4a56f36,2026-07-05T21:48:35Z,Swimming,Freestyle Stroke,Intermediate,83.9,None
+sr_a80558b2,ses_d4a56f36,2026-07-05T21:58:47Z,Swimming,Freestyle Stroke,Intermediate,85.9,Dropped elbow during catch phase
+sr_8834bd63,ses_eb9c2f1b,2026-07-06T00:59:18Z,Volleyball,Approach Spike,Beginner,74.5,Late arm-swing draw
+sr_13686936,ses_eb9c2f1b,2026-07-06T01:03:47Z,Volleyball,Approach Spike,Beginner,73.4,Low contact point behind head
+sr_e5529825,ses_eb9c2f1b,2026-07-06T01:10:45Z,Volleyball,Approach Spike,Beginner,73.7,Broad-jumping forward into net
+sr_a5af55bb,ses_bef5c530,2026-07-07T00:15:24Z,Swimming,Backstroke Pull,Beginner,56.0,Straight-arm windmilling pull
+sr_457a3a33,ses_834785e9,2026-07-07T11:29:33Z,Golf,Putting Stroke,Beginner,61.0,Wrist breakdown at impact
+sr_484cf9fc,ses_c189c08e,2026-07-07T13:29:28Z,Golf,7-Iron Approach,,73.3,Over-the-top downswing path
+sr_1992ad99,ses_c189c08e,2026-07-07T13:33:59Z,Golf,7-Iron Approach,,68.2,Over-the-top downswing path
+sr_b2bff855,ses_9a7a4c44,2026-07-07T18:25:11Z,Basketball,Crossover Dribble,Advanced,67.5,High upright chest posture
+sr_5aa9cc78,ses_61558deb,2026-07-07T20:01:32Z,Golf,Pitch Shot,Intermediate,80.7,Decelerating through impact zone
+sr_ee1f2905,ses_7e4837b8,2026-07-07T22:27:11Z,Golf,Pitch Shot,Advanced,95.1,None
+sr_ebc871a6,ses_7e4837b8,2026-07-07T22:36:39Z,Golf,Pitch Shot,Advanced,92.8,None
+sr_46f21c53,ses_7e4837b8,2026-07-07T22:44:19Z,Golf,Pitch Shot,Advanced,93.9,None
+sr_0d36d06d,ses_ff11721e,2026-07-08T12:26:10Z,Swimming,Freestyle Stroke,Intermediate,81.0,Crossing centerline on hand entry
+sr_671a20d3,ses_ff11721e,2026-07-08T12:28:35Z,Swimming,Freestyle Stroke,Intermediate,85.0,Crossing centerline on hand entry
+sr_0e8acd69,ses_ff11721e,2026-07-08T12:34:47Z,Swimming,Freestyle Stroke,Intermediate,86.0,None
+sr_32ce537c,ses_7f8d5fbd,2026-07-08T17:10:09Z,Tennis,Forehand Topspin,Advanced,90.0,None
+sr_fa9bd463,ses_7f8d5fbd,2026-07-08T17:19:36Z,Tennis,Forehand Topspin,Advanced,95.0,None
+sr_bbaffbfc,ses_7f8d5fbd,2026-07-08T17:28:19Z,Tennis,Forehand Topspin,Advanced,88.6,Contact point behind front hip
+sr_4df17216,ses_d1a2c235,2026-07-08T23:57:58Z,Basketball,Free Throw,Intermediate,65.8,Incomplete wrist follow-through
+sr_d1bf1d3e,ses_d1a2c235,2026-07-09T00:01:36Z,Basketball,Free Throw,Intermediate,64.4,Inconsistent guide-hand release
+sr_6dfe293c,ses_f674523b,2026-07-09T17:16:33Z,Soccer,Inside-Foot Pass,Beginner,64.1,Ankle not locked at impact
+sr_3d844ac8,ses_fa895be8,2026-07-09T18:08:49Z,Rugby,Place Kick,Intermediate,82.2,Non-kicking foot misaligned
+sr_b3451179,ses_3738543f,2026-07-09T22:45:22Z,Volleyball,Jump Serve,Beginner,78.5,Ball toss drifting behind shoulder
+sr_ae7cfa8a,ses_62ef30cc,2026-07-10T00:48:00Z,Boxing,Rear Uppercut,Intermediate,79.5,Arm-only lift without hip drive
+sr_ea61dc5b,ses_62ef30cc,2026-07-10T00:51:52Z,Boxing,Lead Hook,Intermediate,77.5,Winding up arm before punch
+sr_5e888632,ses_62ef30cc,2026-07-10T00:57:05Z,Boxing,Rear Uppercut,Intermediate,84.5,None
+sr_075f8c93,ses_139a8e6f,2026-07-10T18:41:37Z,Tennis,Two-Handed Backhand,Intermediate,72.4,Shortened follow-through across shoulder
+sr_325cc21a,ses_139a8e6f,2026-07-10T18:44:48Z,Tennis,Two-Handed Backhand,Intermediate,72.7,Open stance on contact
+sr_22c22d55,ses_ace04e4f,2026-07-10T18:51:28Z,Cricket,Pull Shot,Beginner,66.5,None
+sr_e40be38c,ses_139a8e6f,2026-07-10T18:52:15Z,Tennis,Two-Handed Backhand,Intermediate,71.8,Dominant arm overpowering stroke
+sr_13f180fb,ses_ace04e4f,2026-07-10T19:00:08Z,Cricket,Pull Shot,Beginner,61.0,Late swivel on back foot
+sr_f70df7de,ses_ace04e4f,2026-07-10T19:08:04Z,Cricket,Cover Drive,Beginner,63.1,Bottom hand rolling bat face
+sr_1ba3d3c7,ses_3aeb5e96,2026-07-10T21:50:09Z,Muay Thai,Horizontal Elbow,Intermediate,81.5,Opposite guard dropping during strike
+sr_d6abc5f9,ses_f9ed1b16,2026-07-11T11:10:11Z,Tennis,Overhead Smash,Intermediate,79.0,Poor non-dominant arm tracking
+sr_1f4f9eae,ses_ac13efdc,2026-07-11T14:24:29Z,Tennis,Two-Handed Backhand,Beginner,57.6,Dominant arm overpowering stroke
+sr_9e2ae8f0,ses_11ad9a71,2026-07-11T17:20:39Z,Snowboarding,Switch Transition,Beginner,59.3,Trailing arm swinging wide
+sr_7bc663ec,ses_04f10831,2026-07-11T17:25:22Z,Lacrosse,Overhand Shot,Beginner,61.2,Falling backward on release
+sr_b7c11835,ses_04f10831,2026-07-11T17:29:24Z,Lacrosse,Overhand Shot,Beginner,66.3,Falling backward on release
+sr_36bb287d,ses_975e6482,2026-07-11T19:33:28Z,Pickleball,Forehand Drive,Intermediate,70.8,Late paddle preparation
+sr_2ae52c1e,ses_26abdad4,2026-07-11T20:15:26Z,Running,Hill Drive,Advanced,93.9,None
+sr_4e3e5134,ses_26abdad4,2026-07-11T20:17:54Z,Running,Hill Drive,Advanced,90.4,None
+sr_f8c2c6a6,ses_3aae331c,2026-07-11T21:24:51Z,Swimming,Flip Turn Push-Off,Beginner,67.3,Shallow streamline breakout angle
+sr_c0309727,ses_3aae331c,2026-07-11T21:33:50Z,Swimming,Freestyle Stroke,Beginner,64.4,Dropped elbow during catch phase
+sr_aa0c7d8f,ses_9121f15d,2026-07-12T07:50:10Z,Cricket,Fast Bowling Action,Beginner,64.6,Non-bowling arm falling away early
+sr_37778887,ses_18e710b7,2026-07-12T09:19:48Z,Baseball,Ground Ball Field,Intermediate,78.8,Stabbing glove instead of funneling
+sr_ee0de3d4,ses_63c62e60,2026-07-12T19:53:25Z,MMA,Sprawl Defense,Intermediate,79.2,Feet flat instead of shoelaces down
+sr_a9509bc7,ses_63c62e60,2026-07-12T20:03:03Z,MMA,Sprawl Defense,Intermediate,87.5,None
+sr_ba2c5551,ses_63c62e60,2026-07-12T20:11:16Z,MMA,Sprawl Defense,Intermediate,87.0,None
+sr_a892afb5,ses_16082c77,2026-07-13T02:03:33Z,Basketball,Jump Shot,Intermediate,70.6,Shooting elbow flaring outward
+sr_208a5863,ses_7e08e5ab,2026-07-13T12:00:57Z,Tennis,Overhead Smash,Beginner,66.6,Poor non-dominant arm tracking
+sr_5c5e43f2,ses_7e08e5ab,2026-07-13T12:10:30Z,Tennis,Overhead Smash,Beginner,66.5,None
+sr_e0ec7d26,ses_7e08e5ab,2026-07-13T12:16:02Z,Tennis,Overhead Smash,Beginner,70.2,Poor non-dominant arm tracking
+sr_f815acc8,ses_82e8a079,2026-07-13T23:38:15Z,Basketball,Layup Finish,Beginner,64.5,Eyes dropping from backboard target
+sr_4e11eded,ses_82e8a079,2026-07-13T23:44:46Z,Basketball,Jump Shot,Beginner,64.4,Inconsistent guide-hand thumb flick
+sr_41cbf71e,ses_2c5d3d47,2026-07-14T09:48:52Z,Tennis,Forehand Topspin,Advanced,86.9,None
+sr_f65df5fd,ses_8b9f29ae,2026-07-14T22:30:16Z,Pickleball,Forehand Drive,Beginner,63.4,Late paddle preparation
+sr_81b4a80b,ses_bec8028c,2026-07-15T09:32:42Z,Soccer,Instep Shot,Advanced,92.5,None
+sr_52236604,ses_bec8028c,2026-07-15T09:35:19Z,Soccer,Instep Shot,Advanced,95.4,Leaning backward on strike
+sr_d971e23e,ses_cea17ed2,2026-07-15T14:20:40Z,Gym - Free Weights,Conventional Deadlift,Intermediate,34.5,Hips shooting up before bar leaves floor
+sr_66b2788d,ses_11b5d915,2026-07-15T19:47:41Z,MMA,Guard Pass,Beginner,30.8,Partial camera frame occlusion
+sr_37edb33f,ses_11b5d915,2026-07-15T19:58:34Z,MMA,Cage Wall-Walk,Beginner,50.6,Ignoring head-position control
+sr_8fbe8c7e,ses_11b5d915,2026-07-15T20:03:08Z,MMA,Guard Pass,Beginner,52.7,Leaving elbow space for frames
+sr_f83428e0,ses_11b5d915,2026-07-15T20:10:48Z,MMA,Guard Pass,Beginner,54.2,Overcommitting weight past hips
+sr_736a1bbd,ses_b389c504,2026-07-15T21:31:28Z,Running,Distance Stride,,62.4,Heel striking ahead of center of mass
+sr_75aa267c,ses_a39b124f,2026-07-15T21:35:30Z,Golf,Driver Swing,Intermediate,72.0,Over-the-top downswing path
+sr_b4826bc6,ses_a39b124f,2026-07-15T21:37:47Z,Golf,Driver Swing,Intermediate,68.3,Early extension through impact
+sr_8f8320d7,ses_b389c504,2026-07-15T21:38:46Z,Running,Distance Stride,,61.0,Heel striking ahead of center of mass
+sr_75f6eeca,ses_a39b124f,2026-07-15T21:42:44Z,Golf,Driver Swing,Intermediate,71.5,Early extension through impact
+sr_b2dcc667,ses_b389c504,2026-07-15T21:45:58Z,Running,Distance Stride,,61.5,Heel striking ahead of center of mass
+sr_76d06de1,ses_12599c37,2026-07-15T21:47:21Z,Tennis,First Serve,Beginner,55.5,Low ball toss height
+sr_e6bd680c,ses_12599c37,2026-07-15T21:54:33Z,Tennis,First Serve,Beginner,56.9,Foot fault weight drift
+sr_0f029c06,ses_1c5dced2,2026-07-17T19:41:05Z,Basketball,Defensive Slide,Beginner,75.1,Crossing feet on lateral recovery
+sr_176a6460,ses_1c5dced2,2026-07-17T19:44:10Z,Basketball,Free Throw,Beginner,77.3,None
+sr_fdc675bf,ses_1c5dced2,2026-07-17T19:53:14Z,Basketball,Defensive Slide,Beginner,74.6,High center of gravity
+sr_3b89c7ba,ses_bd874ef8,2026-07-17T21:38:32Z,Muay Thai,Horizontal Elbow,Intermediate,71.2,Arm-only swing without hip pivot
+sr_029baf87,ses_bd874ef8,2026-07-17T21:40:47Z,Muay Thai,Horizontal Elbow,Intermediate,68.5,Arm-only swing without hip pivot
+sr_afab64ea,ses_76cf6ec9,2026-07-17T22:02:13Z,Gym - Bodyweight,Forearm Plank,Advanced,90.9,Anterior pelvic tilt under fatigue
+sr_938464cd,ses_bdc85b12,2026-07-18T14:03:02Z,Pickleball,Third-Shot Drop,Beginner,46.9,Hitting while moving forward
+sr_26148482,ses_bdc85b12,2026-07-18T14:11:27Z,Pickleball,Third-Shot Drop,Beginner,48.0,Contact point too far behind body
+sr_92ad6b05,ses_bdc85b12,2026-07-18T14:13:45Z,Pickleball,Third-Shot Drop,Beginner,47.5,Hitting while moving forward
+sr_26c3236c,ses_bdc85b12,2026-07-18T14:17:42Z,Pickleball,Third-Shot Drop,Beginner,50.5,Hitting while moving forward
+sr_e49f0f68,ses_6c358780,2026-07-18T15:12:04Z,Rugby,Place Kick,Beginner,62.5,Non-kicking foot misaligned
+sr_3ed3bfe5,ses_6c358780,2026-07-18T15:20:19Z,Rugby,Place Kick,Beginner,58.8,Non-kicking foot misaligned
+sr_d30e5490,ses_6c358780,2026-07-18T15:28:27Z,Rugby,Place Kick,Beginner,66.4,Non-kicking foot misaligned
+sr_4cbe56cf,ses_59bfba09,2026-07-19T09:10:45Z,Soccer,Instep Shot,Advanced,87.2,None
+sr_88a2157e,ses_641b49bf,2026-07-19T10:04:14Z,Pickleball,Underhand Serve,Beginner,70.8,Shortened follow-through
+sr_5db856d8,ses_641b49bf,2026-07-19T10:09:40Z,Pickleball,Underhand Serve,Beginner,69.0,Inconsistent contact height
+sr_b856ca05,ses_641b49bf,2026-07-19T10:13:49Z,Pickleball,Underhand Serve,Beginner,69.6,Inconsistent contact height
+sr_12873cb7,ses_641b49bf,2026-07-19T10:19:39Z,Pickleball,Underhand Serve,Beginner,69.8,Inconsistent contact height
+sr_8bf282b4,ses_641b49bf,2026-07-19T10:29:48Z,Pickleball,Underhand Serve,Beginner,69.1,Shortened follow-through
+sr_ed443de4,ses_a6e64603,2026-07-19T10:45:10Z,Tennis,Forehand Topspin,Beginner,59.0,Late hip rotation
+sr_0e30335a,ses_a6e64603,2026-07-19T10:52:02Z,Tennis,Forehand Topspin,Beginner,61.0,Late hip rotation
+sr_37b6b457,ses_1705738e,2026-07-19T15:48:26Z,Basketball,Crossover Dribble,Intermediate,67.9,Eyes locked down on ball
+sr_6b2dbe33,ses_1705738e,2026-07-19T15:51:52Z,Basketball,Crossover Dribble,Intermediate,70.2,Eyes locked down on ball
+sr_79ab1589,ses_1705738e,2026-07-19T16:01:39Z,Basketball,Crossover Dribble,Intermediate,69.6,High upright chest posture
+sr_185b8f31,ses_0f55ef3c,2026-07-19T16:22:58Z,Boxing,Jab-Cross Combo,Intermediate,70.3,Dropping lead hand after jab
+sr_5df1e876,ses_0f55ef3c,2026-07-19T16:32:15Z,Boxing,Jab-Cross Combo,Intermediate,69.0,Dropping lead hand after jab
+sr_64d9b4a9,ses_0f55ef3c,2026-07-19T16:37:07Z,Boxing,Jab-Cross Combo,Intermediate,62.0,Dropping lead hand after jab
+sr_e60f2d68,ses_56db0145,2026-07-19T18:57:17Z,Golf,Driver Swing,,62.5,Weight stuck on trail foot
+sr_bd4d1569,ses_56db0145,2026-07-19T19:04:22Z,Golf,Driver Swing,,61.6,Early extension through impact
+sr_c0ac08dc,ses_302bc5f8,2026-07-19T19:19:50Z,Running,100m Sprint Start,Beginner,53.0,Popping torso upright too early
+sr_1c72fa6b,ses_302bc5f8,2026-07-19T19:25:51Z,Running,100m Sprint Start,Beginner,52.4,Popping torso upright too early
+sr_125c864e,ses_302bc5f8,2026-07-19T19:36:37Z,Running,100m Sprint Start,Beginner,54.5,Incomplete triple extension
+sr_7959aed9,ses_0519a66e,2026-07-19T23:03:11Z,Golf,Driver Swing,Beginner,58.3,Over-the-top downswing path
+sr_6b01de68,ses_0f62c7ac,2026-07-20T02:41:40Z,Golf,7-Iron Approach,Beginner,65.0,Early wrist release (casting)
+sr_fa18a88e,ses_9b8ce528,2026-07-20T15:45:40Z,MMA,Jab-Cross Combo,Intermediate,79.2,None
+sr_1cad1ddd,ses_c1f5acfa,2026-07-20T15:58:54Z,Gym - Free Weights,Dumbbell Romanian Deadlift,Beginner,53.5,Excessive knee bend turning into squat
+sr_c3731c78,ses_c1f5acfa,2026-07-20T16:05:51Z,Gym - Free Weights,Dumbbell Romanian Deadlift,Beginner,51.5,Excessive knee bend turning into squat
+sr_c7cfb598,ses_c1f5acfa,2026-07-20T16:14:02Z,Gym - Free Weights,Dumbbell Romanian Deadlift,Beginner,56.0,Excessive knee bend turning into squat
+sr_57fea1a9,ses_c1f5acfa,2026-07-20T16:17:57Z,Gym - Free Weights,Dumbbell Romanian Deadlift,Beginner,60.5,Weights drifting forward of thighs
+sr_8c5e0b83,ses_c1f5acfa,2026-07-20T16:19:36Z,Gym - Free Weights,Conventional Deadlift,Beginner,56.6,Hips shooting up before bar leaves floor
+sr_896fff72,ses_30687953,2026-07-20T20:37:11Z,Golf,7-Iron Approach,Intermediate,67.0,Over-the-top downswing path
+sr_fe316000,ses_30687953,2026-07-20T20:39:21Z,Golf,7-Iron Approach,Intermediate,67.8,Over-the-top downswing path
+sr_2c89eed5,ses_30687953,2026-07-20T20:49:37Z,Golf,7-Iron Approach,Intermediate,58.5,Over-the-top downswing path
+sr_424db8e8,ses_0cf4d3f4,2026-07-20T22:17:07Z,Running,Distance Stride,Beginner,65.4,Excessive vertical oscillation
+sr_17380e92,ses_fd7ef7a5,2026-07-21T01:47:20Z,Golf,7-Iron Approach,Beginner,63.0,Early wrist release (casting)
+sr_10d72886,ses_fd7ef7a5,2026-07-21T01:50:18Z,Golf,Driver Swing,Beginner,61.4,Weight stuck on trail foot
+sr_9ce0348b,ses_fd7ef7a5,2026-07-21T02:00:50Z,Golf,7-Iron Approach,Beginner,60.3,Early wrist release (casting)
+sr_8ef95aaa,ses_6072af07,2026-07-21T10:18:29Z,Pickleball,Underhand Serve,Beginner,64.0,Shortened follow-through
+sr_941127fd,ses_5c4bfb11,2026-07-21T11:07:48Z,Gym - Free Weights,Barbell Back Squat,Beginner,72.9,Squat depth above parallel
+sr_f15d7dd5,ses_5c4bfb11,2026-07-21T11:12:46Z,Gym - Free Weights,Barbell Overhead Press,Beginner,73.1,Excessive lower-back rib flare
+sr_9f362917,ses_5c4bfb11,2026-07-21T11:21:14Z,Gym - Free Weights,Barbell Overhead Press,Beginner,72.5,None
+sr_d4a63694,ses_c0137bc5,2026-07-21T11:34:22Z,Yoga,Downward-Facing Dog,Beginner,65.5,Weight shifted forward over wrists
+sr_efbc50d4,ses_adfc543f,2026-07-21T13:56:18Z,Gym - Free Weights,Flat Bench Press,Beginner,76.0,Unstable scapular retraction
+sr_e7ed4ae2,ses_9f40ed72,2026-07-21T14:04:59Z,Basketball,Free Throw,Beginner,59.2,Knee bend timing disconnect
+sr_34d8ae9e,ses_9f40ed72,2026-07-21T14:06:34Z,Basketball,Layup Finish,Beginner,60.0,Low knee drive on takeoff
+sr_506586df,ses_8bbea9fc,2026-07-21T16:49:53Z,Tennis,First Serve,Beginner,76.1,Foot fault weight drift
+sr_ea0891a1,ses_8bbea9fc,2026-07-21T16:52:03Z,Tennis,First Serve,Beginner,79.3,Limited forearm pronation at contact
+sr_f083753e,ses_8bbea9fc,2026-07-21T17:01:02Z,Tennis,Forehand Topspin,Beginner,80.0,Late hip rotation
+sr_78b1a85e,ses_8bbea9fc,2026-07-21T17:03:32Z,Tennis,First Serve,Beginner,80.4,Limited forearm pronation at contact
+sr_6477ade8,ses_8bbea9fc,2026-07-21T17:11:14Z,Tennis,First Serve,Beginner,83.5,Limited forearm pronation at contact
+sr_9988d3f2,ses_392d5579,2026-07-21T21:34:56Z,Tennis,Two-Handed Backhand,Intermediate,76.7,Dominant arm overpowering stroke
+sr_600a3d11,ses_392d5579,2026-07-21T21:42:42Z,Tennis,Two-Handed Backhand,Intermediate,74.0,Shortened follow-through across shoulder
+sr_8b19f6a9,ses_e1460926,2026-07-22T00:13:04Z,Boxing,Jab-Cross Combo,Intermediate,80.0,No rear-foot pivot on cross
+sr_08974d15,ses_e1460926,2026-07-22T00:15:23Z,Boxing,Jab-Cross Combo,Intermediate,76.5,No rear-foot pivot on cross
+sr_48900165,ses_012bdca9,2026-07-22T03:38:39Z,Tennis,Forehand Topspin,Intermediate,70.5,Arm-only swing without torso coil
+sr_748eac72,ses_7986c5ae,2026-07-22T13:07:07Z,Gym - Free Weights,Conventional Deadlift,Advanced,96.4,None
+sr_f8e1c7fb,ses_becd618d,2026-07-22T14:51:21Z,Gym - Free Weights,Flat Bench Press,Intermediate,86.5,None
+sr_e4360c64,ses_becd618d,2026-07-22T14:55:57Z,Gym - Free Weights,Flat Bench Press,Intermediate,86.9,None
+sr_a0f6a85e,ses_42cefe0e,2026-07-22T15:18:19Z,Tennis,Forehand Topspin,Intermediate,79.5,Contact point behind front hip
+sr_31522c73,ses_42cefe0e,2026-07-22T15:27:31Z,Tennis,Forehand Topspin,Intermediate,80.7,Contact point behind front hip
+sr_f1df6531,ses_42cefe0e,2026-07-22T15:31:41Z,Tennis,Split-Step Volley,Intermediate,79.5,Loose wrist angle on impact
+sr_a73ace71,ses_ed335b94,2026-07-22T19:32:32Z,Gym - Free Weights,Barbell Back Squat,Advanced,92.4,Knee valgus out of the hole
+sr_69a36fff,ses_ed335b94,2026-07-22T19:38:16Z,Gym - Free Weights,Barbell Back Squat,Advanced,98.4,None
+sr_ff0d0b65,ses_98ac0576,2026-07-22T22:38:43Z,Golf,Pitch Shot,Intermediate,73.2,Decelerating through impact zone
+sr_4f83f30a,ses_78b65440,2026-07-22T23:14:16Z,Volleyball,Approach Spike,Beginner,63.4,Broad-jumping forward into net
+sr_c9588a6b,ses_78b65440,2026-07-22T23:20:31Z,Volleyball,Approach Spike,Beginner,68.1,Broad-jumping forward into net
+sr_0722a6c3,ses_d3b2f30e,2026-07-23T11:50:21Z,Running,Distance Stride,Beginner,54.0,Excessive vertical oscillation
+sr_40ebcaf8,ses_d3b2f30e,2026-07-23T11:59:02Z,Running,Distance Stride,Beginner,53.4,Cross-body arm swing
+sr_e9150031,ses_d3b2f30e,2026-07-23T12:03:25Z,Running,Distance Stride,Beginner,53.7,Heel striking ahead of center of mass
+sr_aa069bd6,ses_d3b2f30e,2026-07-23T12:05:45Z,Running,Distance Stride,Beginner,54.6,Excessive vertical oscillation
+sr_3a55425d,ses_d3b2f30e,2026-07-23T12:10:42Z,Running,Tempo Cadence,Beginner,60.0,Low cadence overstriding
+sr_c0f98860,ses_85d30974,2026-07-23T19:35:51Z,Cycling,Seated Climb Cadence,Intermediate,76.7,Excessive upper-body rocking
+sr_4008e21e,ses_85d30974,2026-07-23T19:38:59Z,Cycling,Seated Climb Cadence,Intermediate,77.8,None
+sr_c376ea9d,ses_a0fe0606,2026-07-23T21:38:11Z,Tennis,First Serve,Beginner,50.5,Low ball toss height
+sr_111bbe8c,ses_cfe3ccf4,2026-07-24T00:21:59Z,Gym - Free Weights,Conventional Deadlift,Advanced,83.9,Hips shooting up before bar leaves floor
+sr_dd6ca640,ses_cfe3ccf4,2026-07-24T00:32:51Z,Gym - Free Weights,Conventional Deadlift,Advanced,83.4,Lumbar flexion off the floor
+sr_b521552c,ses_ef7058b4,2026-07-24T00:46:33Z,Soccer,Defensive Jockey,Beginner,55.6,Flat-footed square stance
+sr_b8bec727,ses_ef7058b4,2026-07-24T00:52:55Z,Soccer,Defensive Jockey,Beginner,53.0,Center of gravity too high
+sr_3ba5de91,ses_92441196,2026-07-24T17:42:05Z,Swimming,Breaststroke Kick,Advanced,87.2,None
+sr_117e7727,ses_92441196,2026-07-24T17:50:35Z,Swimming,Breaststroke Kick,Advanced,86.0,Knees dropping too wide on recovery
+sr_a8bbcfc5,ses_d6c62c78,2026-07-24T18:00:42Z,Soccer,Defensive Jockey,Intermediate,80.0,Center of gravity too high
+sr_baba4c31,ses_d6c62c78,2026-07-24T18:06:41Z,Soccer,Inside-Foot Pass,Intermediate,74.0,Plant foot misaligned from target
+sr_e7281dc3,ses_eae2e646,2026-07-24T22:14:00Z,Boxing,Lead Hook,Intermediate,58.5,No lead-foot pivot on rotation
+sr_cd037aa0,ses_eae2e646,2026-07-24T22:15:59Z,Boxing,Lead Hook,Intermediate,59.3,No lead-foot pivot on rotation
+sr_8c4e0e4c,ses_9d18e5b2,2026-07-24T22:52:20Z,Basketball,Defensive Slide,Advanced,80.6,None
+sr_f79026d6,ses_9d18e5b2,2026-07-24T23:00:03Z,Basketball,Defensive Slide,Advanced,82.7,High center of gravity
+sr_d210c62d,ses_9d18e5b2,2026-07-24T23:07:15Z,Basketball,Defensive Slide,Advanced,89.1,High center of gravity
+sr_09888f76,ses_9d18e5b2,2026-07-24T23:11:47Z,Basketball,Defensive Slide,Advanced,86.4,High center of gravity
+sr_a2ce1c7b,ses_74f9a6c7,2026-07-24T23:28:28Z,Cricket,Cover Drive,Beginner,63.9,Head falling outside off-stump
+sr_251b7d2f,ses_4df03e80,2026-07-25T04:59:09Z,Golf,Driver Swing,Intermediate,68.8,Early extension through impact
+sr_39bef920,ses_4df03e80,2026-07-25T05:08:10Z,Golf,Driver Swing,Intermediate,66.6,Early extension through impact
+sr_25888a5f,ses_4ae85ce2,2026-07-25T07:57:53Z,MMA,Double-Leg Takedown,Beginner,41.4,Trailing leg dragging on drive
+sr_0d31078b,ses_4ae85ce2,2026-07-25T08:08:16Z,MMA,Double-Leg Takedown,Beginner,33.3,Head positioned down instead of up
+sr_61ada697,ses_4ae85ce2,2026-07-25T08:11:36Z,MMA,Double-Leg Takedown,Beginner,39.7,Head positioned down instead of up
+sr_5ee6cce4,ses_c2f6ebbf,2026-07-25T09:21:22Z,Pickleball,Third-Shot Drop,Beginner,71.0,Hitting while moving forward
+sr_7bfffaa0,ses_42f5fec3,2026-07-25T11:12:57Z,Basketball,Layup Finish,,76.7,Low knee drive on takeoff
+sr_b9ba6183,ses_37b8118b,2026-07-25T12:57:47Z,Gym - Free Weights,Barbell Back Squat,Intermediate,82.4,Knee valgus out of the hole
+sr_48b5ac5c,ses_3e426435,2026-07-25T14:15:08Z,Pilates,Roll-Up,Advanced,82.6,Using momentum instead of spinal articulation
+sr_bf8b213f,ses_c6db3205,2026-07-25T14:15:25Z,Volleyball,Approach Spike,Intermediate,79.5,Low contact point behind head
+sr_b78bdf00,ses_64688388,2026-07-25T14:16:49Z,Pickleball,Kitchen Dink,Beginner,66.6,Standing upright instead of knee bend
+sr_b31f8851,ses_c6db3205,2026-07-25T14:18:12Z,Volleyball,Approach Spike,Intermediate,86.5,Low contact point behind head
+sr_08e3bfee,ses_64688388,2026-07-25T14:26:38Z,Pickleball,Kitchen Dink,Beginner,61.1,Popping paddle face open at impact
+sr_3f153ebb,ses_21c85c22,2026-07-25T23:58:17Z,Running,Tempo Cadence,Beginner,70.8,Low cadence overstriding
+sr_0c9689a5,ses_21c85c22,2026-07-26T00:05:00Z,Running,Tempo Cadence,Beginner,65.2,Low cadence overstriding
+sr_17318a34,ses_22e269d9,2026-07-26T00:45:14Z,Soccer,Instep Shot,Beginner,56.5,Ankle not locked at impact
+sr_b2a19157,ses_22e269d9,2026-07-26T00:47:46Z,Soccer,Instep Shot,Beginner,57.6,Shortened follow-through
+sr_c83baee2,ses_22e269d9,2026-07-26T00:55:36Z,Soccer,Instep Shot,Beginner,68.4,Shortened follow-through
+sr_435fbdbe,ses_3ac571fc,2026-07-26T08:46:39Z,Gym - Free Weights,Barbell Back Squat,Intermediate,70.5,Knee valgus out of the hole
+sr_46be25c0,ses_3ac571fc,2026-07-26T08:48:55Z,Gym - Free Weights,Barbell Back Squat,Intermediate,76.8,None
+sr_c4000f41,ses_3ac571fc,2026-07-26T08:51:35Z,Gym - Free Weights,Barbell Back Squat,Intermediate,84.3,None
+sr_6f60e659,ses_c6b9a66c,2026-07-26T13:37:49Z,Golf,7-Iron Approach,Beginner,72.1,Swaying hips off ball
+sr_778199f9,ses_78f560d6,2026-07-26T16:58:10Z,MMA,Guard Pass,Intermediate,61.4,Posture broken forward too low
+sr_836ec5f7,ses_0f88ede5,2026-07-26T16:59:45Z,Cricket,Pull Shot,Intermediate,75.8,Weight drifting onto back heel
+sr_3caa32c1,ses_0f88ede5,2026-07-26T17:02:13Z,Cricket,Pull Shot,Intermediate,77.4,Weight drifting onto back heel
+sr_ae8cc1d8,ses_78f560d6,2026-07-26T17:03:09Z,MMA,Guard Pass,Intermediate,63.7,Posture broken forward too low
+sr_3c2938b1,ses_78f560d6,2026-07-26T17:09:39Z,MMA,Guard Pass,Intermediate,63.0,Overcommitting weight past hips
+sr_9d8136c0,ses_0f88ede5,2026-07-26T17:11:45Z,Cricket,Pull Shot,Intermediate,75.2,Hitting upward instead of rolling wrists
+sr_8e76c97f,ses_78f560d6,2026-07-26T17:16:48Z,MMA,Guard Pass,Intermediate,69.7,Posture broken forward too low
+sr_91eb2612,ses_78f560d6,2026-07-26T17:20:58Z,MMA,Guard Pass,Intermediate,67.9,Posture broken forward too low
+sr_faa58c80,ses_0f88ede5,2026-07-26T17:21:00Z,Cricket,Pull Shot,Intermediate,76.6,Weight drifting onto back heel
+sr_d7a8ea0e,ses_0be2c435,2026-07-26T17:36:32Z,Yoga,Chaturanga Dandasana,Beginner,44.8,Shoulders dipping below elbow height
+sr_e33c5af9,ses_53dbcab6,2026-07-26T19:18:50Z,Pickleball,Underhand Serve,Advanced,81.5,Static weight on back foot
+sr_fc81fe5c,ses_53dbcab6,2026-07-26T19:22:03Z,Pickleball,Underhand Serve,Advanced,79.0,Inconsistent contact height
+sr_4dfa15c0,ses_53dbcab6,2026-07-26T19:28:11Z,Pickleball,Underhand Serve,Advanced,76.7,Inconsistent contact height
+sr_024d4a44,ses_53dbcab6,2026-07-26T19:35:11Z,Pickleball,Underhand Serve,Advanced,77.3,Shortened follow-through
+sr_5e472759,ses_53dbcab6,2026-07-26T19:43:14Z,Pickleball,Underhand Serve,Advanced,84.3,None
+sr_cbefe711,ses_07d08a69,2026-07-26T20:28:55Z,Swimming,Flip Turn Push-Off,Intermediate,80.7,Tucking too far from wall
+sr_7e3a5e09,ses_a02f18c3,2026-07-27T15:09:44Z,Pickleball,Kitchen Dink,Advanced,91.3,Reaching with arm instead of footwork
+sr_f7100705,ses_69f79a44,2026-07-27T19:00:48Z,Pickleball,Underhand Serve,,74.3,Inconsistent contact height
+sr_2edb5016,ses_39b8868d,2026-07-27T19:42:36Z,Yoga,Downward-Facing Dog,Beginner,50.0,Weight shifted forward over wrists
+sr_3388a9cf,ses_39b8868d,2026-07-27T19:51:26Z,Yoga,Downward-Facing Dog,Beginner,52.4,Collapsed arch alignment
+sr_8f56f1ea,ses_3f288765,2026-07-28T11:22:04Z,Soccer,Instep Shot,Beginner,60.1,Leaning backward on strike
+sr_f9247ff0,ses_3f288765,2026-07-28T11:24:40Z,Soccer,Inside-Foot Pass,Beginner,62.7,Ankle not locked at impact
+sr_006a0cfa,ses_13c23aae,2026-07-28T18:04:50Z,Running,Distance Stride,,70.5,Heel striking ahead of center of mass
+sr_a7d7727d,ses_7c07d0b6,2026-07-28T23:05:57Z,Soccer,Instep Shot,Beginner,46.0,Leaning backward on strike
+sr_5a63997c,ses_7c07d0b6,2026-07-28T23:16:48Z,Soccer,Instep Shot,Beginner,47.2,Leaning backward on strike
+sr_b8cfd3e9,ses_49dd21a3,2026-07-29T16:20:52Z,Gym - Machines,Lat Pulldown,Advanced,77.1,None
+sr_88b9e2de,ses_49dd21a3,2026-07-29T16:29:14Z,Gym - Machines,Lat Pulldown,Advanced,74.5,Shrugged traps initiating pull
+sr_446f2b24,ses_49dd21a3,2026-07-29T16:33:29Z,Gym - Machines,Lat Pulldown,Advanced,76.5,None
+sr_fff3ce13,ses_53edc098,2026-07-29T16:33:50Z,Cricket,Fast Bowling Action,Intermediate,70.3,Front knee collapsing at release
+sr_40d142a4,ses_47357c13,2026-07-29T16:52:09Z,Cricket,Fast Bowling Action,Beginner,53.0,Front knee collapsing at release
+sr_d993361c,ses_a134cd42,2026-07-29T20:19:19Z,Pickleball,Kitchen Dink,Intermediate,71.5,Standing upright instead of knee bend
+sr_334f91a2,ses_d7443b43,2026-07-30T18:39:41Z,Basketball,Jump Shot,Beginner,68.2,Narrow unbalanced landing base
+sr_7ee94849,ses_d7443b43,2026-07-30T18:49:27Z,Basketball,Jump Shot,Beginner,71.8,Narrow unbalanced landing base
+sr_e37e6bd9,ses_d7443b43,2026-07-30T18:59:07Z,Basketball,Jump Shot,Beginner,72.8,Narrow unbalanced landing base
+sr_ea83587a,ses_d7443b43,2026-07-30T19:05:57Z,Basketball,Jump Shot,Beginner,75.6,Shooting elbow flaring outward
+sr_24b63662,ses_e6eaf55b,2026-07-31T12:48:32Z,Tennis,Forehand Topspin,Intermediate,76.5,None
+sr_1e44a784,ses_e6eaf55b,2026-07-31T12:58:22Z,Tennis,Forehand Topspin,Intermediate,80.6,None
+sr_c065eb09,ses_2994be47,2026-07-31T16:03:26Z,Pickleball,Kitchen Dink,Intermediate,93.5,Standing upright instead of knee bend
+sr_10f0aa20,ses_2994be47,2026-07-31T16:06:15Z,Pickleball,Kitchen Dink,Intermediate,90.5,Popping paddle face open at impact
+sr_7da746cb,ses_2994be47,2026-07-31T16:11:25Z,Pickleball,Kitchen Dink,Intermediate,98.4,Reaching with arm instead of footwork
+sr_ee33bb92,ses_facf1f13,2026-08-01T01:05:30Z,Yoga,Downward-Facing Dog,Intermediate,64.1,Weight shifted forward over wrists
+sr_64412dd8,ses_4797e505,2026-08-01T06:25:35Z,Football,Route Break,Beginner,43.0,Rounding break instead of sharp plant
+sr_d82c043e,ses_4797e505,2026-08-01T06:27:51Z,Football,Route Break,Beginner,43.1,Rounding break instead of sharp plant
+sr_2bbf3735,ses_d5d4a7aa,2026-08-01T10:24:17Z,Soccer,Defensive Jockey,Advanced,90.5,None
+sr_41c27d45,ses_d5d4a7aa,2026-08-01T10:27:24Z,Soccer,Defensive Jockey,Advanced,88.0,Center of gravity too high
+sr_eb44f8ff,ses_d5d4a7aa,2026-08-01T10:36:47Z,Soccer,Defensive Jockey,Advanced,94.8,None
+sr_380f75fa,ses_d5d4a7aa,2026-08-01T10:45:29Z,Soccer,Defensive Jockey,Advanced,98.4,None
+sr_3baa51c6,ses_f49368b2,2026-08-01T14:25:42Z,Cricket,Pull Shot,Beginner,64.8,Weight drifting onto back heel
+sr_110a1aac,ses_f49368b2,2026-08-01T14:28:26Z,Cricket,Pull Shot,Beginner,65.0,Weight drifting onto back heel
+sr_5aa35578,ses_f49368b2,2026-08-01T14:33:51Z,Cricket,Cover Drive,Beginner,74.0,Head falling outside off-stump
+sr_c1945a42,ses_f49368b2,2026-08-01T14:35:39Z,Cricket,Pull Shot,Beginner,80.0,None
+sr_590f0fec,ses_bc7458c2,2026-08-01T17:33:20Z,Swimming,Freestyle Stroke,Intermediate,85.4,None
+sr_6aa8c853,ses_5e145fc6,2026-08-02T08:31:47Z,Soccer,Instep Shot,Advanced,96.0,None
+sr_63aa0ad2,ses_5e145fc6,2026-08-02T08:41:34Z,Soccer,First-Touch Control,Advanced,92.5,Stiff receiving foot bounce
+sr_e8e8fa3e,ses_83eac270,2026-08-02T14:04:03Z,Baseball,Outfield Throw,Intermediate,64.7,Shortened follow-through
+sr_1c6b8972,ses_83eac270,2026-08-02T14:13:35Z,Baseball,Batting Swing,Intermediate,71.9,Back elbow dropping into slot early
+sr_83bc8dd3,ses_83eac270,2026-08-02T14:15:46Z,Baseball,Outfield Throw,Intermediate,69.2,Shortened follow-through
+sr_eb3966a2,ses_7557ce39,2026-08-02T14:34:49Z,Basketball,Crossover Dribble,Advanced,90.5,Wide slow hand-transfer arc
+sr_8d3f162a,ses_7557ce39,2026-08-02T14:37:18Z,Basketball,Crossover Dribble,Advanced,92.9,None
+sr_76154ab8,ses_8ed14414,2026-08-02T20:02:45Z,Soccer,Corner Kick,Intermediate,74.9,Approach angle too straight
+sr_f0a166b7,ses_8ed14414,2026-08-02T20:05:07Z,Soccer,Corner Kick,Intermediate,75.6,Approach angle too straight
+sr_72f372e3,ses_8ed14414,2026-08-02T20:15:40Z,Soccer,Corner Kick,Intermediate,80.8,Approach angle too straight
+sr_7038a4a4,ses_8ed14414,2026-08-02T20:22:03Z,Soccer,Corner Kick,Intermediate,85.5,Insufficient hip wrap on whip
+sr_15c65e21,ses_21ef1707,2026-08-03T14:27:39Z,Golf,Driver Swing,Intermediate,87.8,None
+sr_d8b19603,ses_8dfc56cd,2026-08-04T01:47:19Z,MMA,Sprawl Defense,Advanced,91.2,Feet flat instead of shoelaces down
+sr_a4f361d9,ses_5c0de2e1,2026-08-04T21:16:35Z,Tennis,Forehand Topspin,Beginner,55.5,Late hip rotation
+sr_297cc98b,ses_d8e9d9c2,2026-08-04T23:35:55Z,MMA,Guard Pass,Beginner,52.5,Posture broken forward too low
+sr_a01bb7b9,ses_d8e9d9c2,2026-08-04T23:37:49Z,MMA,Guard Pass,Beginner,49.2,Posture broken forward too low
+sr_0cd64b7a,ses_d8e9d9c2,2026-08-04T23:46:15Z,MMA,Guard Pass,Beginner,53.9,Posture broken forward too low
+sr_2923fe6d,ses_952f784f,2026-08-05T00:25:46Z,Wrestling,Stand-Up Escape,Beginner,63.8,Failing to clear wrist control first
+sr_f855a799,ses_b39b1b2e,2026-08-05T12:10:01Z,Lacrosse,Sidearm Pass,Beginner,60.3,Dropped bottom hand
+sr_ccc3a5df,ses_d006b811,2026-08-05T13:24:10Z,Gym - Bodyweight,Strict Pull-Up,Beginner,71.2,Shortened bottom lockout
+sr_61a8e0e3,ses_d006b811,2026-08-05T13:27:14Z,Gym - Bodyweight,Strict Pull-Up,Beginner,72.1,Kipping legs for chin clearance
+sr_087988fb,ses_d006b811,2026-08-05T13:29:53Z,Gym - Bodyweight,Strict Pull-Up,Beginner,69.6,Shortened bottom lockout
+sr_7d2781d5,ses_4f8828bd,2026-08-05T15:40:40Z,Swimming,Flip Turn Push-Off,Beginner,61.1,Shallow streamline breakout angle
+sr_68c6f3e6,ses_f275f449,2026-08-05T18:37:20Z,Soccer,Instep Shot,Beginner,58.0,Shortened follow-through
+sr_11607069,ses_f275f449,2026-08-05T18:46:36Z,Soccer,Instep Shot,Beginner,57.9,Ankle not locked at impact
+sr_71e565ed,ses_f275f449,2026-08-05T18:53:48Z,Soccer,Instep Shot,Beginner,60.0,Leaning backward on strike
+sr_54d43727,ses_8ad3a4c9,2026-08-06T18:34:16Z,Golf,7-Iron Approach,Beginner,60.0,Early wrist release (casting)
+sr_bb4dbd28,ses_8ad3a4c9,2026-08-06T18:35:48Z,Golf,7-Iron Approach,Beginner,62.0,Early wrist release (casting)
+sr_637e9a5c,ses_30bf0ea8,2026-08-06T22:22:24Z,Basketball,Layup Finish,Beginner,50.1,Eyes dropping from backboard target
+sr_4edbee9f,ses_018a0a5b,2026-08-06T22:33:15Z,Golf,7-Iron Approach,Beginner,67.5,Thin contact posture rise
+sr_01f2c2af,ses_c9731811,2026-08-07T12:26:49Z,Swimming,Freestyle Stroke,Intermediate,75.8,Dropped elbow during catch phase
+sr_bfc0d2ba,ses_b981e49a,2026-08-07T20:43:44Z,Cycling,Aero Tuck Posture,Intermediate,83.5,Cervical hyperextension looking ahead
+sr_b86e7546,ses_b981e49a,2026-08-07T20:53:46Z,Cycling,Aero Tuck Posture,Intermediate,83.0,Cervical hyperextension looking ahead
+sr_7fe01a95,ses_3da0e9ba,2026-08-08T12:37:41Z,Golf,7-Iron Approach,Intermediate,91.2,Swaying hips off ball
+sr_4ced298d,ses_c27aeca0,2026-08-08T16:02:57Z,Basketball,Free Throw,Intermediate,75.1,Inconsistent guide-hand release
+sr_c3516b69,ses_c27aeca0,2026-08-08T16:12:10Z,Basketball,Free Throw,Intermediate,77.0,Knee bend timing disconnect
+sr_bb07ccb0,ses_c27aeca0,2026-08-08T16:19:39Z,Basketball,Free Throw,Intermediate,77.6,Knee bend timing disconnect
+sr_21aaf7bc,ses_b875e91e,2026-08-08T18:06:11Z,Golf,7-Iron Approach,Intermediate,74.0,Over-the-top downswing path
+sr_c6be2862,ses_76f5071a,2026-08-08T20:44:37Z,Running,100m Sprint Start,Intermediate,68.8,Popping torso upright too early
+sr_13850d06,ses_76f5071a,2026-08-08T20:47:32Z,Running,100m Sprint Start,Intermediate,71.8,None
+sr_3d1549db,ses_76f5071a,2026-08-08T20:54:39Z,Running,100m Sprint Start,Intermediate,67.3,Popping torso upright too early
+sr_402c1215,ses_e4d2b0cc,2026-08-09T16:03:38Z,MMA,Double-Leg Takedown,Intermediate,79.6,None
+sr_598249cf,ses_40d24457,2026-08-09T17:32:43Z,Pickleball,Kitchen Dink,Beginner,62.6,Standing upright instead of knee bend
+sr_feaaf160,ses_40d24457,2026-08-09T17:38:21Z,Pickleball,Kitchen Dink,Beginner,62.9,Standing upright instead of knee bend
+sr_7f0ba155,ses_40d24457,2026-08-09T17:43:42Z,Pickleball,Kitchen Dink,Beginner,66.5,Standing upright instead of knee bend
+sr_47a0e83d,ses_1edc5907,2026-08-10T01:28:11Z,Volleyball,Approach Spike,Intermediate,78.5,Late arm-swing draw
+sr_00fa78a8,ses_b6529855,2026-08-10T14:13:58Z,Golf,7-Iron Approach,Intermediate,79.0,None
+sr_de5237a4,ses_b6529855,2026-08-10T14:23:52Z,Golf,7-Iron Approach,Intermediate,78.1,Over-the-top downswing path
+sr_136c65db,ses_ea744c5f,2026-08-10T18:24:50Z,Basketball,Crossover Dribble,,60.9,High upright chest posture
+sr_97f6e590,ses_368e797a,2026-08-11T02:41:08Z,Basketball,Jump Shot,Advanced,87.0,None
+sr_07a584db,ses_368e797a,2026-08-11T02:51:18Z,Basketball,Jump Shot,Advanced,87.0,Shooting elbow flaring outward
+sr_28d6379a,ses_368e797a,2026-08-11T03:00:59Z,Basketball,Jump Shot,Advanced,87.0,Shooting elbow flaring outward
+sr_0a536fd2,ses_368e797a,2026-08-11T03:07:44Z,Basketball,Jump Shot,Advanced,93.1,None
+sr_d5204ab1,ses_73ce0b48,2026-08-11T11:13:19Z,Running,100m Sprint Start,Intermediate,77.3,Popping torso upright too early
+sr_0c12b120,ses_73ce0b48,2026-08-11T11:18:14Z,Running,100m Sprint Start,Intermediate,83.2,Popping torso upright too early
+sr_4579da16,ses_73ce0b48,2026-08-11T11:24:55Z,Running,100m Sprint Start,Intermediate,85.2,None
+sr_59b8261b,ses_73ce0b48,2026-08-11T11:28:28Z,Running,100m Sprint Start,Intermediate,87.9,Popping torso upright too early
+sr_a7cb0f1b,ses_584b2c58,2026-08-11T17:42:42Z,Yoga,Crow Pose,Beginner,74.8,Gaze locked down instead of forward
+sr_baa3b2e6,ses_15950ed9,2026-08-11T19:02:27Z,Golf,Driver Swing,Intermediate,89.6,Over-the-top downswing path
+sr_234d7e68,ses_8ffa05d5,2026-08-11T21:09:43Z,Golf,Pitch Shot,Beginner,47.5,Excessive wrist flip
+sr_c38c4d29,ses_36cf48d7,2026-08-11T22:19:34Z,Pickleball,Kitchen Dink,Advanced,82.3,Standing upright instead of knee bend
+sr_d8e2b0fc,ses_36cf48d7,2026-08-11T22:29:19Z,Pickleball,Kitchen Dink,Advanced,82.4,Standing upright instead of knee bend
+sr_484eac3d,ses_36cf48d7,2026-08-11T22:38:22Z,Pickleball,Kitchen Dink,Advanced,84.8,Standing upright instead of knee bend
+sr_75a3f858,ses_13048e7e,2026-08-12T13:17:58Z,Golf,Driver Swing,Beginner,60.8,Early extension through impact
+sr_934d75e9,ses_13048e7e,2026-08-12T13:21:10Z,Golf,Driver Swing,Beginner,59.7,Early extension through impact
+sr_3f0e2a5b,ses_13048e7e,2026-08-12T13:27:37Z,Golf,Driver Swing,Beginner,58.8,Early extension through impact
+sr_8f0e3059,ses_8a967271,2026-08-12T14:35:13Z,Pickleball,Third-Shot Drop,Beginner,76.7,Excessive wrist swing on lift
+sr_8b8ae8a7,ses_cb515a10,2026-08-12T17:42:54Z,Soccer,Instep Shot,Beginner,52.5,Plant foot too far behind ball
+sr_ed0900f3,ses_cb515a10,2026-08-12T17:50:49Z,Soccer,Instep Shot,Beginner,50.0,Plant foot too far behind ball
+sr_7ba5b913,ses_ba67a72f,2026-08-12T17:55:13Z,Tennis,Two-Handed Backhand,Intermediate,59.5,Dominant arm overpowering stroke
+sr_a039dc3c,ses_cb515a10,2026-08-12T17:56:35Z,Soccer,Instep Shot,Beginner,48.7,Plant foot too far behind ball
+sr_a104988b,ses_ba67a72f,2026-08-12T18:05:22Z,Tennis,First Serve,Intermediate,60.0,Limited forearm pronation at contact
+sr_77b517cf,ses_cb515a10,2026-08-12T18:06:49Z,Soccer,Instep Shot,Beginner,54.0,Leaning backward on strike
+sr_5ef9414e,ses_cb515a10,2026-08-12T18:15:19Z,Soccer,Instep Shot,Beginner,56.2,Ankle not locked at impact
+sr_f7c90a1c,ses_e1eee850,2026-08-12T19:02:10Z,Pilates,The Hundred,Beginner,51.8,Neck strain with dropped chin
+sr_ed6bd903,ses_a827a9ef,2026-08-12T19:33:09Z,Volleyball,Forearm Pass,Intermediate,69.0,Swinging arms upward at contact
+sr_6e04a8e2,ses_a827a9ef,2026-08-12T19:39:13Z,Volleyball,Forearm Pass,Intermediate,72.7,Swinging arms upward at contact
+sr_83fe28fa,ses_46771ef4,2026-08-12T23:11:53Z,Swimming,Backstroke Pull,Beginner,59.4,Excessive head sway side-to-side
+sr_bf629f63,ses_7ff9707b,2026-08-12T23:14:13Z,Yoga,Chaturanga Dandasana,Intermediate,72.6,Elbows splaying outward
+sr_90097329,ses_46771ef4,2026-08-12T23:21:58Z,Swimming,Backstroke Pull,Beginner,59.4,None
+sr_a4aabab7,ses_b7c976e4,2026-08-13T00:34:19Z,Skateboarding,Ollie,Beginner,61.6,Shoulders opening forward mid-air
+sr_6971516f,ses_b7c976e4,2026-08-13T00:37:44Z,Skateboarding,Ollie,Beginner,65.5,Shoulders opening forward mid-air
+sr_59f4103e,ses_48630d80,2026-08-13T01:42:05Z,Running,Distance Stride,Beginner,54.5,Heel striking ahead of center of mass
+sr_b3ccef12,ses_48630d80,2026-08-13T01:47:21Z,Running,100m Sprint Start,Beginner,57.0,Overstriding first three steps
+sr_4881a06d,ses_d256c0e9,2026-08-13T22:32:38Z,Tennis,Forehand Topspin,Intermediate,91.6,None
+sr_fec57abf,ses_d256c0e9,2026-08-13T22:38:57Z,Tennis,Forehand Topspin,Intermediate,94.6,None
+sr_79944bcd,ses_206eedfd,2026-08-13T22:40:30Z,Golf,Driver Swing,Beginner,58.8,Over-the-top downswing path
+sr_4a71ad72,ses_d256c0e9,2026-08-13T22:44:04Z,Tennis,Forehand Topspin,Intermediate,92.7,None
+sr_ba74e1f7,ses_25418f27,2026-08-13T23:19:58Z,Baseball,Batting Swing,Beginner,56.7,Casting hands away from body
+sr_e8aedf94,ses_25418f27,2026-08-13T23:21:31Z,Baseball,Batting Swing,Beginner,63.0,Casting hands away from body
+sr_01e71151,ses_b798c7c7,2026-08-14T03:59:37Z,Gym - Machines,Cable Seated Row,Intermediate,78.2,Using momentum lean-back
+sr_cdee5d2d,ses_953f2b32,2026-08-14T18:04:13Z,Boxing,Lead Hook,Intermediate,77.9,None
+sr_78fc48cd,ses_dcc87881,2026-08-14T20:48:59Z,Baseball,Batting Swing,Intermediate,88.1,None
+sr_2be149ef,ses_a74d0b4f,2026-08-14T21:32:59Z,Gym - Free Weights,Conventional Deadlift,Beginner,70.8,Bar drifting away from shins
+sr_df3546d4,ses_952447ca,2026-08-15T10:25:52Z,Yoga,Chaturanga Dandasana,Beginner,60.7,Elbows splaying outward
+sr_b428a2cb,ses_952447ca,2026-08-15T10:31:12Z,Yoga,Chaturanga Dandasana,Beginner,53.5,Shoulders dipping below elbow height
+sr_db859f34,ses_9ee7e40c,2026-08-15T13:27:56Z,Swimming,Breaststroke Kick,Beginner,54.5,Knees dropping too wide on recovery
+sr_ad0bcab8,ses_9ee7e40c,2026-08-15T13:38:00Z,Swimming,Breaststroke Kick,Beginner,58.2,Asymmetric ankle dorsiflexion
+sr_e1025b87,ses_9ee7e40c,2026-08-15T13:48:34Z,Swimming,Breaststroke Kick,Beginner,66.0,Knees dropping too wide on recovery
+sr_2ad6722e,ses_998613fb,2026-08-15T14:29:33Z,Soccer,First-Touch Control,Intermediate,66.1,Body closed off from field view
+sr_9ad53d90,ses_c2a9b271,2026-08-15T14:30:09Z,Boxing,Jab-Cross Combo,Beginner,55.7,Dropping lead hand after jab
+sr_81e748de,ses_c2a9b271,2026-08-15T14:34:02Z,Boxing,Jab-Cross Combo,Beginner,58.8,Dropping lead hand after jab
+sr_d3f03ad8,ses_c2a9b271,2026-08-15T14:39:23Z,Boxing,Jab-Cross Combo,Beginner,60.7,Dropping lead hand after jab
+sr_0082b211,ses_14368b46,2026-08-15T15:48:29Z,MMA,Cage Wall-Walk,Intermediate,79.6,Crossing ankles while climbing
+sr_53382c94,ses_14368b46,2026-08-15T15:58:27Z,MMA,Cage Wall-Walk,Intermediate,79.0,Hips drifting away from fence
+sr_09b178b5,ses_fdc3b0e2,2026-08-16T02:00:06Z,Golf,Driver Swing,Intermediate,82.0,Over-the-top downswing path
+sr_506de84d,ses_e2d9614a,2026-08-16T08:30:14Z,Basketball,Crossover Dribble,Beginner,46.1,Wide slow hand-transfer arc
+sr_bd12c5df,ses_e2d9614a,2026-08-16T08:40:45Z,Basketball,Crossover Dribble,Beginner,42.5,Eyes locked down on ball
+sr_f5c25bdd,ses_5e2f8023,2026-08-16T13:55:09Z,Running,Tempo Cadence,Beginner,63.9,Elevated tense shoulders
+sr_6e2eb93f,ses_5e2f8023,2026-08-16T14:00:03Z,Running,Tempo Cadence,Beginner,62.1,Low cadence overstriding
+sr_91891059,ses_38ec9177,2026-08-16T15:22:08Z,Gym - Bodyweight,Strict Pull-Up,Advanced,86.6,None
+sr_36852250,ses_38ec9177,2026-08-16T15:25:46Z,Gym - Bodyweight,Push-Up,Advanced,83.5,None
+sr_d016e459,ses_f36b1c87,2026-08-16T16:18:36Z,Pickleball,Third-Shot Drop,Intermediate,83.0,Hitting while moving forward
+sr_e65b977f,ses_f36b1c87,2026-08-16T16:25:16Z,Pickleball,Third-Shot Drop,Intermediate,81.8,Excessive wrist swing on lift
+sr_c729471a,ses_5cd55af6,2026-08-16T20:26:04Z,Pickleball,Forehand Drive,Intermediate,84.1,Over-swinging past contact zone
+sr_04cbadec,ses_900f87f2,2026-08-17T06:05:56Z,MMA,Double-Leg Takedown,Beginner,55.9,Reaching with arms before level change
+sr_8c6d2866,ses_334c9333,2026-08-17T11:02:58Z,Pickleball,Third-Shot Drop,Advanced,85.0,Hitting while moving forward
+sr_09465690,ses_334c9333,2026-08-17T11:10:19Z,Pickleball,Third-Shot Drop,Advanced,83.5,Hitting while moving forward
+sr_6613cb31,ses_334c9333,2026-08-17T11:20:04Z,Pickleball,Third-Shot Drop,Advanced,79.2,Hitting while moving forward
+sr_4ed2a104,ses_334c9333,2026-08-17T11:25:02Z,Pickleball,Third-Shot Drop,Advanced,83.8,None
+sr_05475bcb,ses_b1751c1e,2026-08-17T12:12:05Z,Basketball,Layup Finish,Beginner,50.6,Low knee drive on takeoff
+sr_ec01f455,ses_b1751c1e,2026-08-17T12:19:29Z,Basketball,Layup Finish,Beginner,52.8,Low knee drive on takeoff
+sr_b1bf3c1f,ses_1a42ac16,2026-08-17T12:30:44Z,Swimming,Breaststroke Kick,Beginner,58.2,Knees dropping too wide on recovery
+sr_c4583731,ses_d4a86bf8,2026-08-17T16:11:29Z,Gym - Free Weights,Barbell Back Squat,Beginner,57.5,Squat depth above parallel
+sr_7f025c02,ses_d4a86bf8,2026-08-17T16:20:25Z,Gym - Free Weights,Barbell Back Squat,Beginner,62.7,Knee valgus out of the hole
+sr_175af765,ses_28958476,2026-08-17T20:25:56Z,Running,Hill Drive,Advanced,92.8,None
+sr_bc086553,ses_28958476,2026-08-17T20:32:49Z,Running,Hill Drive,Advanced,93.0,None
+sr_0c970c30,ses_dfed5faa,2026-08-18T03:41:24Z,MMA,Jab-Cross Combo,Intermediate,66.4,Telegraphing cross with rear shoulder
+sr_697426d5,ses_5cc61ff5,2026-08-18T11:04:14Z,Baseball,Outfield Throw,Intermediate,68.1,Shortened follow-through
+sr_a1641d75,ses_5cc61ff5,2026-08-18T11:13:21Z,Baseball,Outfield Throw,Intermediate,74.5,Shortened follow-through
+sr_cf80da67,ses_0126680f,2026-08-19T08:51:09Z,Running,Tempo Cadence,Advanced,89.5,None
+sr_34f4cd4d,ses_c7618207,2026-08-19T15:54:15Z,Boxing,Lead Hook,Intermediate,77.1,Winding up arm before punch
+sr_8bc92bf8,ses_56f16b6b,2026-08-19T18:31:45Z,Cricket,Pull Shot,Beginner,58.5,Hitting upward instead of rolling wrists
+sr_0b3975a0,ses_56f16b6b,2026-08-19T18:35:39Z,Cricket,Fast Bowling Action,Beginner,58.4,Front knee collapsing at release
+sr_3fb91a19,ses_f14166e7,2026-08-20T02:44:07Z,Golf,Driver Swing,Beginner,58.7,Over-the-top downswing path
+sr_f8fbab38,ses_f14166e7,2026-08-20T02:52:47Z,Golf,Driver Swing,Beginner,61.0,Early extension through impact
+sr_833881d2,ses_f14166e7,2026-08-20T03:02:21Z,Golf,Driver Swing,Beginner,60.4,Early extension through impact
+sr_b08e32f8,ses_f14166e7,2026-08-20T03:08:24Z,Golf,Driver Swing,Beginner,60.5,Early extension through impact
+sr_8bb816ff,ses_0c0b91b2,2026-08-20T15:36:17Z,MMA,Jab-Cross Combo,Beginner,37.3,Narrow linear stance
+sr_22e3351a,ses_0c0b91b2,2026-08-20T15:42:01Z,MMA,Jab-Cross Combo,Beginner,42.0,None
+sr_bd2eaf90,ses_0c0b91b2,2026-08-20T15:52:14Z,MMA,Jab-Cross Combo,Beginner,45.0,Telegraphing cross with rear shoulder
+sr_c3f08700,ses_4dacd0dd,2026-08-20T19:49:07Z,Swimming,Freestyle Stroke,Beginner,60.0,Crossing centerline on hand entry
+sr_81fcef2e,ses_4dacd0dd,2026-08-20T19:55:42Z,Swimming,Freestyle Stroke,Beginner,64.1,Crossing centerline on hand entry
+sr_31b1ea7c,ses_8c38f1c9,2026-08-20T23:52:22Z,Gym - Free Weights,Flat Bench Press,Intermediate,71.6,Elbows flaring past 75 degrees
+sr_4f656762,ses_8c38f1c9,2026-08-20T23:57:24Z,Gym - Free Weights,Flat Bench Press,Intermediate,69.9,Bouncing bar off sternum
+sr_3d771f2b,ses_8c38f1c9,2026-08-21T00:04:41Z,Gym - Free Weights,Flat Bench Press,Intermediate,70.0,Bouncing bar off sternum
+sr_7b345c9d,ses_8c38f1c9,2026-08-21T00:10:39Z,Gym - Free Weights,Conventional Deadlift,Intermediate,71.7,Lumbar flexion off the floor
+sr_e1c001e4,ses_aa0e5e0b,2026-08-21T21:40:07Z,Cycling,Aero Tuck Posture,Intermediate,78.0,Cervical hyperextension looking ahead
+sr_efb0e692,ses_446bda39,2026-08-21T21:50:18Z,Swimming,Butterfly Undulation,Beginner,54.2,Kicking from knees instead of hips
+sr_554be4db,ses_446bda39,2026-08-21T21:51:52Z,Swimming,Butterfly Undulation,Beginner,53.3,Kicking from knees instead of hips
+sr_f9c0065a,ses_446bda39,2026-08-21T21:53:34Z,Swimming,Butterfly Undulation,Beginner,54.3,Kicking from knees instead of hips
+sr_1a4d3b34,ses_446bda39,2026-08-21T21:59:55Z,Swimming,Butterfly Undulation,Beginner,58.0,Flat torso without chest press
+sr_8ff7e223,ses_446bda39,2026-08-21T22:02:57Z,Swimming,Butterfly Undulation,Beginner,62.4,Late breath timing disrupting rhythm
+sr_6ff95036,ses_bad14d35,2026-08-21T23:18:46Z,MMA,Guard Pass,Beginner,58.0,Leaving elbow space for frames
+sr_2a76c4a1,ses_969b6f46,2026-08-22T11:14:43Z,Badminton,Forehand Clear,Intermediate,68.2,Contact point too far behind head
+sr_7c6f122f,ses_969b6f46,2026-08-22T11:23:44Z,Badminton,Forehand Clear,Intermediate,68.0,Contact point too far behind head
+sr_67935598,ses_4c1d97e9,2026-08-22T14:41:29Z,Running,Hill Drive,Beginner,74.2,Hinging at waist instead of ankles
+sr_41afed6d,ses_abf02e06,2026-08-22T15:58:47Z,Basketball,Defensive Slide,Beginner,62.4,High center of gravity
+sr_732267ab,ses_abf02e06,2026-08-22T16:03:32Z,Basketball,Defensive Slide,Beginner,63.5,Crossing feet on lateral recovery
+sr_56d61fbe,ses_abf02e06,2026-08-22T16:10:00Z,Basketball,Layup Finish,Beginner,66.7,Low knee drive on takeoff
+sr_79722d3e,ses_411e6140,2026-08-22T17:12:57Z,Tennis,Forehand Topspin,Intermediate,73.5,Contact point behind front hip
+sr_9ed865f0,ses_411e6140,2026-08-22T17:18:13Z,Tennis,Forehand Topspin,Intermediate,69.0,Contact point behind front hip
+sr_99d33bcf,ses_411e6140,2026-08-22T17:28:49Z,Tennis,First Serve,Intermediate,80.0,Limited forearm pronation at contact
+sr_487ac3cf,ses_411e6140,2026-08-22T17:30:24Z,Tennis,Forehand Topspin,Intermediate,84.2,None
+sr_fe964852,ses_59dce584,2026-08-22T17:37:36Z,Boxing,Lead Hook,Intermediate,87.7,Winding up arm before punch
+sr_caad9e3b,ses_59dce584,2026-08-22T17:41:19Z,Boxing,Lead Hook,Intermediate,86.3,None
+sr_76e9d35c,ses_54534a79,2026-08-22T17:45:18Z,Gym - Machines,Hack Squat,Beginner,71.5,Partial half-rep depth
+sr_1136c584,ses_59dce584,2026-08-22T17:47:28Z,Boxing,Jab-Cross Combo,Intermediate,97.7,None
+sr_0d4455fb,ses_4b1351c9,2026-08-22T22:00:11Z,Golf,7-Iron Approach,Intermediate,73.0,Early wrist release (casting)
+sr_60d735b2,ses_4b1351c9,2026-08-22T22:06:46Z,Golf,7-Iron Approach,Intermediate,69.6,Over-the-top downswing path
+sr_607337b2,ses_4e3bb3a1,2026-08-23T12:21:41Z,Soccer,Defensive Jockey,Beginner,72.0,Center of gravity too high
+sr_ed6d7c82,ses_4e3bb3a1,2026-08-23T12:29:16Z,Soccer,Defensive Jockey,Beginner,74.8,Center of gravity too high
+sr_9b4e5cd7,ses_e29b20c7,2026-08-23T13:58:30Z,Swimming,Freestyle Stroke,Beginner,55.5,Head lifting too high to breathe
+sr_35669ba6,ses_e29b20c7,2026-08-23T14:04:35Z,Swimming,Freestyle Stroke,Beginner,54.5,Head lifting too high to breathe
+sr_c0194ab6,ses_b476d4df,2026-08-23T14:21:33Z,Pickleball,Underhand Serve,Intermediate,66.1,Static weight on back foot
+sr_875d563c,ses_b476d4df,2026-08-23T14:31:53Z,Pickleball,Forehand Drive,Intermediate,67.5,Over-swinging past contact zone
+sr_18f960da,ses_b476d4df,2026-08-23T14:38:55Z,Pickleball,Underhand Serve,Intermediate,68.0,Shortened follow-through
+sr_f6357efb,ses_b476d4df,2026-08-23T14:42:44Z,Pickleball,Underhand Serve,Intermediate,76.9,None
+sr_d930a7ac,ses_b8110c7d,2026-08-23T15:42:18Z,Pickleball,Kitchen Dink,Intermediate,74.6,Standing upright instead of knee bend
+sr_5a4cf521,ses_b8110c7d,2026-08-23T15:51:26Z,Pickleball,Kitchen Dink,Intermediate,70.0,Standing upright instead of knee bend
+sr_7001d9cf,ses_b8110c7d,2026-08-23T15:57:12Z,Pickleball,Kitchen Dink,Intermediate,75.9,Standing upright instead of knee bend
+sr_ed877b32,ses_b8110c7d,2026-08-23T16:03:59Z,Pickleball,Kitchen Dink,Intermediate,74.5,Popping paddle face open at impact
+sr_a67514a9,ses_75913432,2026-08-23T16:52:13Z,Tennis,Two-Handed Backhand,Beginner,47.2,Dominant arm overpowering stroke
+sr_15bb3016,ses_75913432,2026-08-23T16:59:28Z,Tennis,Two-Handed Backhand,Beginner,48.5,Dominant arm overpowering stroke
+sr_526c66ae,ses_75913432,2026-08-23T17:05:28Z,Tennis,Forehand Topspin,Beginner,54.4,Contact point behind front hip
+sr_0abaa0de,ses_ae90b1c4,2026-08-23T19:26:57Z,Boxing,Lead Hook,Beginner,77.2,None
+sr_1efab20f,ses_46536530,2026-08-24T12:06:40Z,Basketball,Defensive Slide,,71.4,High center of gravity
+sr_92274acf,ses_46536530,2026-08-24T12:10:27Z,Basketball,Defensive Slide,,74.7,High center of gravity
+sr_15e20adc,ses_46536530,2026-08-24T12:20:41Z,Basketball,Defensive Slide,,76.4,High center of gravity
+sr_bacc218d,ses_46536530,2026-08-24T12:26:19Z,Basketball,Defensive Slide,,69.6,High center of gravity
+sr_a3f332c2,ses_46536530,2026-08-24T12:34:38Z,Basketball,Defensive Slide,,66.9,Crossing feet on lateral recovery
+sr_4b759973,ses_a6e03830,2026-08-24T17:31:05Z,Table Tennis,Forehand Loop,Beginner,58.9,Arm-only stroke without waist turn
+sr_35b1345e,ses_8cdf13a5,2026-08-24T19:02:20Z,Basketball,Crossover Dribble,Advanced,82.5,High upright chest posture
+sr_15a80916,ses_8cdf13a5,2026-08-24T19:08:46Z,Basketball,Crossover Dribble,Advanced,88.5,None
+sr_35dc6adf,ses_d9bee047,2026-08-24T20:10:18Z,Gym - Bodyweight,Strict Pull-Up,Intermediate,70.2,Kipping legs for chin clearance
+sr_ce73e6c4,ses_d9bee047,2026-08-24T20:18:10Z,Gym - Bodyweight,Strict Pull-Up,Intermediate,72.3,Shortened bottom lockout
+sr_98371c90,ses_44f9e231,2026-08-25T05:40:01Z,Golf,Driver Swing,Advanced,84.4,Early extension through impact
+sr_dca747a3,ses_44f9e231,2026-08-25T05:42:26Z,Golf,Driver Swing,Advanced,89.6,Early extension through impact
+sr_b305604d,ses_053b420f,2026-08-25T12:26:11Z,Boxing,Lead Hook,Beginner,59.2,No lead-foot pivot on rotation
+sr_fd80f15c,ses_d9f15107,2026-08-25T17:21:44Z,Pickleball,Forehand Drive,Beginner,66.5,Late paddle preparation
+sr_b1557db5,ses_60eaa819,2026-08-25T21:05:52Z,Soccer,First-Touch Control,Intermediate,77.2,Body closed off from field view
+sr_f42f9329,ses_60eaa819,2026-08-25T21:12:45Z,Soccer,First-Touch Control,Intermediate,78.4,None
+sr_990e741f,ses_60eaa819,2026-08-25T21:22:21Z,Soccer,First-Touch Control,Intermediate,78.4,None
+sr_995dc78a,ses_668fc855,2026-08-26T01:24:01Z,Gym - Free Weights,Barbell Back Squat,Intermediate,81.8,Squat depth above parallel
+sr_935c30c6,ses_be1b6643,2026-08-26T10:48:33Z,Gym - Bodyweight,Strict Pull-Up,Beginner,70.4,Kipping legs for chin clearance
+sr_a943dbb4,ses_be1b6643,2026-08-26T10:57:51Z,Gym - Bodyweight,Strict Pull-Up,Beginner,69.8,Kipping legs for chin clearance
+sr_4e869d64,ses_be1b6643,2026-08-26T11:00:24Z,Gym - Bodyweight,Strict Pull-Up,Beginner,77.6,Shrugged shoulders at bottom
+sr_636ca386,ses_8c0f3ff0,2026-08-26T21:04:12Z,Soccer,First-Touch Control,Intermediate,63.5,Body closed off from field view
+sr_2cf06fbd,ses_3afd4890,2026-08-26T22:50:46Z,Golf,Bunker Shot,Beginner,66.5,Decelerating through sand
+sr_79e49789,ses_3afd4890,2026-08-26T22:58:21Z,Golf,Bunker Shot,Beginner,70.0,None
+sr_56b01540,ses_3afd4890,2026-08-26T23:02:08Z,Golf,Bunker Shot,Beginner,67.6,Decelerating through sand
+sr_c774e221,ses_34d1378d,2026-08-26T23:32:29Z,Basketball,Jump Shot,Beginner,71.0,Low set point on release
+sr_caa6d6ba,ses_34d1378d,2026-08-26T23:34:17Z,Basketball,Jump Shot,Beginner,74.2,Shooting elbow flaring outward
+sr_0f3a07fe,ses_74db97f3,2026-08-27T16:41:08Z,Golf,Putting Stroke,Intermediate,70.6,Inconsistent tempo ratio
+sr_95ffd670,ses_87870eaf,2026-08-27T22:13:22Z,Golf,7-Iron Approach,Beginner,65.8,Over-the-top downswing path
+sr_b72fdbf6,ses_87870eaf,2026-08-27T22:19:48Z,Golf,Pitch Shot,Beginner,71.6,Weight falling onto trail heel
+sr_00e1ee04,ses_4c36974c,2026-08-27T23:26:34Z,Basketball,Jump Shot,Beginner,69.9,Narrow unbalanced landing base
+sr_6d5bd0f6,ses_4c36974c,2026-08-27T23:31:35Z,Basketball,Jump Shot,Beginner,74.5,Narrow unbalanced landing base
+sr_bb7f31ef,ses_4c36974c,2026-08-27T23:34:00Z,Basketball,Jump Shot,Beginner,72.2,Narrow unbalanced landing base
+sr_5733bec4,ses_4c36974c,2026-08-27T23:41:03Z,Basketball,Jump Shot,Beginner,78.5,Narrow unbalanced landing base
+sr_58f33e1f,ses_4c36974c,2026-08-27T23:48:36Z,Basketball,Jump Shot,Beginner,78.9,None
+sr_4c03ff11,ses_b08e1a1a,2026-08-28T00:28:29Z,Boxing,Lead Hook,Intermediate,76.9,No lead-foot pivot on rotation
+sr_30882fcb,ses_5dd0ac45,2026-08-28T11:28:21Z,Basketball,Free Throw,Intermediate,59.0,Incomplete wrist follow-through
+sr_c6673d1c,ses_6dc34447,2026-08-28T19:27:01Z,Baseball,Overhand Pitch,Beginner,55.5,Early trunk rotation
+sr_83613057,ses_34a31b5a,2026-08-28T19:51:25Z,Gym - Free Weights,Dumbbell Romanian Deadlift,Beginner,52.9,Weights drifting forward of thighs
+sr_f22ff973,ses_a45290c2,2026-08-29T05:43:51Z,Golf,7-Iron Approach,Intermediate,66.0,Over-the-top downswing path
+sr_0befcc2f,ses_a45290c2,2026-08-29T05:45:35Z,Golf,7-Iron Approach,Intermediate,27.5,Partial camera frame occlusion
+sr_2e35abe1,ses_a45290c2,2026-08-29T05:56:23Z,Golf,7-Iron Approach,Intermediate,66.7,Thin contact posture rise
+sr_8d0e62bb,ses_39b7b22b,2026-08-29T14:28:55Z,Gym - Bodyweight,Bulgarian Split Squat,Beginner,56.7,Knee caving medially
+sr_9858984f,ses_07acab4f,2026-08-30T11:38:12Z,Running,100m Sprint Start,Advanced,83.0,Popping torso upright too early
+sr_8c5fb567,ses_07acab4f,2026-08-30T11:40:54Z,Running,100m Sprint Start,Advanced,82.7,Popping torso upright too early
+sr_a23dfc05,ses_07acab4f,2026-08-30T11:44:07Z,Running,100m Sprint Start,Advanced,87.8,None
+sr_1373fa35,ses_3bf66351,2026-08-30T13:53:03Z,Gym - Machines,Lat Pulldown,Intermediate,81.0,None
+sr_8673d530,ses_2a244c64,2026-08-30T15:55:33Z,Tennis,Forehand Topspin,Intermediate,84.6,Late hip rotation
+sr_ce3c6655,ses_2a244c64,2026-08-30T16:02:03Z,Tennis,Forehand Topspin,Intermediate,93.8,None
+sr_148faffb,ses_2a244c64,2026-08-30T16:05:51Z,Tennis,Forehand Topspin,Intermediate,97.3,Late hip rotation
+sr_a8d28169,ses_f1f7358b,2026-08-30T18:37:01Z,Pickleball,Third-Shot Drop,Beginner,62.6,Hitting while moving forward
+sr_bcf58868,ses_c5c38401,2026-08-30T18:38:31Z,MMA,Guard Pass,Intermediate,88.2,None
+sr_f33a1798,ses_c5c38401,2026-08-30T18:42:27Z,MMA,Guard Pass,Intermediate,94.6,Posture broken forward too low
+sr_e0cc0ef6,ses_c5c38401,2026-08-30T18:46:24Z,MMA,Guard Pass,Intermediate,91.2,None
+sr_7d3e8f4f,ses_c5c38401,2026-08-30T18:50:14Z,MMA,Cage Wall-Walk,Intermediate,92.5,None
+sr_ec89d720,ses_c5c38401,2026-08-30T18:57:32Z,MMA,Double-Leg Takedown,Intermediate,88.3,Trailing leg dragging on drive
+sr_7876ffb5,ses_5ac4d6a5,2026-08-31T00:20:27Z,Golf,Driver Swing,Beginner,67.3,Over-the-top downswing path
+sr_94fb8d1d,ses_9396fadc,2026-08-31T10:15:12Z,Golf,Pitch Shot,Intermediate,60.4,Excessive wrist flip
+sr_43d3f09d,ses_9396fadc,2026-08-31T10:22:29Z,Golf,Pitch Shot,Intermediate,61.5,Weight falling onto trail heel
+sr_ffa3c7e4,ses_c9559b36,2026-09-01T01:04:55Z,Skiing,Mogul Absorption,Advanced,85.5,None
+sr_1d19bd04,ses_c9559b36,2026-09-01T01:07:34Z,Skiing,Mogul Absorption,Advanced,92.2,None
+sr_259936ba,ses_2206029d,2026-09-01T15:17:26Z,Gym - Free Weights,Barbell Back Squat,Intermediate,90.5,Knee valgus out of the hole
+sr_af80cbef,ses_2206029d,2026-09-01T15:20:39Z,Gym - Free Weights,Conventional Deadlift,Intermediate,92.5,None
+sr_bbc19058,ses_2206029d,2026-09-01T15:27:08Z,Gym - Free Weights,Barbell Back Squat,Intermediate,85.6,None
+sr_1be3c4ae,ses_5e3f4f60,2026-09-01T15:30:55Z,Golf,Bunker Shot,Beginner,78.5,Steep digging entry angle
+sr_539bd4d0,ses_5e3f4f60,2026-09-01T15:39:27Z,Golf,Bunker Shot,Beginner,79.5,Steep digging entry angle
+sr_7eb70043,ses_5e3f4f60,2026-09-01T15:47:46Z,Golf,Bunker Shot,Beginner,81.1,Steep digging entry angle
+sr_bdd5067c,ses_b7d0605d,2026-09-01T19:33:51Z,Soccer,Instep Shot,Beginner,47.8,Shortened follow-through
+sr_e4d416aa,ses_b7d0605d,2026-09-01T19:40:32Z,Soccer,Instep Shot,Beginner,47.7,Leaning backward on strike
+sr_1a3e4087,ses_b7d0605d,2026-09-01T19:42:33Z,Soccer,Instep Shot,Beginner,45.9,Plant foot too far behind ball
+sr_8999ee2a,ses_c1d1fb6f,2026-09-01T20:10:18Z,Basketball,Jump Shot,Intermediate,78.2,Shooting elbow flaring outward
+sr_c1ebf61b,ses_c1d1fb6f,2026-09-01T20:14:18Z,Basketball,Jump Shot,Intermediate,75.7,Inconsistent guide-hand thumb flick
+sr_662ec39a,ses_751690ea,2026-09-02T01:34:58Z,Tennis,Two-Handed Backhand,,80.5,Dominant arm overpowering stroke
+sr_c77c5fbc,ses_751690ea,2026-09-02T01:42:29Z,Tennis,Two-Handed Backhand,,77.4,Dominant arm overpowering stroke
+sr_dec9d164,ses_751690ea,2026-09-02T01:53:03Z,Tennis,Two-Handed Backhand,,77.2,Dominant arm overpowering stroke
+sr_1f1a7321,ses_751690ea,2026-09-02T01:55:30Z,Tennis,Two-Handed Backhand,,81.5,Dominant arm overpowering stroke
+sr_65aa9e9e,ses_751690ea,2026-09-02T02:05:57Z,Tennis,Two-Handed Backhand,,80.5,Open stance on contact
+sr_6787f261,ses_7cd55c0f,2026-09-02T04:54:24Z,Rugby,Spin Pass,Beginner,70.4,Pulling ball back across hips first
+sr_87955114,ses_7cd55c0f,2026-09-02T05:01:34Z,Rugby,Spin Pass,Beginner,75.7,Pulling ball back across hips first
+sr_088b0afd,ses_7cd55c0f,2026-09-02T05:04:44Z,Rugby,Spin Pass,Beginner,73.5,Pulling ball back across hips first
+sr_5a909937,ses_7cd55c0f,2026-09-02T05:07:59Z,Rugby,Spin Pass,Beginner,75.0,Square feet limiting hip follow
+sr_69ab1c78,ses_7cd55c0f,2026-09-02T05:14:21Z,Rugby,Spin Pass,Beginner,75.1,Pulling ball back across hips first
+sr_42ecb6f0,ses_8f43f49e,2026-09-03T18:58:35Z,Basketball,Jump Shot,Intermediate,81.6,None
+sr_50b9afc3,ses_5c471376,2026-09-04T23:22:26Z,Volleyball,Approach Spike,Intermediate,70.1,Late arm-swing draw
+sr_3ef1ed73,ses_5c471376,2026-09-04T23:32:34Z,Volleyball,Approach Spike,Intermediate,72.4,Late arm-swing draw
+sr_96e6c1b5,ses_99acdf20,2026-09-05T12:24:09Z,Gym - Free Weights,Conventional Deadlift,Beginner,72.6,Hips shooting up before bar leaves floor
+sr_d6dfb805,ses_99acdf20,2026-09-05T12:26:12Z,Gym - Free Weights,Conventional Deadlift,Beginner,72.6,Bar drifting away from shins
+sr_1898e1d5,ses_1e1b6812,2026-09-05T12:39:19Z,Baseball,Ground Ball Field,Beginner,50.7,Stabbing glove instead of funneling
+sr_ab7030ec,ses_47f3e374,2026-09-05T14:12:04Z,Running,Distance Stride,Beginner,51.8,Excessive vertical oscillation
+sr_eb06c512,ses_47f3e374,2026-09-05T14:21:22Z,Running,Distance Stride,Beginner,47.3,Cross-body arm swing
+sr_639f46ac,ses_d1fae94f,2026-09-05T15:57:46Z,Soccer,Instep Shot,Beginner,50.6,Plant foot too far behind ball
+sr_8b62e82f,ses_d1fae94f,2026-09-05T16:06:45Z,Soccer,Instep Shot,Beginner,54.5,Plant foot too far behind ball
+sr_bdcea764,ses_d1fae94f,2026-09-05T16:16:08Z,Soccer,Corner Kick,Beginner,55.1,Insufficient hip wrap on whip
+sr_639547af,ses_99973ad5,2026-09-05T16:24:10Z,MMA,Double-Leg Takedown,Beginner,70.0,Hips too high on penetration
+sr_eac17c25,ses_99973ad5,2026-09-05T16:33:59Z,MMA,Double-Leg Takedown,Beginner,71.3,Head positioned down instead of up
+sr_76f89e5a,ses_0e0ed0b5,2026-09-05T17:02:59Z,Gym - Bodyweight,Bulgarian Split Squat,Intermediate,71.6,Front heel lifting during descent
+sr_54cce3ae,ses_ab2d9b27,2026-09-05T17:06:33Z,Pickleball,Underhand Serve,Beginner,71.2,Inconsistent contact height
+sr_a41055f2,ses_5346c80e,2026-09-05T17:44:01Z,Basketball,Free Throw,Advanced,96.7,Incomplete wrist follow-through
+sr_b7d6a018,ses_5346c80e,2026-09-05T17:50:01Z,Basketball,Free Throw,Advanced,93.6,Incomplete wrist follow-through
+sr_94f39d70,ses_5346c80e,2026-09-05T17:53:50Z,Basketball,Free Throw,Advanced,94.4,Incomplete wrist follow-through
+sr_7b882e1d,ses_5346c80e,2026-09-05T18:03:22Z,Basketball,Free Throw,Advanced,98.4,None
+sr_ab4f41b4,ses_7b53b662,2026-09-06T09:37:40Z,Football,Quarterback Throw,Intermediate,92.0,None
+sr_39e430f6,ses_4ec6feff,2026-09-06T12:04:00Z,Running,Distance Stride,Beginner,67.6,Heel striking ahead of center of mass
+sr_ed9a5b7d,ses_4ec6feff,2026-09-06T12:09:40Z,Running,Distance Stride,Beginner,72.7,Cross-body arm swing
+sr_9238ecae,ses_b5ae4185,2026-09-06T15:57:44Z,Soccer,Defensive Jockey,Intermediate,76.1,Flat-footed square stance
+sr_0521590f,ses_b5ae4185,2026-09-06T16:00:13Z,Soccer,Defensive Jockey,Intermediate,79.0,Flat-footed square stance
+sr_3fafd11f,ses_b5ae4185,2026-09-06T16:04:48Z,Soccer,Defensive Jockey,Intermediate,77.5,None
+sr_14becfbf,ses_8fa01e6a,2026-09-07T00:32:42Z,Basketball,Jump Shot,Intermediate,87.2,Inconsistent guide-hand thumb flick
+sr_af17c360,ses_8fa01e6a,2026-09-07T00:40:14Z,Basketball,Jump Shot,Intermediate,86.4,None
+sr_6a20b49b,ses_8fa01e6a,2026-09-07T00:42:30Z,Basketball,Jump Shot,Intermediate,87.4,Inconsistent guide-hand thumb flick
+sr_87631422,ses_c4a46258,2026-09-07T18:08:14Z,MMA,Sprawl Defense,Advanced,90.9,None
+sr_e30a9d23,ses_2b4d841f,2026-09-07T20:17:03Z,Gym - Bodyweight,Bulgarian Split Squat,Intermediate,87.3,Front heel lifting during descent
+sr_5f7d5adf,ses_2b4d841f,2026-09-07T20:22:24Z,Gym - Bodyweight,Bulgarian Split Squat,Intermediate,87.1,None
+sr_c25af404,ses_2b4d841f,2026-09-07T20:30:00Z,Gym - Bodyweight,Bulgarian Split Squat,Intermediate,85.1,Front heel lifting during descent
+sr_018d2c5f,ses_2b4d841f,2026-09-07T20:33:47Z,Gym - Bodyweight,Bulgarian Split Squat,Intermediate,83.4,Front heel lifting during descent
+sr_ccfbea5d,ses_2b4d841f,2026-09-07T20:36:23Z,Gym - Bodyweight,Bulgarian Split Squat,Intermediate,89.7,Front heel lifting during descent
+sr_fb46079f,ses_5a63c9b5,2026-09-07T23:03:40Z,Basketball,Jump Shot,Beginner,54.8,Shooting elbow flaring outward
+sr_fa0aa71a,ses_38af71d9,2026-09-08T06:56:41Z,Swimming,Flip Turn Push-Off,Intermediate,74.3,Shallow streamline breakout angle
+sr_c8624c6e,ses_38af71d9,2026-09-08T07:04:14Z,Swimming,Freestyle Stroke,Intermediate,70.9,Crossing centerline on hand entry
+sr_d8b7b5bc,ses_38af71d9,2026-09-08T07:07:46Z,Swimming,Flip Turn Push-Off,Intermediate,74.5,Tucking too far from wall
+sr_a0a2877a,ses_37222721,2026-09-08T12:44:39Z,Gym - Machines,Lat Pulldown,,72.6,Excessive torso swing backward
+sr_db20850d,ses_8dd98452,2026-09-08T15:49:52Z,Gym - Bodyweight,Push-Up,Intermediate,76.2,Hips sagging below torso line
+sr_42c2638e,ses_8dd98452,2026-09-08T15:52:44Z,Gym - Bodyweight,Push-Up,Intermediate,74.3,Hips sagging below torso line
+sr_54df7b23,ses_942ef654,2026-09-08T18:45:37Z,Gym - Free Weights,Conventional Deadlift,Beginner,56.4,Bar drifting away from shins
+sr_8167d69a,ses_f21f3391,2026-09-08T23:57:13Z,Boxing,Lead Hook,Intermediate,68.2,Dropping rear guard hand
+sr_60c5dca9,ses_1e41eca6,2026-09-09T23:30:26Z,Gym - Machines,Hack Squat,,67.5,Heels lifting off footplate
+sr_98920b40,ses_1454fcf9,2026-09-09T23:39:16Z,Gym - Machines,Lat Pulldown,Beginner,42.6,Shrugged traps initiating pull
+sr_58a5cd8f,ses_8d5ff8c6,2026-09-10T10:40:57Z,Pickleball,Third-Shot Drop,Intermediate,75.4,Excessive wrist swing on lift
+sr_25bf4f58,ses_8d5ff8c6,2026-09-10T10:47:03Z,Pickleball,Third-Shot Drop,Intermediate,78.2,Excessive wrist swing on lift
+sr_6e4ba9bb,ses_8d5ff8c6,2026-09-10T10:53:42Z,Pickleball,Third-Shot Drop,Intermediate,81.7,None
+sr_2c9e5ac9,ses_3659bf07,2026-09-10T11:16:13Z,Boxing,Slip and Counter,Beginner,54.5,Eyes closing on incoming slip
+sr_cf4000ca,ses_3659bf07,2026-09-10T11:19:30Z,Boxing,Slip and Counter,Beginner,61.7,Eyes closing on incoming slip
+sr_313b4a34,ses_7d6d9bfc,2026-09-10T12:32:12Z,Tennis,Overhead Smash,Intermediate,86.5,Poor non-dominant arm tracking
+sr_77baa7bf,ses_7d6d9bfc,2026-09-10T12:39:21Z,Tennis,Overhead Smash,Intermediate,87.0,None
+sr_6813fd18,ses_0cf6e35d,2026-09-10T19:48:03Z,Golf,Pitch Shot,Intermediate,73.5,Excessive wrist flip
+sr_de3afa09,ses_0cf6e35d,2026-09-10T19:56:58Z,Golf,Pitch Shot,Intermediate,70.6,Excessive wrist flip
+sr_9afa0219,ses_c2be8575,2026-09-10T21:17:47Z,Soccer,First-Touch Control,Beginner,63.7,Stiff receiving foot bounce
+sr_309bc900,ses_0c3ee2d9,2026-09-11T06:03:21Z,Running,100m Sprint Start,Beginner,51.8,Overstriding first three steps
+sr_7f7411fb,ses_0c3ee2d9,2026-09-11T06:04:53Z,Running,100m Sprint Start,Beginner,50.7,Overstriding first three steps
+sr_f1c781ba,ses_0c3ee2d9,2026-09-11T06:14:04Z,Running,100m Sprint Start,Beginner,49.9,Incomplete triple extension
+sr_3dc2a4ca,ses_529f9ba3,2026-09-11T13:27:26Z,Pickleball,Kitchen Dink,Intermediate,64.1,Standing upright instead of knee bend
+sr_007d1af5,ses_529f9ba3,2026-09-11T13:36:20Z,Pickleball,Kitchen Dink,Intermediate,66.5,Standing upright instead of knee bend
+sr_95f18fb4,ses_529f9ba3,2026-09-11T13:44:46Z,Pickleball,Kitchen Dink,Intermediate,73.1,Popping paddle face open at impact
+sr_bb708561,ses_529f9ba3,2026-09-11T13:50:12Z,Pickleball,Kitchen Dink,Intermediate,74.0,Standing upright instead of knee bend
+sr_675e386e,ses_529f9ba3,2026-09-11T13:53:35Z,Pickleball,Kitchen Dink,Intermediate,71.5,Standing upright instead of knee bend
+sr_6248dcd1,ses_4ce4e2d3,2026-09-11T21:09:29Z,Golf,Driver Swing,Intermediate,66.6,Weight stuck on trail foot
+sr_9adfea3e,ses_4ce4e2d3,2026-09-11T21:17:26Z,Golf,7-Iron Approach,Intermediate,70.0,Early wrist release (casting)
+sr_db5fa399,ses_90475801,2026-09-12T09:58:31Z,Snowboarding,Switch Transition,Beginner,61.7,Trailing arm swinging wide
+sr_f4c57188,ses_90475801,2026-09-12T10:06:19Z,Snowboarding,Switch Transition,Beginner,56.5,Trailing arm swinging wide
+sr_de44b8cc,ses_0b7cf6f3,2026-09-12T11:51:37Z,Football,Quarterback Throw,Intermediate,87.0,None
+sr_495e6b9d,ses_4fe7c2d1,2026-09-12T13:42:05Z,Soccer,Instep Shot,Intermediate,86.9,Leaning backward on strike
+sr_8aa88883,ses_1cd212f3,2026-09-12T17:52:10Z,Gym - Free Weights,Conventional Deadlift,Advanced,96.0,Lumbar flexion off the floor
+sr_abd97db7,ses_4b3698b1,2026-09-13T18:21:46Z,Gym - Bodyweight,Push-Up,Advanced,91.5,None
+sr_4b80d35a,ses_4b3698b1,2026-09-13T18:30:33Z,Gym - Bodyweight,Push-Up,Advanced,96.9,None
+sr_7efbcdd9,ses_d5e18cfa,2026-09-13T20:17:22Z,Basketball,Jump Shot,Intermediate,67.3,Inconsistent guide-hand thumb flick
+sr_74206924,ses_6fd3ea19,2026-09-14T04:41:56Z,Golf,Driver Swing,Beginner,70.1,Early extension through impact
+sr_83fdd33b,ses_aa60efa3,2026-09-14T14:59:00Z,Gym - Free Weights,Flat Bench Press,Beginner,62.8,Elbows flaring past 75 degrees
+sr_eea07947,ses_12630371,2026-09-14T20:50:12Z,Basketball,Free Throw,Beginner,71.5,Inconsistent guide-hand release
+sr_675cafab,ses_12630371,2026-09-14T20:55:34Z,Basketball,Free Throw,Beginner,70.6,Inconsistent guide-hand release
+sr_7fa5d1bf,ses_12630371,2026-09-14T21:05:43Z,Basketball,Free Throw,Beginner,63.0,Incomplete wrist follow-through
+sr_97a91d9c,ses_bbc6dee4,2026-09-15T01:21:37Z,Basketball,Defensive Slide,Beginner,67.4,Heels striking instead of balls of feet
+sr_86a59c14,ses_7e296df0,2026-09-15T12:38:38Z,Muay Thai,Horizontal Elbow,Beginner,50.0,Opposite guard dropping during strike
+sr_f0ddb22a,ses_16f6a075,2026-09-15T18:22:58Z,Soccer,Inside-Foot Pass,Advanced,83.4,Ankle not locked at impact
+sr_4e6a762f,ses_ccd388c9,2026-09-15T21:59:08Z,Golf,Pitch Shot,Beginner,70.0,Decelerating through impact zone
+sr_bd619b70,ses_9f1c550b,2026-09-16T12:10:02Z,Snowboarding,Switch Transition,Beginner,56.8,Trailing arm swinging wide
+sr_58272f0c,ses_856e6b39,2026-09-16T12:18:03Z,Running,Tempo Cadence,Intermediate,64.5,Low cadence overstriding
+sr_1ed84fdd,ses_856e6b39,2026-09-16T12:21:24Z,Running,Tempo Cadence,Intermediate,66.1,Mild pelvic drop on stance
+sr_37312a7a,ses_856e6b39,2026-09-16T12:26:12Z,Running,Tempo Cadence,Intermediate,72.2,Low cadence overstriding
+sr_0b88f6f5,ses_8a7ea715,2026-09-16T14:14:46Z,MMA,Double-Leg Takedown,Intermediate,94.2,None
+sr_e7a263c2,ses_4d8c4ea8,2026-09-16T14:37:02Z,Basketball,Jump Shot,Intermediate,74.0,Narrow unbalanced landing base
+sr_5011fcef,ses_4d8c4ea8,2026-09-16T14:42:20Z,Basketball,Jump Shot,Intermediate,71.9,Shooting elbow flaring outward
+sr_939bfa15,ses_4d8c4ea8,2026-09-16T14:52:31Z,Basketball,Jump Shot,Intermediate,32.0,Shooting elbow flaring outward
+sr_e7059eba,ses_09202116,2026-09-16T18:48:47Z,Gym - Machines,Hack Squat,Beginner,63.6,Partial half-rep depth
+sr_2c76665b,ses_3fba1e1b,2026-09-16T18:51:22Z,Volleyball,Jump Serve,,82.0,Ball toss drifting behind shoulder
+sr_4dcb7fdb,ses_0db8974d,2026-09-16T19:48:21Z,Volleyball,Jump Serve,Beginner,64.5,Inconsistent approach rhythm
+sr_3b313023,ses_0db8974d,2026-09-16T19:51:59Z,Volleyball,Jump Serve,Beginner,65.9,None
+sr_4d933bad,ses_12c1df56,2026-09-16T20:53:45Z,Baseball,Batting Swing,Beginner,56.8,Casting hands away from body
+sr_44da9ba2,ses_6149baa2,2026-09-16T23:30:51Z,Running,Distance Stride,Beginner,84.9,Heel striking ahead of center of mass
+sr_3cebd27c,ses_6149baa2,2026-09-16T23:37:11Z,Running,Distance Stride,Beginner,87.1,Heel striking ahead of center of mass
+sr_464787a2,ses_6149baa2,2026-09-16T23:43:32Z,Running,Distance Stride,Beginner,86.6,Heel striking ahead of center of mass
+sr_59fb86aa,ses_a1448272,2026-09-17T01:03:02Z,Golf,Driver Swing,Intermediate,74.6,Over-the-top downswing path
+sr_66360d2a,ses_a1448272,2026-09-17T01:08:23Z,Golf,Driver Swing,Intermediate,77.4,Over-the-top downswing path
+sr_f221d4a8,ses_a1448272,2026-09-17T01:15:47Z,Golf,Driver Swing,Intermediate,75.0,Over-the-top downswing path
+sr_288b9762,ses_a1448272,2026-09-17T01:20:48Z,Golf,Driver Swing,Intermediate,79.6,Over-the-top downswing path
+sr_479ba6de,ses_a1448272,2026-09-17T01:26:16Z,Golf,Driver Swing,Intermediate,86.6,None
+sr_05dc280c,ses_d9c8133d,2026-09-17T11:41:18Z,MMA,Double-Leg Takedown,Intermediate,75.3,Trailing leg dragging on drive
+sr_0f303a25,ses_d9c8133d,2026-09-17T11:47:38Z,MMA,Double-Leg Takedown,Intermediate,84.1,Trailing leg dragging on drive
+sr_a96bc6bc,ses_d9c8133d,2026-09-17T11:51:23Z,MMA,Double-Leg Takedown,Intermediate,80.5,Reaching with arms before level change
+sr_2e8d8eff,ses_69d352b6,2026-09-17T14:19:25Z,Gym - Machines,Leg Press,Intermediate,75.6,Knee valgus under load
+sr_e109eef1,ses_69d352b6,2026-09-17T14:26:42Z,Gym - Machines,Leg Press,Intermediate,77.6,Knee valgus under load
+sr_280ed4da,ses_67d7c840,2026-09-17T20:12:48Z,Tennis,Split-Step Volley,Intermediate,80.7,Loose wrist angle on impact
+sr_613def9e,ses_67d7c840,2026-09-17T20:18:50Z,Tennis,Forehand Topspin,Intermediate,84.7,Late hip rotation
+sr_868a98b2,ses_67d7c840,2026-09-17T20:22:17Z,Tennis,Split-Step Volley,Intermediate,89.5,None
+sr_8f740650,ses_67d7c840,2026-09-17T20:26:51Z,Tennis,Split-Step Volley,Intermediate,86.0,Late split-step timing
+sr_866f3bcd,ses_f8d79082,2026-09-17T21:22:05Z,Snowboarding,Heelside Carve,Beginner,62.8,Counter-rotating shoulders downhill
+sr_a78f43ba,ses_e55d9955,2026-09-17T21:36:15Z,Soccer,First-Touch Control,Beginner,76.8,Late weight adjustment
+sr_9584c4fb,ses_ae7c548e,2026-09-17T22:49:51Z,Gym - Bodyweight,Bulgarian Split Squat,Advanced,84.3,None
+sr_f06f4aae,ses_ae7c548e,2026-09-17T22:53:50Z,Gym - Bodyweight,Bulgarian Split Squat,Advanced,86.8,None
+sr_9760c672,ses_10f1756b,2026-09-18T00:04:36Z,Golf,Driver Swing,Intermediate,86.2,Weight stuck on trail foot
+sr_933f8c8e,ses_5b99349b,2026-09-18T15:50:36Z,Tennis,Forehand Topspin,Advanced,84.5,Late hip rotation
+sr_85c43550,ses_5b99349b,2026-09-18T15:55:14Z,Tennis,First Serve,Advanced,86.5,None
+sr_c5a01620,ses_5b99349b,2026-09-18T15:57:02Z,Tennis,Forehand Topspin,Advanced,86.6,Late hip rotation
+sr_ed3f164f,ses_5f3e8369,2026-09-18T17:02:24Z,MMA,Guard Pass,Intermediate,68.1,Posture broken forward too low
+sr_8a2bb1ce,ses_ecffa87f,2026-09-18T21:18:18Z,Running,Distance Stride,Beginner,65.3,Heel striking ahead of center of mass
+sr_ddd72165,ses_77a9919e,2026-09-18T21:21:18Z,Soccer,First-Touch Control,Beginner,78.6,Body closed off from field view
+sr_6419fe4d,ses_ecffa87f,2026-09-18T21:23:56Z,Running,Distance Stride,Beginner,69.8,Heel striking ahead of center of mass
+sr_b5acfc29,ses_ecffa87f,2026-09-18T21:33:48Z,Running,Distance Stride,Beginner,64.0,Excessive vertical oscillation
+sr_0252c2df,ses_b20c6ec6,2026-09-18T21:51:12Z,MMA,Cage Wall-Walk,Beginner,80.2,Crossing ankles while climbing
+sr_9ea6ed92,ses_a882f2d3,2026-09-19T08:49:19Z,Soccer,First-Touch Control,Intermediate,71.5,Late weight adjustment
+sr_0752de3f,ses_a882f2d3,2026-09-19T08:53:14Z,Soccer,First-Touch Control,Intermediate,71.3,Late weight adjustment
+sr_a0e195e6,ses_ee2449f6,2026-09-19T10:06:50Z,Swimming,Freestyle Stroke,Beginner,65.9,Crossing centerline on hand entry
+sr_7716626b,ses_ee2449f6,2026-09-19T10:15:38Z,Swimming,Freestyle Stroke,Beginner,66.7,Dropped elbow during catch phase
+sr_dbdf8cb3,ses_7f00f78c,2026-09-19T13:30:07Z,Baseball,Batting Swing,Beginner,73.6,Back elbow dropping into slot early
+sr_a279ad11,ses_7f00f78c,2026-09-19T13:35:07Z,Baseball,Batting Swing,Beginner,73.6,Back elbow dropping into slot early
+sr_f1317de1,ses_e106f7f9,2026-09-19T16:08:41Z,Pickleball,Underhand Serve,Intermediate,71.8,Static weight on back foot
+sr_f4783ba4,ses_4177f171,2026-09-19T16:27:32Z,MMA,Sprawl Defense,Intermediate,86.4,Slow hip drop on level change
+sr_14da226b,ses_4177f171,2026-09-19T16:37:33Z,MMA,Sprawl Defense,Intermediate,84.3,Slow hip drop on level change
+sr_8fd63d76,ses_4177f171,2026-09-19T16:43:33Z,MMA,Sprawl Defense,Intermediate,74.6,Slow hip drop on level change
+sr_cbafb211,ses_6fb86df8,2026-09-19T18:08:34Z,Running,Distance Stride,Beginner,56.9,Cross-body arm swing
+sr_703cf319,ses_6fb86df8,2026-09-19T18:16:45Z,Running,Distance Stride,Beginner,55.2,Cross-body arm swing
+sr_a3902ab2,ses_6fb86df8,2026-09-19T18:25:08Z,Running,Distance Stride,Beginner,59.8,Pelvic drop on mid-stance
+sr_79ed6a13,ses_1ab6368b,2026-09-20T17:23:19Z,Soccer,Defensive Jockey,Advanced,93.3,None
+sr_45d4c6b8,ses_1ab6368b,2026-09-20T17:25:06Z,Soccer,Defensive Jockey,Advanced,96.1,None
+sr_f58a71dd,ses_5cb47936,2026-09-20T18:51:54Z,Golf,7-Iron Approach,Beginner,51.7,Swaying hips off ball
+sr_d9de94a0,ses_91d12a75,2026-09-21T08:39:42Z,MMA,Jab-Cross Combo,Beginner,81.5,Chin elevated during extension
+sr_e7546d47,ses_91d12a75,2026-09-21T08:47:54Z,MMA,Jab-Cross Combo,Beginner,82.6,None
+sr_6a1fa593,ses_91d12a75,2026-09-21T08:56:58Z,MMA,Jab-Cross Combo,Beginner,85.9,Chin elevated during extension
+sr_2d810072,ses_f241fbfc,2026-09-21T21:50:38Z,Yoga,Downward-Facing Dog,Intermediate,78.2,Collapsed arch alignment
+sr_d96a142b,ses_f241fbfc,2026-09-21T21:53:03Z,Yoga,Downward-Facing Dog,Intermediate,78.8,Weight shifted forward over wrists
+sr_13f3827c,ses_d00c072b,2026-09-21T23:56:09Z,Gym - Free Weights,Barbell Back Squat,Intermediate,74.8,Squat depth above parallel
+sr_26e8026c,ses_96a7e589,2026-09-22T16:31:51Z,Pickleball,Third-Shot Drop,Beginner,70.3,Excessive wrist swing on lift
+sr_918270e0,ses_13110a02,2026-09-22T18:06:18Z,Soccer,First-Touch Control,Beginner,74.1,Stiff receiving foot bounce
+sr_fbc46783,ses_13110a02,2026-09-22T18:09:17Z,Soccer,First-Touch Control,Beginner,75.0,Late weight adjustment
+sr_8bdbf99f,ses_38b019ca,2026-09-22T18:31:23Z,Swimming,Butterfly Undulation,Intermediate,88.9,Kicking from knees instead of hips
+sr_965b83d7,ses_1846f97b,2026-09-22T22:01:22Z,Basketball,Jump Shot,Beginner,63.3,Narrow unbalanced landing base
+sr_fda29c86,ses_1846f97b,2026-09-22T22:09:20Z,Basketball,Jump Shot,Beginner,64.9,Inconsistent guide-hand thumb flick
+sr_7c055f27,ses_9307732c,2026-09-23T00:18:50Z,Basketball,Crossover Dribble,Intermediate,78.0,Eyes locked down on ball
+sr_70e295ef,ses_9307732c,2026-09-23T00:26:15Z,Basketball,Crossover Dribble,Intermediate,77.2,Eyes locked down on ball
+sr_2e41a65b,ses_1e5bce6a,2026-09-23T03:56:53Z,Hockey,Wrist Shot,Intermediate,81.1,Incomplete weight transfer
+sr_83f70a3f,ses_f2311667,2026-09-23T13:11:45Z,Basketball,Free Throw,Intermediate,65.0,Knee bend timing disconnect
+sr_e51832ad,ses_f2311667,2026-09-23T13:18:43Z,Basketball,Free Throw,Intermediate,68.5,Knee bend timing disconnect
+sr_093ad583,ses_558dd61e,2026-09-23T15:47:51Z,Baseball,Outfield Throw,Advanced,85.2,None
+sr_61807efa,ses_558dd61e,2026-09-23T15:51:28Z,Baseball,Outfield Throw,Advanced,80.8,Shortened follow-through
+sr_e41bcd34,ses_558dd61e,2026-09-23T16:00:25Z,Baseball,Outfield Throw,Advanced,84.5,Shortened follow-through
+sr_ae9d4a73,ses_558dd61e,2026-09-23T16:10:21Z,Baseball,Outfield Throw,Advanced,87.0,None
+sr_4cbfd656,ses_127fd8c2,2026-09-23T16:40:09Z,Golf,Pitch Shot,Intermediate,72.5,Excessive wrist flip
+sr_db4f8feb,ses_127fd8c2,2026-09-23T16:48:03Z,Golf,Pitch Shot,Intermediate,78.8,Decelerating through impact zone
+sr_59771c7c,ses_5ce86b7a,2026-09-24T07:46:46Z,Running,Tempo Cadence,Advanced,85.0,None
+sr_d11ffb55,ses_5ce86b7a,2026-09-24T07:48:58Z,Running,Tempo Cadence,Advanced,88.0,None
+sr_69c0d7ed,ses_5ce86b7a,2026-09-24T07:51:56Z,Running,Tempo Cadence,Advanced,83.0,Mild pelvic drop on stance
+sr_64c09f37,ses_130b77c8,2026-09-24T12:46:49Z,Gym - Bodyweight,Push-Up,Intermediate,79.1,Hips sagging below torso line
+sr_b8fcbeca,ses_65121012,2026-09-24T19:29:23Z,Golf,7-Iron Approach,Intermediate,82.1,Early wrist release (casting)
+sr_a5f82a67,ses_65121012,2026-09-24T19:33:37Z,Golf,7-Iron Approach,Intermediate,81.8,Over-the-top downswing path
+sr_078dbf47,ses_e061e638,2026-09-24T20:52:37Z,Soccer,Instep Shot,Intermediate,75.0,None
+sr_7b597f76,ses_e061e638,2026-09-24T20:54:51Z,Soccer,Instep Shot,Intermediate,82.8,Leaning backward on strike
+sr_7c3a8b7f,ses_a56bca3d,2026-09-24T22:11:34Z,Skateboarding,Kickflip,Beginner,47.7,Weight leaning too far over tail
+sr_975291af,ses_460c637e,2026-09-24T23:30:34Z,Table Tennis,Pendulum Serve,Beginner,30.2,Partial camera frame occlusion
+sr_4af4ccce,ses_0e84a54b,2026-09-25T02:24:40Z,Football,Route Break,Beginner,64.1,Choppy deceleration steps
+sr_d67d5d7c,ses_328feed8,2026-09-25T15:20:20Z,Tennis,First Serve,Beginner,39.8,Limited forearm pronation at contact
+sr_262e9944,ses_afabcdd7,2026-09-25T18:34:38Z,Gym - Free Weights,Barbell Overhead Press,Intermediate,62.8,Bar path looping forward around chin
+sr_fa4b920e,ses_c35cb435,2026-09-26T13:11:07Z,Badminton,Net Drop Shot,Intermediate,60.1,Excessive wrist flick at net
+sr_0cf6c8f0,ses_c35cb435,2026-09-26T13:15:02Z,Badminton,Net Drop Shot,Intermediate,64.1,Excessive wrist flick at net
+sr_16f4fec8,ses_357a9aa7,2026-09-26T16:55:39Z,Swimming,Freestyle Stroke,Beginner,85.4,Dropped elbow during catch phase
+sr_3793906d,ses_357a9aa7,2026-09-26T17:00:28Z,Swimming,Freestyle Stroke,Beginner,90.4,None
+sr_b201dc8d,ses_1041a0fe,2026-09-27T08:15:27Z,Basketball,Jump Shot,Beginner,63.0,Shooting elbow flaring outward
+sr_6e2cf8a5,ses_eba11186,2026-09-27T10:34:29Z,Snowboarding,Ollie Takeoff,Intermediate,81.5,Jumping with both feet simultaneously
+sr_92a5df10,ses_1ac329d8,2026-09-27T12:21:40Z,Basketball,Defensive Slide,Beginner,59.4,High center of gravity
+sr_af78b8c7,ses_2d9cb99b,2026-09-27T16:20:13Z,Tennis,Split-Step Volley,Beginner,70.0,Late split-step timing
+sr_6ae0d770,ses_bef4d0a6,2026-09-27T18:51:12Z,Soccer,Instep Shot,Intermediate,86.2,Leaning backward on strike
+sr_fcf92e0c,ses_ae193f62,2026-09-27T18:57:57Z,Running,Distance Stride,Beginner,46.4,Heel striking ahead of center of mass
+sr_eae106d4,ses_bef4d0a6,2026-09-27T18:58:25Z,Soccer,Instep Shot,Intermediate,91.3,None
+sr_3e2e7183,ses_bef4d0a6,2026-09-27T19:08:44Z,Soccer,Inside-Foot Pass,Intermediate,97.5,None
+sr_95fdf23b,ses_b592583c,2026-09-27T20:47:35Z,Soccer,Instep Shot,Beginner,63.5,Ankle not locked at impact
+sr_5222e007,ses_b592583c,2026-09-27T20:54:12Z,Soccer,Instep Shot,Beginner,63.6,Shortened follow-through
+sr_d6080659,ses_b592583c,2026-09-27T20:57:51Z,Soccer,Inside-Foot Pass,Beginner,77.3,Ankle not locked at impact
+sr_08d24b85,ses_d5f5b95d,2026-09-28T02:10:47Z,Muay Thai,Clinch Knee Strike,Intermediate,85.5,Elbows flaring outside control
+sr_1267a01f,ses_0423a363,2026-09-28T07:20:02Z,Basketball,Jump Shot,Beginner,50.5,Inconsistent guide-hand thumb flick
+sr_1ec284b1,ses_19a1c9cd,2026-09-28T20:27:23Z,Skateboarding,Ollie,Intermediate,84.1,None
+sr_28c28b52,ses_19a1c9cd,2026-09-28T20:31:19Z,Skateboarding,Kickflip,Intermediate,89.2,None
+sr_55fd451f,ses_19a1c9cd,2026-09-28T20:33:35Z,Skateboarding,Ollie,Intermediate,87.9,None
+sr_b1fcff96,ses_7895402f,2026-09-29T00:03:35Z,Gym - Free Weights,Barbell Overhead Press,Beginner,55.9,Excessive lower-back rib flare
+sr_449308a7,ses_3ce175c1,2026-09-29T00:17:40Z,Golf,Driver Swing,Beginner,65.1,Early extension through impact
+sr_8a21d027,ses_3ce175c1,2026-09-29T00:21:52Z,Golf,Driver Swing,Beginner,66.7,Loss of spine angle
+sr_a1c6f365,ses_dcedea88,2026-09-29T01:52:36Z,Tennis,Forehand Topspin,Advanced,95.3,None
+sr_e3101056,ses_dcedea88,2026-09-29T01:55:58Z,Tennis,Forehand Topspin,Advanced,97.3,Late hip rotation
+sr_dff080ac,ses_dcedea88,2026-09-29T02:04:44Z,Tennis,Forehand Topspin,Advanced,98.4,Late hip rotation
+sr_97042df1,ses_8114b954,2026-09-29T07:44:12Z,Gym - Bodyweight,Push-Up,Advanced,76.0,Hips sagging below torso line
+sr_18da00ee,ses_ab0112a0,2026-09-29T14:56:11Z,MMA,Double-Leg Takedown,Beginner,68.6,Head positioned down instead of up
+sr_7c224455,ses_ab0112a0,2026-09-29T14:58:09Z,MMA,Double-Leg Takedown,Beginner,77.3,Reaching with arms before level change
+sr_d4fe4ec9,ses_58fc3af0,2026-09-29T17:59:49Z,MMA,Jab-Cross Combo,Advanced,85.5,None
+sr_0e748ba3,ses_58fc3af0,2026-09-29T18:07:36Z,MMA,Cage Wall-Walk,Advanced,83.5,Crossing ankles while climbing
+sr_ede3aa1f,ses_58fc3af0,2026-09-29T18:11:18Z,MMA,Jab-Cross Combo,Advanced,83.7,Dropping lead hand after jab
+sr_b44a97e3,ses_f17a7636,2026-09-29T19:17:06Z,Tennis,First Serve,,69.3,Foot fault weight drift
+sr_f5cfeb98,ses_f17a7636,2026-09-29T19:19:54Z,Tennis,First Serve,,72.5,Low ball toss height
+sr_368b7ba9,ses_c71b1ba9,2026-09-29T21:23:30Z,MMA,Sprawl Defense,Beginner,62.4,Slow hip drop on level change
+sr_ed4500c1,ses_c71b1ba9,2026-09-29T21:33:30Z,MMA,Sprawl Defense,Beginner,67.6,Feet flat instead of shoelaces down
+sr_708b4c52,ses_c71b1ba9,2026-09-29T21:37:16Z,MMA,Sprawl Defense,Beginner,58.0,Slow hip drop on level change
+sr_70a463aa,ses_c42d8803,2026-09-30T00:40:00Z,Tennis,Split-Step Volley,Advanced,86.0,Excessive backswing at net
+sr_750c90d5,ses_4e991dbe,2026-09-30T08:40:02Z,Soccer,Instep Shot,Intermediate,85.2,Ankle not locked at impact
+sr_e0a2da48,ses_d47aa693,2026-09-30T10:36:52Z,Running,Tempo Cadence,Intermediate,90.0,Low cadence overstriding
+sr_ccc1590b,ses_e98c0248,2026-09-30T14:08:17Z,Football,Three-Point Stance,Intermediate,85.0,None
+sr_e1026c19,ses_3cc6960e,2026-09-30T20:12:53Z,Basketball,Jump Shot,Intermediate,75.0,Shooting elbow flaring outward
+sr_a051b520,ses_73c1e5c3,2026-10-01T03:46:54Z,Gym - Machines,Lat Pulldown,Intermediate,69.9,Pulling behind neck with forward head
+sr_a3428ee0,ses_24ac8407,2026-10-02T14:31:11Z,Soccer,First-Touch Control,Beginner,62.5,Body closed off from field view
+sr_3bab570b,ses_24ac8407,2026-10-02T14:34:50Z,Soccer,First-Touch Control,Beginner,62.5,Body closed off from field view
+sr_7cfeddaf,ses_24ac8407,2026-10-02T14:39:04Z,Soccer,First-Touch Control,Beginner,62.5,Stiff receiving foot bounce
+sr_83826536,ses_24ac8407,2026-10-02T14:48:22Z,Soccer,First-Touch Control,Beginner,29.8,Partial camera frame occlusion
+sr_79773647,ses_01786e34,2026-10-02T19:03:15Z,Wrestling,Hip Heist,Beginner,58.0,Hips staying glued to mat
+sr_2b1b5866,ses_01786e34,2026-10-02T19:08:42Z,Wrestling,Hip Heist,Beginner,53.3,Slow elbow tuck on turn-in
+sr_c86902b2,ses_3d1327c4,2026-10-02T19:22:12Z,MMA,Jab-Cross Combo,Beginner,70.5,Dropping lead hand after jab
+sr_42338a37,ses_3d1327c4,2026-10-02T19:31:09Z,MMA,Jab-Cross Combo,Beginner,67.3,Dropping lead hand after jab
+sr_5aeb81c5,ses_3d1327c4,2026-10-02T19:41:54Z,MMA,Jab-Cross Combo,Beginner,69.8,Dropping lead hand after jab
+sr_f485a5ab,ses_1c732ad0,2026-10-02T19:47:21Z,Volleyball,Approach Spike,Beginner,50.5,Low contact point behind head
+sr_1b72ea24,ses_3d1327c4,2026-10-02T19:49:52Z,MMA,Jab-Cross Combo,Beginner,72.4,Dropping lead hand after jab
+sr_1ee19151,ses_1c732ad0,2026-10-02T19:53:45Z,Volleyball,Approach Spike,Beginner,38.7,Broad-jumping forward into net
+sr_6b8f4e52,ses_1c732ad0,2026-10-02T19:56:39Z,Volleyball,Jump Serve,Beginner,49.5,Ball toss drifting behind shoulder
+sr_e1e51b7f,ses_73b1bc25,2026-10-02T22:51:32Z,Soccer,First-Touch Control,Beginner,73.0,Late weight adjustment
+sr_95021a27,ses_73b1bc25,2026-10-02T22:58:25Z,Soccer,First-Touch Control,Beginner,74.7,Body closed off from field view
+sr_fc40079d,ses_73b1bc25,2026-10-02T23:07:45Z,Soccer,First-Touch Control,Beginner,75.5,Late weight adjustment
+sr_39651db0,ses_d7ecd0c9,2026-10-03T08:37:55Z,Volleyball,Forearm Pass,Beginner,48.3,Standing tall on serve receive
+sr_f8ba20be,ses_0d0ef37a,2026-10-03T11:54:22Z,Hockey,Slap Shot,Beginner,58.8,Bottom hand sliding too high
+sr_cbc9c456,ses_c512593a,2026-10-03T16:48:30Z,Golf,Driver Swing,Intermediate,76.2,Weight stuck on trail foot
+sr_44782613,ses_c512593a,2026-10-03T16:52:41Z,Golf,Driver Swing,Intermediate,72.3,Over-the-top downswing path
+sr_15041590,ses_c512593a,2026-10-03T17:00:32Z,Golf,Driver Swing,Intermediate,78.6,Over-the-top downswing path
+sr_ca0a3df5,ses_c512593a,2026-10-03T17:05:39Z,Golf,Pitch Shot,Intermediate,80.5,Weight falling onto trail heel
+sr_f89cf046,ses_c512593a,2026-10-03T17:10:52Z,Golf,Driver Swing,Intermediate,85.6,Over-the-top downswing path
+sr_853ca140,ses_2f0d49ec,2026-10-03T22:36:12Z,Golf,Driver Swing,Beginner,39.5,Early extension through impact
+sr_16f74665,ses_2f0d49ec,2026-10-03T22:43:41Z,Golf,Driver Swing,Beginner,43.0,Early extension through impact
+sr_38dc4175,ses_2f0d49ec,2026-10-03T22:47:51Z,Golf,Driver Swing,Beginner,40.7,Weight stuck on trail foot
+sr_add443a4,ses_2f0d49ec,2026-10-03T22:57:45Z,Golf,Driver Swing,Beginner,47.0,Early extension through impact
+sr_8235ebc3,ses_3b794b55,2026-10-04T00:30:22Z,Gym - Machines,Hack Squat,Advanced,85.7,None
+sr_642c8bea,ses_3b794b55,2026-10-04T00:35:20Z,Gym - Machines,Hack Squat,Advanced,90.8,None
+sr_3926f152,ses_3b794b55,2026-10-04T00:43:48Z,Gym - Machines,Hack Squat,Advanced,88.6,Partial half-rep depth
+sr_f7309a1d,ses_cb1d9d83,2026-10-04T11:47:33Z,Skiing,Short-Radius Turn,Advanced,87.0,Stiff ankle flexion
+sr_f31c157f,ses_a9373bbf,2026-10-04T16:20:10Z,Pickleball,Third-Shot Drop,Intermediate,86.3,Hitting while moving forward
+sr_182f1cc7,ses_afb28068,2026-10-04T17:25:53Z,Running,100m Sprint Start,Beginner,72.6,Overstriding first three steps
+sr_91b4f69b,ses_ca043d87,2026-10-04T17:59:54Z,Volleyball,Overhead Set,Intermediate,86.5,Elbows splayed too wide
+sr_7f53d584,ses_2e211d48,2026-10-04T19:17:52Z,Running,100m Sprint Start,Beginner,84.2,None
+sr_a6dc69a7,ses_1939d6a9,2026-10-04T21:35:41Z,Pilates,Roll-Up,Intermediate,68.9,Using momentum instead of spinal articulation
+sr_3fb7fab5,ses_7382e191,2026-10-05T01:30:23Z,Table Tennis,Pendulum Serve,Intermediate,74.5,High contact point above net level
+sr_6e113e85,ses_4eed66be,2026-10-05T05:07:43Z,MMA,Double-Leg Takedown,Advanced,80.9,None
+sr_b7e8e3cc,ses_4eed66be,2026-10-05T05:18:22Z,MMA,Double-Leg Takedown,Advanced,83.9,Trailing leg dragging on drive
+sr_43ed3b45,ses_2873450d,2026-10-05T11:49:07Z,Swimming,Freestyle Stroke,Beginner,61.8,Dropped elbow during catch phase
+sr_a4c6dfd5,ses_9dd0fa02,2026-10-05T16:50:19Z,Gym - Free Weights,Conventional Deadlift,Beginner,67.4,Bar drifting away from shins
+sr_175c1da8,ses_9dd0fa02,2026-10-05T17:00:14Z,Gym - Free Weights,Conventional Deadlift,Beginner,65.7,Lumbar flexion off the floor
+sr_602ea438,ses_9dd0fa02,2026-10-05T17:05:54Z,Gym - Free Weights,Conventional Deadlift,Beginner,63.8,Bar drifting away from shins
+sr_7f5e2648,ses_ca9bf39f,2026-10-05T18:55:51Z,Hockey,Slap Shot,Intermediate,35.0,Partial camera frame occlusion
+sr_0cc3ebc6,ses_6ca5c4ec,2026-10-05T19:05:07Z,Swimming,Breaststroke Kick,Advanced,78.0,Asymmetric ankle dorsiflexion
+sr_f2429409,ses_e1d695dd,2026-10-05T20:07:47Z,Gym - Free Weights,Barbell Back Squat,Beginner,49.3,Squat depth above parallel
+sr_b9349789,ses_97ca791d,2026-10-06T15:14:59Z,Basketball,Layup Finish,Beginner,50.6,Wrong-foot takeoff mechanics
+sr_37ea205e,ses_1cd984e4,2026-10-07T01:21:09Z,MMA,Guard Pass,Beginner,65.5,Posture broken forward too low
+sr_6aa4c252,ses_c19b899f,2026-10-07T15:40:25Z,Rugby,Spin Pass,Beginner,57.3,Pulling ball back across hips first
+sr_20e8d393,ses_c7e29d45,2026-10-07T22:07:02Z,Volleyball,Jump Serve,Beginner,66.8,Inconsistent approach rhythm
+sr_b6a0f370,ses_c7e29d45,2026-10-07T22:13:48Z,Volleyball,Jump Serve,Beginner,68.8,Inconsistent approach rhythm
+sr_2ed69a07,ses_529e729b,2026-10-07T22:55:24Z,Hockey,Forward Stride,Advanced,78.0,Upright knee angle lacking bend
+sr_d163db7f,ses_529e729b,2026-10-07T23:00:30Z,Hockey,Forward Stride,Advanced,83.9,Upright knee angle lacking bend
+sr_446ccf68,ses_39bdff79,2026-10-08T11:10:40Z,Hockey,Wrist Shot,Intermediate,80.2,Incomplete weight transfer
+sr_a0574998,ses_39bdff79,2026-10-08T11:15:42Z,Hockey,Wrist Shot,Intermediate,79.7,Blade opening too early on release
+sr_8530feea,ses_39bdff79,2026-10-08T11:19:04Z,Hockey,Wrist Shot,Intermediate,79.5,None
+sr_1035d189,ses_56aa2607,2026-10-08T23:23:46Z,Pickleball,Kitchen Dink,Advanced,82.5,Standing upright instead of knee bend
+sr_f16b4d8c,ses_3f573b4e,2026-10-10T02:26:20Z,Baseball,Batting Swing,Intermediate,74.2,Back elbow dropping into slot early
+sr_6384d299,ses_3f573b4e,2026-10-10T02:30:55Z,Baseball,Batting Swing,Intermediate,68.7,Casting hands away from body
+sr_17256016,ses_368438db,2026-10-10T13:29:29Z,Basketball,Layup Finish,Advanced,80.4,None
+sr_f305b397,ses_368438db,2026-10-10T13:39:12Z,Basketball,Layup Finish,Advanced,80.7,Wrong-foot takeoff mechanics
+sr_edb4f639,ses_4796417e,2026-10-10T17:24:19Z,Soccer,First-Touch Control,Intermediate,82.8,Body closed off from field view
+sr_cc46fa9b,ses_4796417e,2026-10-10T17:28:11Z,Soccer,First-Touch Control,Intermediate,89.0,None
+sr_8a4437f2,ses_4796417e,2026-10-10T17:36:01Z,Soccer,First-Touch Control,Intermediate,93.4,None
+sr_a6ac33bb,ses_4796417e,2026-10-10T17:46:22Z,Soccer,Instep Shot,Intermediate,88.2,None
+sr_0b3f03f8,ses_2ade0132,2026-10-10T19:09:12Z,Swimming,Breaststroke Kick,Advanced,79.8,None
+sr_b81c3c38,ses_2ade0132,2026-10-10T19:17:45Z,Swimming,Breaststroke Kick,Advanced,82.8,Asymmetric ankle dorsiflexion
+sr_3ffcb052,ses_2ade0132,2026-10-10T19:27:45Z,Swimming,Flip Turn Push-Off,Advanced,79.5,None
+sr_fd0c005c,ses_8181f181,2026-10-10T21:10:38Z,Basketball,Jump Shot,Intermediate,76.5,Shooting elbow flaring outward
+sr_4b869aa4,ses_8181f181,2026-10-10T21:15:20Z,Basketball,Jump Shot,Intermediate,78.6,Inconsistent guide-hand thumb flick
+sr_de898907,ses_6c9d64a9,2026-10-11T12:33:53Z,Pickleball,Underhand Serve,Intermediate,75.4,Static weight on back foot
+sr_d9c5a12d,ses_2e09b4af,2026-10-11T14:35:34Z,Gym - Free Weights,Barbell Back Squat,Intermediate,89.2,Squat depth above parallel
+sr_1a61f728,ses_2e09b4af,2026-10-11T14:41:10Z,Gym - Free Weights,Conventional Deadlift,Intermediate,90.0,None
+sr_1bd647b4,ses_0ed228c3,2026-10-11T14:41:42Z,Gym - Free Weights,Flat Bench Press,Advanced,79.5,Unstable scapular retraction
+sr_6b0f45ef,ses_9bd8806d,2026-10-11T17:18:52Z,MMA,Jab-Cross Combo,Advanced,83.5,Narrow linear stance
+sr_35402ef6,ses_85b03094,2026-10-11T20:17:02Z,Basketball,Jump Shot,Intermediate,65.7,Shooting elbow flaring outward
+sr_8bfa1430,ses_ddd472f9,2026-10-11T23:18:44Z,MMA,Sprawl Defense,Intermediate,83.2,Hands missing underhook frame
+sr_4892f1e5,ses_03166a9a,2026-10-12T00:55:46Z,Basketball,Defensive Slide,Beginner,63.9,None
+sr_9ba91f65,ses_03166a9a,2026-10-12T01:00:57Z,Basketball,Jump Shot,Beginner,61.0,Inconsistent guide-hand thumb flick
+sr_48e473f4,ses_52c1882f,2026-10-12T09:29:31Z,Skiing,Short-Radius Turn,Advanced,76.8,Upper body rotating with skis
+sr_82f2816d,ses_52c1882f,2026-10-12T09:37:00Z,Skiing,Tuck Position,Advanced,76.2,Elbows flaring outside knees
+sr_a66ccaec,ses_77e0985e,2026-10-12T09:42:16Z,Tennis,First Serve,Intermediate,62.5,Incomplete trophy-position knee bend
+sr_af7a72e9,ses_77e0985e,2026-10-12T09:44:05Z,Tennis,First Serve,Intermediate,61.6,Incomplete trophy-position knee bend
+sr_40296f16,ses_77e0985e,2026-10-12T09:52:20Z,Tennis,First Serve,Intermediate,58.6,Incomplete trophy-position knee bend
+sr_d44a3169,ses_f484f9fc,2026-10-12T18:36:25Z,Basketball,Crossover Dribble,Intermediate,81.9,None
+sr_eed9451e,ses_ab58435d,2026-10-13T10:23:33Z,Soccer,Defensive Jockey,Beginner,64.0,Lunging prematurely on feint
+sr_7e3b4ff6,ses_ab58435d,2026-10-13T10:32:23Z,Soccer,Defensive Jockey,Beginner,62.8,Center of gravity too high
+sr_3e0bd0af,ses_513d00a6,2026-10-13T14:47:01Z,Gym - Free Weights,Flat Bench Press,Beginner,40.1,Elbows flaring past 75 degrees
+sr_9cf0cb64,ses_9600b3b3,2026-10-13T20:31:52Z,Golf,Putting Stroke,Beginner,64.0,Head lifting before strike
+sr_77efd2f2,ses_9600b3b3,2026-10-13T20:39:18Z,Golf,Pitch Shot,Beginner,67.9,Excessive wrist flip
+sr_42fec8c0,ses_b3c795f8,2026-10-14T00:14:08Z,Pickleball,Third-Shot Drop,Beginner,59.5,Contact point too far behind body
+sr_73ef0794,ses_b3c795f8,2026-10-14T00:15:47Z,Pickleball,Underhand Serve,Beginner,56.1,Inconsistent contact height
+sr_81924766,ses_de1b3aaf,2026-10-14T18:56:10Z,Soccer,Instep Shot,Intermediate,80.2,Plant foot too far behind ball
+sr_0f889874,ses_de1b3aaf,2026-10-14T19:06:01Z,Soccer,Instep Shot,Intermediate,87.0,None
+sr_c2d4ed11,ses_de1b3aaf,2026-10-14T19:07:55Z,Soccer,Instep Shot,Intermediate,86.3,None
+sr_98b184dc,ses_9c8641b8,2026-10-14T23:31:23Z,Golf,7-Iron Approach,Beginner,42.3,Early wrist release (casting)
+sr_d060e5be,ses_d3f72b95,2026-10-14T23:36:51Z,Soccer,Corner Kick,,75.5,Insufficient hip wrap on whip
+sr_4906c93c,ses_d3f72b95,2026-10-14T23:40:21Z,Soccer,Corner Kick,,71.7,Insufficient hip wrap on whip
+sr_3960f9ea,ses_9c8641b8,2026-10-14T23:40:38Z,Golf,7-Iron Approach,Beginner,47.6,Swaying hips off ball
+sr_e15e0628,ses_690c5748,2026-10-15T01:12:08Z,MMA,Double-Leg Takedown,Beginner,70.5,Reaching with arms before level change
+sr_1a7ef91d,ses_690c5748,2026-10-15T01:16:31Z,MMA,Double-Leg Takedown,Beginner,73.8,Reaching with arms before level change
+sr_fa0639f7,ses_690c5748,2026-10-15T01:20:46Z,MMA,Double-Leg Takedown,Beginner,77.6,Reaching with arms before level change
+sr_9b6010a4,ses_690c5748,2026-10-15T01:22:23Z,MMA,Double-Leg Takedown,Beginner,76.5,Head positioned down instead of up
+sr_d36c9a56,ses_690c5748,2026-10-15T01:32:04Z,MMA,Double-Leg Takedown,Beginner,79.6,None
+sr_5bdd3a5a,ses_d77ad90c,2026-10-16T08:11:42Z,Soccer,Inside-Foot Pass,Beginner,34.3,Plant foot misaligned from target
+sr_ab20b7e9,ses_d77ad90c,2026-10-16T08:20:42Z,Soccer,Inside-Foot Pass,Beginner,70.9,Ankle not locked at impact
+sr_d0b2cbe4,ses_d77ad90c,2026-10-16T08:23:51Z,Soccer,Inside-Foot Pass,Beginner,74.0,Ankle not locked at impact
+sr_768cc94c,ses_65ebc06d,2026-10-16T12:57:57Z,Soccer,First-Touch Control,Intermediate,85.5,Stiff receiving foot bounce
+sr_38fd7962,ses_65ebc06d,2026-10-16T13:06:22Z,Soccer,First-Touch Control,Intermediate,82.4,Stiff receiving foot bounce
+sr_3aa6c31d,ses_9a39318c,2026-10-16T18:01:14Z,Boxing,Jab-Cross Combo,Advanced,88.2,None
+sr_3093bb54,ses_239ea8c4,2026-10-16T19:40:10Z,Table Tennis,Forehand Loop,Intermediate,76.2,Paddle angle too open at contact
+sr_a75e26cd,ses_239ea8c4,2026-10-16T19:45:46Z,Table Tennis,Forehand Loop,Intermediate,76.0,Paddle angle too open at contact
+sr_1d98caed,ses_efe33c12,2026-10-16T23:13:37Z,Soccer,Instep Shot,Intermediate,66.5,Leaning backward on strike
+sr_b4121caf,ses_efe33c12,2026-10-16T23:20:55Z,Soccer,Defensive Jockey,Intermediate,67.0,Flat-footed square stance
+sr_c9de4df3,ses_efe33c12,2026-10-16T23:31:32Z,Soccer,Instep Shot,Intermediate,72.9,Leaning backward on strike
+sr_ab471840,ses_efe33c12,2026-10-16T23:39:41Z,Soccer,Instep Shot,Intermediate,76.8,Leaning backward on strike
+sr_54d85624,ses_efe33c12,2026-10-16T23:44:04Z,Soccer,Instep Shot,Intermediate,78.5,Ankle not locked at impact
+sr_cf3facb5,ses_351bfafa,2026-10-17T08:49:56Z,Golf,Pitch Shot,Advanced,78.5,Excessive wrist flip
+sr_eceeef00,ses_263ddbc1,2026-10-17T14:38:00Z,Swimming,Freestyle Stroke,Beginner,64.7,Dropped elbow during catch phase
+sr_6e8c7401,ses_263ddbc1,2026-10-17T14:43:24Z,Swimming,Freestyle Stroke,Beginner,68.9,Dropped elbow during catch phase
+sr_34da62fa,ses_111a5dbe,2026-10-17T17:35:36Z,Hyrox,Sled Push,Beginner,60.5,None
+sr_928b6c35,ses_111a5dbe,2026-10-17T17:42:24Z,Hyrox,Sled Push,Beginner,62.2,Locked straight elbows absorbing shock
+sr_7dd612e4,ses_784d62dd,2026-10-17T17:53:32Z,MMA,Jab-Cross Combo,Intermediate,76.8,Chin elevated during extension
+sr_24267ff3,ses_73d3f506,2026-10-17T17:54:26Z,Tennis,Forehand Topspin,Advanced,94.1,None
+sr_bacd6adf,ses_784d62dd,2026-10-17T17:58:37Z,MMA,Double-Leg Takedown,Intermediate,81.5,None
+sr_3f4b42af,ses_73d3f506,2026-10-17T17:59:24Z,Tennis,Forehand Topspin,Advanced,98.4,Open racket face at impact
+sr_eeb4bdd8,ses_8c851b66,2026-10-17T18:43:11Z,Tennis,Forehand Topspin,Beginner,74.8,Arm-only swing without torso coil
+sr_48b66eea,ses_f2c9888d,2026-10-18T09:15:15Z,Swimming,Freestyle Stroke,Beginner,58.7,Sinking hips from wide kick
+sr_f4999898,ses_f2c9888d,2026-10-18T09:18:24Z,Swimming,Flip Turn Push-Off,Beginner,64.6,Tucking too far from wall
+sr_5ce4596e,ses_8c57851c,2026-10-18T11:30:06Z,Soccer,Instep Shot,Intermediate,36.0,Partial camera frame occlusion
+sr_82e53b2c,ses_8c57851c,2026-10-18T11:39:04Z,Soccer,Instep Shot,Intermediate,59.6,Shortened follow-through
+sr_14536e12,ses_ac58ba3c,2026-10-18T18:06:09Z,Baseball,Overhand Pitch,Beginner,57.4,Early trunk rotation
+sr_7f8ed912,ses_7dc2aebe,2026-10-18T18:27:30Z,Swimming,Flip Turn Push-Off,Beginner,61.5,Shallow streamline breakout angle
+sr_554824f5,ses_7dc2aebe,2026-10-18T18:33:29Z,Swimming,Flip Turn Push-Off,Beginner,65.4,Shallow streamline breakout angle
+sr_9eb9d502,ses_ce852d56,2026-10-18T21:32:41Z,Volleyball,Approach Spike,Intermediate,80.1,Broad-jumping forward into net
+sr_3797ca15,ses_a57b93eb,2026-10-18T22:20:12Z,Soccer,Instep Shot,Beginner,49.5,Plant foot too far behind ball
+sr_f38ec4ef,ses_a57b93eb,2026-10-18T22:21:50Z,Soccer,Instep Shot,Beginner,49.4,Plant foot too far behind ball
+sr_9af38760,ses_a57b93eb,2026-10-18T22:32:12Z,Soccer,Instep Shot,Beginner,50.9,Plant foot too far behind ball
+sr_92ad5d6a,ses_a57b93eb,2026-10-18T22:36:36Z,Soccer,Instep Shot,Beginner,63.0,Plant foot too far behind ball
+sr_503262a7,ses_c0fb4d5a,2026-10-19T10:01:20Z,Tennis,Forehand Topspin,Advanced,84.5,None
+sr_64e9deab,ses_c0fb4d5a,2026-10-19T10:03:27Z,Tennis,Forehand Topspin,Advanced,86.5,None
+sr_4233fffd,ses_c0fb4d5a,2026-10-19T10:08:36Z,Tennis,Forehand Topspin,Advanced,90.9,None
+sr_90164975,ses_c0fb4d5a,2026-10-19T10:16:51Z,Tennis,Forehand Topspin,Advanced,93.1,None
+sr_a956de3f,ses_c6b2ea33,2026-10-19T14:32:30Z,Football,Route Break,Intermediate,88.0,None
+sr_8bad7f7f,ses_8f98f44d,2026-10-19T16:02:32Z,Boxing,Slip and Counter,Beginner,70.6,Bending at waist instead of knees
+sr_1740b5f7,ses_8f98f44d,2026-10-19T16:12:30Z,Boxing,Slip and Counter,Beginner,72.9,Eyes closing on incoming slip
+sr_37f996f5,ses_0a6983b9,2026-10-19T16:18:13Z,Table Tennis,Forehand Loop,Beginner,61.2,Paddle angle too open at contact
+sr_94c0479a,ses_0a6983b9,2026-10-19T16:27:26Z,Table Tennis,Forehand Loop,Beginner,63.0,Paddle angle too open at contact
+sr_3f897433,ses_8f7511cc,2026-10-19T19:53:40Z,Gym - Bodyweight,Forearm Plank,Beginner,72.5,Anterior pelvic tilt under fatigue
+sr_254bec7c,ses_8f7511cc,2026-10-19T19:58:28Z,Gym - Bodyweight,Forearm Plank,Beginner,71.5,Hips piking above shoulder line
+sr_787d4367,ses_8f7511cc,2026-10-19T20:06:45Z,Gym - Bodyweight,Forearm Plank,Beginner,71.8,Scapular winging
+sr_cc60302a,ses_3e63e43a,2026-10-19T21:49:57Z,Boxing,Lead Hook,Beginner,63.0,No lead-foot pivot on rotation
+sr_91f95b8f,ses_3e63e43a,2026-10-19T21:58:08Z,Boxing,Jab-Cross Combo,Beginner,63.8,Dropping lead hand after jab
+sr_5c6c1178,ses_3e63e43a,2026-10-19T22:02:54Z,Boxing,Lead Hook,Beginner,64.5,No lead-foot pivot on rotation
+sr_db5456bb,ses_3e63e43a,2026-10-19T22:10:12Z,Boxing,Lead Hook,Beginner,67.5,Winding up arm before punch
+sr_9bfe014e,ses_f5542f27,2026-10-20T11:29:38Z,Golf,Driver Swing,Beginner,64.0,Early extension through impact
+sr_7de7b854,ses_f5542f27,2026-10-20T11:32:00Z,Golf,Driver Swing,Beginner,63.2,Over-the-top downswing path
+sr_09ac1a8d,ses_39e1f28a,2026-10-20T15:38:57Z,Golf,Pitch Shot,Beginner,51.5,Excessive wrist flip
+sr_a58594de,ses_39e1f28a,2026-10-20T15:41:53Z,Golf,Driver Swing,Beginner,52.1,Early extension through impact
+sr_9e2eb8be,ses_3022921b,2026-10-20T17:08:23Z,Basketball,Jump Shot,Beginner,63.1,Shooting elbow flaring outward
+sr_3e14de68,ses_d313546a,2026-10-20T18:55:37Z,Hyrox,Sled Push,Beginner,72.8,Locked straight elbows absorbing shock
+sr_1e8ae9e6,ses_d313546a,2026-10-20T19:06:06Z,Hyrox,Sled Push,Beginner,78.1,Short choppy heel steps
+sr_2a55f7b4,ses_d313546a,2026-10-20T19:14:21Z,Hyrox,Sled Push,Beginner,74.8,Torso angle too upright on drive
+sr_e88b3e8d,ses_d313546a,2026-10-20T19:17:28Z,Hyrox,Sled Push,Beginner,69.4,Torso angle too upright on drive
+sr_83a71680,ses_bc3d802b,2026-10-20T21:21:27Z,Golf,7-Iron Approach,Intermediate,72.7,Over-the-top downswing path
+sr_6289253e,ses_bc3d802b,2026-10-20T21:28:37Z,Golf,7-Iron Approach,Intermediate,76.5,None
+sr_00c1c199,ses_bc3d802b,2026-10-20T21:35:29Z,Golf,7-Iron Approach,Intermediate,79.4,Over-the-top downswing path
+sr_186caea3,ses_bc3d802b,2026-10-20T21:37:35Z,Golf,7-Iron Approach,Intermediate,79.5,Over-the-top downswing path
+sr_bcc4da80,ses_bc3d802b,2026-10-20T21:43:51Z,Golf,Driver Swing,Intermediate,86.7,Early extension through impact
+sr_dc3f43ef,ses_a1b24b06,2026-10-20T23:31:48Z,Swimming,Flip Turn Push-Off,Intermediate,83.7,Early first breath off breakout
+sr_8dd0df4d,ses_a1b24b06,2026-10-20T23:41:31Z,Swimming,Flip Turn Push-Off,Intermediate,83.7,None
+sr_a1c1778f,ses_a1b24b06,2026-10-20T23:50:33Z,Swimming,Flip Turn Push-Off,Intermediate,85.8,Shallow streamline breakout angle
+sr_9a97a071,ses_a1b24b06,2026-10-20T23:56:42Z,Swimming,Flip Turn Push-Off,Intermediate,90.3,Shallow streamline breakout angle
+sr_c5168c2a,ses_4e995252,2026-10-21T16:23:06Z,Gym - Free Weights,Conventional Deadlift,Beginner,79.5,Hips shooting up before bar leaves floor
+sr_e5eb9395,ses_b84335bd,2026-10-21T21:23:19Z,Basketball,Defensive Slide,Advanced,88.8,None
+sr_65b29af5,ses_aeab2d9f,2026-10-22T11:27:17Z,Pickleball,Third-Shot Drop,Advanced,84.0,None
+sr_78882c31,ses_4c8e2d2a,2026-10-23T11:46:03Z,Running,Tempo Cadence,Intermediate,69.1,Low cadence overstriding
+sr_576b096e,ses_4c8e2d2a,2026-10-23T11:52:01Z,Running,100m Sprint Start,Intermediate,69.1,Popping torso upright too early
+sr_825a1196,ses_a3b30854,2026-10-23T15:17:55Z,Wrestling,Single-Leg Shot,Intermediate,66.1,Trailing leg dragging on penetration
+sr_63bf8a46,ses_a3b30854,2026-10-23T15:23:54Z,Wrestling,Single-Leg Shot,Intermediate,70.0,Trailing leg dragging on penetration
+sr_42967f0c,ses_effc66c1,2026-10-23T18:16:01Z,MMA,Sprawl Defense,Beginner,59.5,Hands missing underhook frame
+sr_10c1c284,ses_effc66c1,2026-10-23T18:21:59Z,MMA,Sprawl Defense,Beginner,60.9,Hands missing underhook frame
+sr_8e8b5926,ses_effc66c1,2026-10-23T18:29:48Z,MMA,Sprawl Defense,Beginner,59.2,Hands missing underhook frame
+sr_77aeb23e,ses_effc66c1,2026-10-23T18:40:08Z,MMA,Sprawl Defense,Beginner,59.5,Slow hip drop on level change
+sr_1df06fa8,ses_1179bc57,2026-10-23T23:00:33Z,Pickleball,Third-Shot Drop,Intermediate,73.0,Hitting while moving forward
+sr_0bf85bac,ses_1179bc57,2026-10-23T23:04:32Z,Pickleball,Third-Shot Drop,Intermediate,78.6,Excessive wrist swing on lift
+sr_424f8372,ses_1179bc57,2026-10-23T23:11:56Z,Pickleball,Third-Shot Drop,Intermediate,77.6,Excessive wrist swing on lift
+sr_a5f7a4de,ses_1179bc57,2026-10-23T23:22:05Z,Pickleball,Third-Shot Drop,Intermediate,83.0,Excessive wrist swing on lift
+sr_1d4299f3,ses_319e8a9d,2026-10-24T09:00:48Z,Pickleball,Third-Shot Drop,Beginner,50.5,Hitting while moving forward
+sr_13a20374,ses_f2918cf1,2026-10-24T10:15:23Z,Wrestling,Stand-Up Escape,,67.9,Failing to clear wrist control first
+sr_5a3d283c,ses_9f822545,2026-10-24T10:43:06Z,Golf,Pitch Shot,Beginner,58.6,Excessive wrist flip
+sr_304da9e9,ses_9f822545,2026-10-24T10:49:17Z,Golf,Pitch Shot,Beginner,55.3,Decelerating through impact zone
+sr_746d9ca7,ses_3a5890b4,2026-10-24T11:37:37Z,Basketball,Free Throw,Intermediate,69.1,None
+sr_6114a101,ses_5fa196bc,2026-10-24T12:42:11Z,Basketball,Crossover Dribble,Advanced,84.7,High upright chest posture
+sr_c7da4fd4,ses_5fa196bc,2026-10-24T12:45:59Z,Basketball,Crossover Dribble,Advanced,79.7,High upright chest posture
+sr_e82f13a9,ses_5fa196bc,2026-10-24T12:48:20Z,Basketball,Jump Shot,Advanced,83.1,Shooting elbow flaring outward
+sr_a5702b72,ses_7b18f8f0,2026-10-24T14:31:12Z,Tennis,Overhead Smash,Intermediate,79.8,Poor non-dominant arm tracking
+sr_7b0bd8e2,ses_7b18f8f0,2026-10-24T14:34:01Z,Tennis,First Serve,Intermediate,77.5,Low ball toss height
+sr_d410ffdd,ses_7b18f8f0,2026-10-24T14:38:27Z,Tennis,Overhead Smash,Intermediate,85.1,Poor non-dominant arm tracking
+sr_eae19cd3,ses_7b18f8f0,2026-10-24T14:42:42Z,Tennis,Overhead Smash,Intermediate,81.3,None
+sr_b29dfebc,ses_7b18f8f0,2026-10-24T14:50:42Z,Tennis,Overhead Smash,Intermediate,85.4,None
+sr_692e4b39,ses_16f5d243,2026-10-24T14:53:29Z,Basketball,Jump Shot,Beginner,65.4,Inconsistent guide-hand thumb flick
+sr_61214f9f,ses_6f6009a9,2026-10-24T15:07:19Z,Swimming,Freestyle Stroke,Beginner,67.5,Head lifting too high to breathe
+sr_f284029a,ses_6f6009a9,2026-10-24T15:13:52Z,Swimming,Freestyle Stroke,Beginner,74.8,Dropped elbow during catch phase
+sr_f2c7ebba,ses_6f6009a9,2026-10-24T15:16:57Z,Swimming,Freestyle Stroke,Beginner,71.1,Crossing centerline on hand entry
+sr_6f829079,ses_cedbce20,2026-10-24T15:41:13Z,MMA,Sprawl Defense,Intermediate,71.9,Slow hip drop on level change
+sr_054c5cbd,ses_cedbce20,2026-10-24T15:49:59Z,MMA,Sprawl Defense,Intermediate,72.9,Slow hip drop on level change
+sr_419b712b,ses_6214d69e,2026-10-24T17:25:46Z,Golf,7-Iron Approach,Intermediate,79.6,None
+sr_3e35b20a,ses_6214d69e,2026-10-24T17:30:23Z,Golf,7-Iron Approach,Intermediate,86.1,None
+sr_1b46fe89,ses_6214d69e,2026-10-24T17:33:06Z,Golf,Driver Swing,Intermediate,81.7,Early extension through impact
+sr_618d43d0,ses_4aa8031e,2026-10-24T19:47:55Z,Gym - Bodyweight,Push-Up,Intermediate,70.1,Elbows flaring past 75 degrees
+sr_a6f128af,ses_fbac1c75,2026-10-24T20:13:14Z,Skiing,Parallel Carve,Beginner,58.3,Upper body rotating with skis
+sr_458e08aa,ses_fbac1c75,2026-10-24T20:17:34Z,Skiing,Parallel Carve,Beginner,61.2,Weight sitting in the backseat
+sr_639eed41,ses_120a9b2f,2026-10-25T16:47:34Z,Swimming,Flip Turn Push-Off,Intermediate,71.9,Tucking too far from wall
+sr_6bfd2b04,ses_a29141cb,2026-10-25T19:42:25Z,Gym - Free Weights,Barbell Back Squat,Intermediate,86.5,None
+sr_6334175b,ses_0ab6e128,2026-10-26T10:39:50Z,Volleyball,Jump Serve,Intermediate,71.3,Ball toss drifting behind shoulder
+sr_2bfb7635,ses_808cae18,2026-10-26T17:41:04Z,Swimming,Flip Turn Push-Off,Beginner,55.0,Shallow streamline breakout angle
+sr_3aa97516,ses_ee7cfc36,2026-10-26T17:50:00Z,Golf,7-Iron Approach,Beginner,53.2,Over-the-top downswing path
+sr_910325fd,ses_8b88311d,2026-10-26T18:49:12Z,Boxing,Jab-Cross Combo,Beginner,61.4,Overcommitting head past lead knee
+sr_d7d2f5a5,ses_0f379ac5,2026-10-26T20:16:43Z,Volleyball,Approach Spike,Beginner,76.5,Broad-jumping forward into net
+sr_f6d7bd16,ses_d8ad9768,2026-10-26T21:39:39Z,Gym - Free Weights,Flat Bench Press,Beginner,38.1,Partial camera frame occlusion
+sr_0776652c,ses_d8ad9768,2026-10-26T21:46:25Z,Gym - Free Weights,Flat Bench Press,Beginner,66.3,Bouncing bar off sternum
+sr_e0d5437c,ses_d8ad9768,2026-10-26T21:53:17Z,Gym - Free Weights,Flat Bench Press,Beginner,70.9,Unstable scapular retraction
+sr_7748201f,ses_2eeb6041,2026-10-26T23:01:00Z,Golf,Driver Swing,Intermediate,83.9,Weight stuck on trail foot
+sr_0c0ce020,ses_37c1b7d5,2026-10-27T20:24:13Z,Volleyball,Approach Spike,Beginner,55.6,Low contact point behind head
+sr_dc7301a3,ses_37c1b7d5,2026-10-27T20:33:13Z,Volleyball,Approach Spike,Beginner,59.9,Late arm-swing draw
+sr_a26faa9b,ses_37c1b7d5,2026-10-27T20:42:15Z,Volleyball,Approach Spike,Beginner,65.8,Low contact point behind head
+sr_8c991ebc,ses_ad0a402c,2026-10-27T22:29:14Z,Tennis,Forehand Topspin,Advanced,83.0,Contact point behind front hip
+sr_6dc7aed9,ses_ad0a402c,2026-10-27T22:40:11Z,Tennis,Forehand Topspin,Advanced,83.3,Contact point behind front hip
+sr_42b75f3a,ses_ad0a402c,2026-10-27T22:46:27Z,Tennis,Forehand Topspin,Advanced,86.6,Contact point behind front hip
+sr_a3467523,ses_3a7c2560,2026-10-28T19:10:54Z,Baseball,Batting Swing,,60.7,Back elbow dropping into slot early
+sr_7ebe99f5,ses_3a7c2560,2026-10-28T19:17:48Z,Baseball,Batting Swing,,54.2,Back elbow dropping into slot early
+sr_e062a543,ses_62ba24df,2026-10-28T23:23:36Z,Gym - Free Weights,Barbell Back Squat,Intermediate,70.3,Forward torso pitch on ascent
+sr_2f06af27,ses_62ba24df,2026-10-28T23:33:50Z,Gym - Free Weights,Barbell Back Squat,Intermediate,68.9,Knee valgus out of the hole
+sr_e152b9e4,ses_a77f3cd3,2026-10-29T18:25:20Z,Boxing,Rear Uppercut,Beginner,69.7,Chin exposed on release
+sr_8bc8c87e,ses_a77f3cd3,2026-10-29T18:32:59Z,Boxing,Rear Uppercut,Beginner,72.2,Chin exposed on release
+sr_3bda68b8,ses_4b9b3adf,2026-10-29T19:41:22Z,Boxing,Lead Hook,Beginner,57.3,Winding up arm before punch
+sr_e36238c6,ses_4b9b3adf,2026-10-29T19:46:33Z,Boxing,Lead Hook,Beginner,58.1,No lead-foot pivot on rotation
+sr_72480744,ses_4b9b3adf,2026-10-29T19:57:05Z,Boxing,Lead Hook,Beginner,59.3,Winding up arm before punch
+sr_4a1aebbc,ses_5631b27e,2026-10-29T21:14:21Z,Golf,7-Iron Approach,Intermediate,66.0,Swaying hips off ball
+sr_f911a819,ses_a61a78c9,2026-10-29T21:17:13Z,Basketball,Crossover Dribble,Beginner,76.2,High upright chest posture
+sr_df02b8ca,ses_a61a78c9,2026-10-29T21:18:50Z,Basketball,Crossover Dribble,Beginner,77.1,High upright chest posture
+sr_072bce40,ses_aa073052,2026-10-29T23:22:45Z,Golf,Driver Swing,Beginner,71.0,Early extension through impact
+sr_a3bec08b,ses_e658ed64,2026-10-30T01:06:18Z,Soccer,Instep Shot,Beginner,65.5,Leaning backward on strike
+sr_7653ce93,ses_5539ebd6,2026-10-30T09:09:40Z,Tennis,Two-Handed Backhand,Beginner,44.4,Dominant arm overpowering stroke
+sr_ec7550d0,ses_5539ebd6,2026-10-30T09:11:10Z,Tennis,Split-Step Volley,Beginner,49.4,Excessive backswing at net
+sr_1d7416a1,ses_5539ebd6,2026-10-30T09:17:23Z,Tennis,Two-Handed Backhand,Beginner,49.5,Dominant arm overpowering stroke
+sr_5c61957a,ses_0916c6e1,2026-10-30T10:05:44Z,Badminton,Forehand Clear,Intermediate,90.3,None
+sr_c9341e5f,ses_239b8e1a,2026-10-30T17:50:07Z,Gym - Free Weights,Barbell Back Squat,Intermediate,62.7,Squat depth above parallel
+sr_a897eb07,ses_239b8e1a,2026-10-30T17:58:05Z,Gym - Free Weights,Barbell Back Squat,Intermediate,64.4,Squat depth above parallel
+sr_a079a26e,ses_239b8e1a,2026-10-30T18:07:04Z,Gym - Free Weights,Barbell Back Squat,Intermediate,68.0,Forward torso pitch on ascent
+sr_79e6652e,ses_239b8e1a,2026-10-30T18:11:06Z,Gym - Free Weights,Barbell Back Squat,Intermediate,72.8,Squat depth above parallel
+sr_103de044,ses_07be9d5a,2026-10-30T19:52:46Z,Skiing,Mogul Absorption,Intermediate,69.6,Stiff knee flexion on crest impact
+sr_f3cc068a,ses_07be9d5a,2026-10-30T19:59:35Z,Skiing,Mogul Absorption,Intermediate,67.0,Backseat recovery
+sr_bcc6b1b9,ses_34f8a751,2026-10-31T16:55:58Z,Swimming,Freestyle Stroke,Beginner,51.6,Head lifting too high to breathe
+sr_5c8ffafe,ses_b6acf68b,2026-10-31T20:05:40Z,Gym - Machines,Lat Pulldown,Beginner,56.2,Excessive torso swing backward
+sr_7ca76f37,ses_b6acf68b,2026-10-31T20:09:21Z,Gym - Machines,Lat Pulldown,Beginner,58.0,Excessive torso swing backward
+sr_4926c98b,ses_b6acf68b,2026-10-31T20:15:41Z,Gym - Machines,Lat Pulldown,Beginner,56.9,Excessive torso swing backward
+sr_3c7eddab,ses_b6acf68b,2026-10-31T20:22:29Z,Gym - Machines,Lat Pulldown,Beginner,57.5,Pulling behind neck with forward head
+sr_23094753,ses_f6150864,2026-11-01T11:11:44Z,Basketball,Defensive Slide,Beginner,65.5,Crossing feet on lateral recovery
+sr_d63ada1c,ses_f6150864,2026-11-01T11:17:38Z,Basketball,Defensive Slide,Beginner,70.5,Crossing feet on lateral recovery
+sr_7f4dbb11,ses_762c5e03,2026-11-01T11:38:39Z,Boxing,Lead Hook,Beginner,83.0,No lead-foot pivot on rotation
+sr_268b8232,ses_762c5e03,2026-11-01T11:42:18Z,Boxing,Jab-Cross Combo,Beginner,81.1,None
+sr_4761247a,ses_2fc3dffd,2026-11-01T14:00:56Z,Golf,7-Iron Approach,Beginner,45.2,Over-the-top downswing path
+sr_9bb56bcb,ses_2fc3dffd,2026-11-01T14:04:21Z,Golf,7-Iron Approach,Beginner,52.7,Over-the-top downswing path
+sr_ef6e08f9,ses_51847acb,2026-11-01T14:58:13Z,Boxing,Jab-Cross Combo,,58.1,Dropping lead hand after jab
+sr_d2e40e4a,ses_51847acb,2026-11-01T15:08:15Z,Boxing,Jab-Cross Combo,,59.2,No rear-foot pivot on cross
+sr_43770a83,ses_252ff470,2026-11-01T16:07:19Z,Gym - Bodyweight,Strict Pull-Up,Beginner,70.9,Kipping legs for chin clearance
+sr_3f7edb0c,ses_02c79222,2026-11-02T00:12:54Z,Wrestling,Single-Leg Shot,Advanced,91.0,Trailing leg dragging on penetration
+sr_20867790,ses_02c79222,2026-11-02T00:21:50Z,Wrestling,Single-Leg Shot,Advanced,90.3,Trailing leg dragging on penetration
+sr_0cb43074,ses_db6ad4cb,2026-11-02T09:25:51Z,Basketball,Free Throw,Intermediate,81.6,None
+sr_ab88ac6a,ses_db6ad4cb,2026-11-02T09:34:39Z,Basketball,Free Throw,Intermediate,85.2,None
+sr_4bf0af0b,ses_6dbb60d7,2026-11-02T12:52:12Z,Basketball,Layup Finish,Advanced,96.5,None
+sr_e6c190c7,ses_6dbb60d7,2026-11-02T12:54:30Z,Basketball,Layup Finish,Advanced,93.9,None
+sr_c13804bb,ses_6dbb60d7,2026-11-02T12:57:08Z,Basketball,Layup Finish,Advanced,96.0,None
+sr_52e01c89,ses_fec34c57,2026-11-02T19:02:38Z,Volleyball,Forearm Pass,Intermediate,77.8,Uneven platform angle
+sr_914e3a3e,ses_0cf00c5c,2026-11-02T21:11:57Z,Swimming,Freestyle Stroke,Beginner,69.5,Head lifting too high to breathe
+sr_949d8dfa,ses_0cf00c5c,2026-11-02T21:19:45Z,Swimming,Breaststroke Kick,Beginner,68.2,Asymmetric ankle dorsiflexion
+sr_9388ca73,ses_0cf00c5c,2026-11-02T21:30:02Z,Swimming,Freestyle Stroke,Beginner,70.5,Dropped elbow during catch phase
+sr_d4904b8c,ses_0cf00c5c,2026-11-02T21:34:54Z,Swimming,Freestyle Stroke,Beginner,69.8,None
+sr_95453694,ses_0cf00c5c,2026-11-02T21:38:52Z,Swimming,Freestyle Stroke,Beginner,73.8,Dropped elbow during catch phase
+sr_7688b3e8,ses_dc46baab,2026-11-02T23:36:54Z,Basketball,Jump Shot,Beginner,69.6,Inconsistent guide-hand thumb flick
+sr_5f34e70e,ses_dc46baab,2026-11-02T23:41:08Z,Basketball,Jump Shot,Beginner,69.3,Inconsistent guide-hand thumb flick
+sr_e7db0039,ses_dc46baab,2026-11-02T23:46:19Z,Basketball,Jump Shot,Beginner,62.3,Narrow unbalanced landing base
+sr_b88d3213,ses_dc46baab,2026-11-02T23:55:26Z,Basketball,Jump Shot,Beginner,65.1,Inconsistent guide-hand thumb flick
+sr_be7698d9,ses_7aa0fcef,2026-11-03T01:01:52Z,Badminton,Overhead Smash,Beginner,44.4,Contact point too far behind head
+sr_f0f3c218,ses_7aa0fcef,2026-11-03T01:12:29Z,Badminton,Split-Step Lunge,Beginner,49.7,Front knee tracking past toes
+sr_ee9483b7,ses_7aa0fcef,2026-11-03T01:19:03Z,Badminton,Overhead Smash,Beginner,53.5,No forearm pronation at impact
+sr_df972e9b,ses_045199e5,2026-11-03T03:59:38Z,Table Tennis,Forehand Loop,Beginner,56.0,Arm-only stroke without waist turn
+sr_3e55333f,ses_045199e5,2026-11-03T04:03:06Z,Table Tennis,Forehand Loop,Beginner,53.7,Arm-only stroke without waist turn
+sr_30de4da3,ses_045199e5,2026-11-03T04:04:50Z,Table Tennis,Forehand Loop,Beginner,55.6,Arm-only stroke without waist turn
+sr_a212394c,ses_7a086984,2026-11-03T17:14:58Z,Tennis,Overhead Smash,Beginner,62.9,Contact point too far behind head
+sr_9b99e79f,ses_f80b270a,2026-11-03T17:36:57Z,Gym - Free Weights,Conventional Deadlift,Intermediate,64.1,Bar drifting away from shins
+sr_57a69f84,ses_01cd3a95,2026-11-03T18:12:06Z,Pickleball,Underhand Serve,Intermediate,78.2,None
+sr_b7b8b048,ses_881c19b5,2026-11-03T22:11:52Z,Basketball,Crossover Dribble,Beginner,60.6,High upright chest posture
+sr_d3e014d5,ses_881c19b5,2026-11-03T22:14:51Z,Basketball,Jump Shot,Beginner,59.2,Inconsistent guide-hand thumb flick
+sr_78f66b7e,ses_881c19b5,2026-11-03T22:17:12Z,Basketball,Jump Shot,Beginner,56.5,Inconsistent guide-hand thumb flick
+sr_f0d8ec52,ses_881c19b5,2026-11-03T22:26:45Z,Basketball,Crossover Dribble,Beginner,54.9,High upright chest posture
+sr_51c0fd3d,ses_7d7bb48c,2026-11-04T22:32:22Z,Skiing,Parallel Carve,Beginner,55.0,Inside ski lagging behind edge
+sr_0d1561d7,ses_199e6948,2026-11-05T02:11:49Z,Golf,Driver Swing,Beginner,69.2,Early extension through impact
+sr_134b8cca,ses_199e6948,2026-11-05T02:22:30Z,Golf,Driver Swing,Beginner,61.0,Over-the-top downswing path
+sr_a3e42936,ses_3d8e9638,2026-11-05T12:25:06Z,Tennis,First Serve,Intermediate,70.1,Incomplete trophy-position knee bend
+sr_4fbc6415,ses_3d8e9638,2026-11-05T12:28:41Z,Tennis,First Serve,Intermediate,64.2,Incomplete trophy-position knee bend
+sr_1b275d6f,ses_c97d228a,2026-11-05T19:04:55Z,Swimming,Breaststroke Kick,Beginner,50.2,Asymmetric ankle dorsiflexion
+sr_d4d0d9a5,ses_c97d228a,2026-11-05T19:10:31Z,Swimming,Breaststroke Kick,Beginner,55.6,Asymmetric ankle dorsiflexion
+sr_d05765e3,ses_6e150b31,2026-11-05T20:47:40Z,Swimming,Freestyle Stroke,Advanced,82.4,None
+sr_b5e74a7f,ses_6e150b31,2026-11-05T20:50:55Z,Swimming,Freestyle Stroke,Advanced,75.0,Dropped elbow during catch phase
+sr_41dae17a,ses_9420dcba,2026-11-05T22:40:14Z,Boxing,Slip and Counter,Intermediate,62.5,Bending at waist instead of knees
+sr_14a838ba,ses_62095c9b,2026-11-06T19:04:34Z,Swimming,Freestyle Stroke,Beginner,74.0,None
+sr_b2662253,ses_62095c9b,2026-11-06T19:07:12Z,Swimming,Freestyle Stroke,Beginner,74.5,Head lifting too high to breathe
+sr_2a3c6a45,ses_251bf7be,2026-11-06T23:38:36Z,Basketball,Free Throw,Intermediate,81.8,Inconsistent guide-hand release
+sr_9b6251d4,ses_251bf7be,2026-11-06T23:44:51Z,Basketball,Free Throw,Intermediate,80.3,Incomplete wrist follow-through
+sr_cf97a396,ses_8f1da766,2026-11-07T08:09:44Z,Tennis,First Serve,Beginner,64.8,Low ball toss height
+sr_d58c99f8,ses_4ad6b385,2026-11-07T11:38:51Z,Football,Three-Point Stance,Intermediate,77.0,Hips set lower than shoulders
+sr_34e20636,ses_cd6ef07a,2026-11-07T12:13:38Z,Gym - Machines,Leg Press,Beginner,68.9,Locking knees aggressively at top
+sr_4447bae3,ses_3f288dfa,2026-11-07T13:19:20Z,Cheer,Back Handspring,Intermediate,70.1,Bent arms absorbing landing impact
+sr_8fc162eb,ses_3f288dfa,2026-11-07T13:25:15Z,Cheer,Back Handspring,Intermediate,74.6,Throwing head back early
+sr_c102c6e5,ses_10e20132,2026-11-07T16:49:19Z,Football,Quarterback Throw,Beginner,50.5,Front shoulder flying open early
+sr_e72e36b2,ses_10e20132,2026-11-07T16:51:48Z,Football,Quarterback Throw,Beginner,50.8,Front shoulder flying open early
+sr_aae2c33d,ses_36598fd5,2026-11-07T16:59:21Z,Volleyball,Approach Spike,Intermediate,65.0,Broad-jumping forward into net
+sr_f0d03e22,ses_929c1db2,2026-11-07T18:45:41Z,Snowboarding,Ollie Takeoff,Intermediate,88.1,Weak tail load before pop
+sr_55db0b02,ses_ae93538a,2026-11-08T10:30:11Z,Tennis,First Serve,Advanced,86.0,None
+sr_882549e9,ses_ae93538a,2026-11-08T10:40:24Z,Tennis,First Serve,Advanced,86.0,Incomplete trophy-position knee bend
+sr_0081d316,ses_ae93538a,2026-11-08T10:46:15Z,Tennis,First Serve,Advanced,85.0,Incomplete trophy-position knee bend
+sr_e0c67528,ses_9e40bd4a,2026-11-08T12:14:07Z,Swimming,Freestyle Stroke,Intermediate,78.8,Dropped elbow during catch phase
+sr_88460946,ses_9e40bd4a,2026-11-08T12:21:06Z,Swimming,Freestyle Stroke,Intermediate,84.5,None
+sr_ec57d2a3,ses_ceb6c47f,2026-11-08T15:12:28Z,Hockey,Slap Shot,Beginner,47.4,Bottom hand sliding too high
+sr_bc87691a,ses_ceb6c47f,2026-11-08T15:20:32Z,Hockey,Slap Shot,Beginner,52.8,Bottom hand sliding too high
+sr_24ac7d11,ses_ceb6c47f,2026-11-08T15:29:41Z,Hockey,Slap Shot,Beginner,53.1,Bottom hand sliding too high
+sr_60fac530,ses_fa5a1e64,2026-11-09T19:36:42Z,Gym - Free Weights,Barbell Back Squat,Beginner,65.5,Squat depth above parallel
+sr_fd6c9b5e,ses_8b4b2b13,2026-11-09T19:49:16Z,Tennis,Two-Handed Backhand,Intermediate,83.5,None
+sr_ddde7498,ses_8b4b2b13,2026-11-09T19:53:54Z,Tennis,Two-Handed Backhand,Intermediate,86.4,None
+sr_5881b199,ses_6ed6adfa,2026-11-09T22:43:32Z,Gym - Bodyweight,Push-Up,Intermediate,75.1,Incomplete chest-to-floor range
+sr_6eb0583a,ses_d2d9ad0b,2026-11-10T13:09:07Z,Pilates,Roll-Up,Intermediate,73.5,Using momentum instead of spinal articulation
+sr_eeeb6666,ses_d2d9ad0b,2026-11-10T13:17:18Z,Pilates,Reformer Footwork,Intermediate,75.8,Pelvic tucking at full flexion
+sr_0da58446,ses_d2d9ad0b,2026-11-10T13:25:50Z,Pilates,Teaser Hold,Intermediate,73.6,Collapsed lumbar spine in V-sit
+sr_d963b3bf,ses_c1ceae38,2026-11-10T17:46:14Z,Cheer,Toe Touch Jump,Intermediate,76.1,Unpointed toes at apex
+sr_1f7e31fb,ses_9a59d0d9,2026-11-10T21:17:24Z,Football,Quarterback Throw,Beginner,59.4,Front shoulder flying open early
+sr_a0983c38,ses_9648bd1b,2026-11-11T00:15:59Z,Snowboarding,Toeside Turn,Advanced,93.7,None
+sr_a70fcff6,ses_9648bd1b,2026-11-11T00:24:49Z,Snowboarding,Toeside Turn,Advanced,93.4,Hips hinged back over heel edge
+sr_37626aef,ses_9648bd1b,2026-11-11T00:30:12Z,Snowboarding,Toeside Turn,Advanced,91.0,None
+sr_c4066634,ses_e6785c3e,2026-11-11T09:35:21Z,Basketball,Jump Shot,Beginner,60.7,Low set point on release
+sr_59deb344,ses_e6785c3e,2026-11-11T09:45:43Z,Basketball,Jump Shot,Beginner,62.9,Low set point on release
+sr_e565500c,ses_e6785c3e,2026-11-11T09:55:56Z,Basketball,Layup Finish,Beginner,64.0,Low knee drive on takeoff
+sr_237bbf57,ses_e6785c3e,2026-11-11T09:59:06Z,Basketball,Jump Shot,Beginner,66.1,Shooting elbow flaring outward
+sr_ff57f554,ses_e6785c3e,2026-11-11T10:01:25Z,Basketball,Jump Shot,Beginner,65.4,Low set point on release
+sr_a159072d,ses_1c2d236e,2026-11-11T17:37:21Z,Baseball,Overhand Pitch,Intermediate,86.0,Early trunk rotation
+sr_9d15729f,ses_1c2d236e,2026-11-11T17:47:21Z,Baseball,Batting Swing,Intermediate,83.0,Back elbow dropping into slot early
+sr_af814c5f,ses_1c2d236e,2026-11-11T17:57:54Z,Baseball,Overhand Pitch,Intermediate,82.7,None
+sr_bda9b0b7,ses_419046f6,2026-11-12T11:58:07Z,Swimming,Breaststroke Kick,Intermediate,56.3,Asymmetric ankle dorsiflexion
+sr_e96fef8e,ses_419046f6,2026-11-12T12:05:30Z,Swimming,Breaststroke Kick,Intermediate,63.0,Asymmetric ankle dorsiflexion
+sr_27bd9e26,ses_419046f6,2026-11-12T12:10:28Z,Swimming,Breaststroke Kick,Intermediate,61.8,Knees dropping too wide on recovery
+sr_f17bb748,ses_419046f6,2026-11-12T12:21:05Z,Swimming,Breaststroke Kick,Intermediate,65.5,Knees dropping too wide on recovery
+sr_40c3077d,ses_763615c4,2026-11-12T12:33:32Z,Baseball,Overhand Pitch,Beginner,67.1,Shortened arm deceleration path
+sr_4069afad,ses_62c81cce,2026-11-12T17:29:06Z,Table Tennis,Backhand Flick,Intermediate,75.7,Elbow drifting far from torso
+sr_f3db1e01,ses_4589c2f8,2026-11-12T18:29:15Z,MMA,Jab-Cross Combo,Intermediate,84.5,Dropping lead hand after jab
+sr_3f69c018,ses_4589c2f8,2026-11-12T18:37:31Z,MMA,Jab-Cross Combo,Intermediate,85.0,Dropping lead hand after jab
+sr_ff50dde3,ses_4d241a56,2026-11-12T19:51:08Z,Gym - Free Weights,Flat Bench Press,Intermediate,80.8,Elbows flaring past 75 degrees
+sr_e280fcd0,ses_4d241a56,2026-11-12T19:55:27Z,Gym - Free Weights,Conventional Deadlift,Intermediate,84.8,Hips shooting up before bar leaves floor
+sr_5e4ee404,ses_4d241a56,2026-11-12T20:03:00Z,Gym - Free Weights,Flat Bench Press,Intermediate,87.0,Elbows flaring past 75 degrees
+sr_8065ca82,ses_5f8c0d74,2026-11-13T12:09:02Z,Soccer,Instep Shot,Intermediate,73.4,Leaning backward on strike
+sr_bc5361e6,ses_5f8c0d74,2026-11-13T12:13:24Z,Soccer,Instep Shot,Intermediate,76.2,None
+sr_73d199cf,ses_5f8c0d74,2026-11-13T12:23:05Z,Soccer,Instep Shot,Intermediate,78.5,Shortened follow-through
+sr_3d27d431,ses_5f8c0d74,2026-11-13T12:28:09Z,Soccer,Instep Shot,Intermediate,79.1,Plant foot too far behind ball
+sr_8cd82375,ses_ac32a970,2026-11-13T12:34:52Z,MMA,Double-Leg Takedown,Advanced,82.4,Head positioned down instead of up
+sr_ef5ffdfc,ses_e560f403,2026-11-13T18:38:47Z,Basketball,Free Throw,Intermediate,90.7,None
+sr_904d0e7a,ses_e560f403,2026-11-13T18:49:09Z,Basketball,Free Throw,Intermediate,87.3,None
+sr_de25798a,ses_e560f403,2026-11-13T18:56:17Z,Basketball,Free Throw,Intermediate,88.9,None
+sr_8de33bc8,ses_e560f403,2026-11-13T19:05:59Z,Basketball,Free Throw,Intermediate,87.5,None
+sr_ba4d5a47,ses_fff1de6b,2026-11-14T02:27:16Z,Tennis,Overhead Smash,,86.7,None
+sr_402e3ff0,ses_62a70109,2026-11-14T05:24:11Z,Running,100m Sprint Start,Intermediate,81.5,Popping torso upright too early
+sr_f1db6d15,ses_62a70109,2026-11-14T05:28:33Z,Running,100m Sprint Start,Intermediate,79.6,None
+sr_b5df9196,ses_62a70109,2026-11-14T05:36:16Z,Running,Hill Drive,Intermediate,81.4,Hinging at waist instead of ankles
+sr_d3c3c889,ses_bea57812,2026-11-14T18:05:38Z,MMA,Sprawl Defense,Intermediate,80.1,Hands missing underhook frame
+sr_c6299e4b,ses_bea57812,2026-11-14T18:15:46Z,MMA,Sprawl Defense,Intermediate,83.2,None
+sr_33ce3d03,ses_bea57812,2026-11-14T18:22:23Z,MMA,Sprawl Defense,Intermediate,78.5,Hands missing underhook frame
+sr_8fd93124,ses_9e3795b4,2026-11-14T18:57:44Z,Tennis,First Serve,Intermediate,78.3,Low ball toss height
+sr_f16a83dc,ses_b1e61726,2026-11-15T10:18:00Z,Basketball,Free Throw,Intermediate,61.6,Incomplete wrist follow-through
+sr_e4a57c9a,ses_cd5417d2,2026-11-15T17:02:44Z,Wrestling,Single-Leg Shot,Beginner,55.1,Head dropping to outside mat
+sr_81ce9f36,ses_cd5417d2,2026-11-15T17:12:01Z,Wrestling,Single-Leg Shot,Beginner,61.7,Trailing leg dragging on penetration
+sr_7bb05574,ses_cd5417d2,2026-11-15T17:21:50Z,Wrestling,Single-Leg Shot,Beginner,59.6,Reaching before level change
+sr_8171aadc,ses_e41b53b2,2026-11-15T23:21:48Z,MMA,Sprawl Defense,Intermediate,69.0,Hands missing underhook frame
+sr_19182ab3,ses_e41b53b2,2026-11-15T23:28:42Z,MMA,Sprawl Defense,Intermediate,65.0,Feet flat instead of shoelaces down
+sr_0d467d33,ses_4a002a35,2026-11-16T10:52:15Z,Golf,Bunker Shot,Intermediate,73.0,Weight stuck on trail foot
+sr_9282084c,ses_4a002a35,2026-11-16T10:54:13Z,Golf,Bunker Shot,Intermediate,73.8,Decelerating through sand
+sr_4682c4ff,ses_a6d308d0,2026-11-16T13:44:35Z,Golf,Driver Swing,Intermediate,76.5,Loss of spine angle
+sr_1833120c,ses_59f6456f,2026-11-16T13:48:01Z,Skiing,Short-Radius Turn,Beginner,67.4,Late pole plant transition
+sr_0bf10b9f,ses_a6d308d0,2026-11-16T13:54:18Z,Golf,Driver Swing,Intermediate,80.0,None
+sr_1a5eb637,ses_ada66c33,2026-11-16T14:31:31Z,Soccer,Instep Shot,Intermediate,73.2,Plant foot too far behind ball
+sr_9898505e,ses_ada66c33,2026-11-16T14:40:36Z,Soccer,Instep Shot,Intermediate,71.4,Shortened follow-through
+sr_df85e5bf,ses_27a24940,2026-11-16T15:14:36Z,Pickleball,Underhand Serve,Intermediate,89.2,Inconsistent contact height
+sr_bf9bd3e3,ses_27a24940,2026-11-16T15:17:16Z,Pickleball,Third-Shot Drop,Intermediate,92.0,None
+sr_5f7cfbf4,ses_27a24940,2026-11-16T15:22:50Z,Pickleball,Underhand Serve,Intermediate,88.9,Shortened follow-through
+sr_76567ba6,ses_3e831106,2026-11-16T21:58:43Z,Basketball,Jump Shot,Beginner,63.3,Inconsistent guide-hand thumb flick
+sr_eb15c79c,ses_3e831106,2026-11-16T22:09:30Z,Basketball,Jump Shot,Beginner,64.8,Inconsistent guide-hand thumb flick
+sr_162888b8,ses_69622541,2026-11-17T08:30:35Z,Hockey,Backward Crossover,Intermediate,77.4,Upper body leaning forward
+sr_0ffd7475,ses_69622541,2026-11-17T08:32:35Z,Hockey,Backward Crossover,Intermediate,77.6,Upper body leaning forward
+sr_ae5d3795,ses_e91adc0f,2026-11-17T09:16:27Z,Soccer,Instep Shot,Beginner,47.5,Leaning backward on strike
+sr_03b052e9,ses_e91adc0f,2026-11-17T09:19:58Z,Soccer,Instep Shot,Beginner,47.2,Leaning backward on strike
+sr_c785aa4f,ses_e91adc0f,2026-11-17T09:27:37Z,Soccer,Instep Shot,Beginner,52.7,Leaning backward on strike
+sr_4286829c,ses_e91adc0f,2026-11-17T09:34:37Z,Soccer,Instep Shot,Beginner,49.6,Leaning backward on strike
+sr_3773b140,ses_01ceb9ed,2026-11-17T13:36:41Z,MMA,Double-Leg Takedown,Intermediate,76.5,Head positioned down instead of up
+sr_71c2528a,ses_01ceb9ed,2026-11-17T13:46:49Z,MMA,Double-Leg Takedown,Intermediate,85.0,None
+sr_79959a27,ses_c43b03df,2026-11-17T17:31:52Z,Golf,Driver Swing,Intermediate,66.8,Early extension through impact
+sr_14c1e0e1,ses_1ce4aac9,2026-11-17T18:22:44Z,Swimming,Freestyle Stroke,Beginner,61.9,Crossing centerline on hand entry
+sr_ebf773cc,ses_af7d0e20,2026-11-17T19:16:55Z,MMA,Sprawl Defense,Advanced,93.4,None
+sr_cb5b4f22,ses_af7d0e20,2026-11-17T19:26:12Z,MMA,Sprawl Defense,Advanced,94.0,Feet flat instead of shoelaces down
+sr_83ea619d,ses_df4cf1c0,2026-11-17T19:43:38Z,Gym - Bodyweight,Bulgarian Split Squat,Beginner,48.6,Excessive lumbar arch
+sr_fd58bb69,ses_df4cf1c0,2026-11-17T19:47:32Z,Gym - Bodyweight,Forearm Plank,Beginner,49.7,Hips piking above shoulder line
+sr_322436a5,ses_4ade6497,2026-11-17T22:06:38Z,Boxing,Slip and Counter,Intermediate,84.5,Slow return to guard
+sr_7ec71b6c,ses_4ade6497,2026-11-17T22:10:08Z,Boxing,Rear Uppercut,Intermediate,88.5,Telegraphing punch by dropping elbow
+sr_eeac5572,ses_80a58ae7,2026-11-17T22:40:32Z,Golf,Pitch Shot,Beginner,55.1,Decelerating through impact zone
+sr_aacbd118,ses_80a58ae7,2026-11-17T22:42:13Z,Golf,Pitch Shot,Beginner,54.5,Decelerating through impact zone
+sr_44ec4f70,ses_80a58ae7,2026-11-17T22:46:37Z,Golf,Pitch Shot,Beginner,63.3,Decelerating through impact zone
+sr_3caf04ce,ses_84bb064a,2026-11-17T22:56:49Z,Swimming,Butterfly Undulation,Intermediate,72.2,Late breath timing disrupting rhythm
+sr_6c565f9c,ses_84bb064a,2026-11-17T22:59:50Z,Swimming,Butterfly Undulation,Intermediate,69.6,Late breath timing disrupting rhythm
+sr_6eb265f5,ses_2bd43a5b,2026-11-18T04:15:31Z,Wrestling,Single-Leg Shot,Beginner,64.7,Head dropping to outside mat
+sr_88d29976,ses_2bd43a5b,2026-11-18T04:19:03Z,Wrestling,Single-Leg Shot,Beginner,69.2,Head dropping to outside mat
+sr_392ff0cc,ses_2bd43a5b,2026-11-18T04:23:54Z,Wrestling,Single-Leg Shot,Beginner,71.0,Reaching before level change
+sr_277a69d2,ses_523a84df,2026-11-18T19:38:20Z,Volleyball,Forearm Pass,Intermediate,76.0,Swinging arms upward at contact
+sr_a322b594,ses_e8ae3979,2026-11-18T19:39:26Z,Swimming,Butterfly Undulation,Beginner,46.4,Kicking from knees instead of hips
+sr_4539f461,ses_523a84df,2026-11-18T19:43:05Z,Volleyball,Forearm Pass,Intermediate,76.0,Uneven platform angle
+sr_6e054d94,ses_abe45f08,2026-11-19T01:12:10Z,Football,Quarterback Throw,Intermediate,85.7,Overstriding with lead foot
+sr_79c1339f,ses_892733e9,2026-11-19T15:41:10Z,Golf,7-Iron Approach,Beginner,77.9,Swaying hips off ball
+sr_d6a7a344,ses_892733e9,2026-11-19T15:42:42Z,Golf,7-Iron Approach,Beginner,71.6,Over-the-top downswing path
+sr_397ef5d8,ses_892733e9,2026-11-19T15:53:27Z,Golf,7-Iron Approach,Beginner,72.4,Early wrist release (casting)
+sr_ba984152,ses_ccc31afc,2026-11-19T17:04:33Z,Skiing,Short-Radius Turn,Beginner,64.8,Upper body rotating with skis
+sr_235f8f0c,ses_ebd54f92,2026-11-19T19:02:40Z,Basketball,Jump Shot,Intermediate,75.0,Inconsistent guide-hand thumb flick
+sr_35001bfc,ses_ebd54f92,2026-11-19T19:06:34Z,Basketball,Jump Shot,Intermediate,72.7,Inconsistent guide-hand thumb flick
+sr_3f785217,ses_ac11f8eb,2026-11-19T21:37:25Z,Running,100m Sprint Start,Beginner,73.9,Popping torso upright too early
+sr_3b7256d0,ses_26a0444a,2026-11-19T22:54:32Z,Wrestling,Single-Leg Shot,Beginner,70.6,Trailing leg dragging on penetration
+sr_56f4cd90,ses_fe1aa7ff,2026-11-19T23:34:16Z,Soccer,First-Touch Control,Intermediate,66.8,Late weight adjustment
+sr_862845ce,ses_dd3b3a00,2026-11-20T23:38:02Z,Golf,Driver Swing,Beginner,54.7,Loss of spine angle
+sr_abd87124,ses_ef44d278,2026-11-21T10:21:08Z,Swimming,Backstroke Pull,Intermediate,90.4,Straight-arm windmilling pull
+sr_78d79242,ses_ef44d278,2026-11-21T10:25:01Z,Swimming,Backstroke Pull,Intermediate,97.3,None
+sr_00280c17,ses_ef44d278,2026-11-21T10:32:03Z,Swimming,Backstroke Pull,Intermediate,90.7,None
+sr_63d58dfe,ses_c593829a,2026-11-21T12:52:37Z,Soccer,Instep Shot,Beginner,50.3,None
+sr_d13b7da8,ses_036311be,2026-11-21T15:42:30Z,Skiing,Parallel Carve,Intermediate,66.3,Weight sitting in the backseat
+sr_b4eeeb52,ses_a3ea0abb,2026-11-21T15:54:36Z,Basketball,Jump Shot,Intermediate,70.2,Shooting elbow flaring outward
+sr_9127a8db,ses_670d28e7,2026-11-21T17:43:39Z,Basketball,Free Throw,Intermediate,82.7,Incomplete wrist follow-through
+sr_d427e818,ses_401f2002,2026-11-22T10:32:16Z,Gym - Bodyweight,Bulgarian Split Squat,Intermediate,72.8,Excessive lumbar arch
+sr_f34f89d0,ses_401f2002,2026-11-22T10:41:18Z,Gym - Bodyweight,Bulgarian Split Squat,Intermediate,74.8,Front heel lifting during descent
+sr_fbaeeeaa,ses_401f2002,2026-11-22T10:43:20Z,Gym - Bodyweight,Strict Pull-Up,Intermediate,75.3,Kipping legs for chin clearance
+sr_8b40294e,ses_7017d339,2026-11-22T15:19:44Z,Running,100m Sprint Start,Beginner,64.7,Incomplete triple extension
+sr_efcf4a96,ses_7017d339,2026-11-22T15:23:07Z,Running,100m Sprint Start,Beginner,72.9,Overstriding first three steps
+sr_3f5b2997,ses_7017d339,2026-11-22T15:28:21Z,Running,100m Sprint Start,Beginner,72.4,Overstriding first three steps
+sr_965fdd3a,ses_86449cba,2026-11-22T19:06:45Z,Soccer,Defensive Jockey,Intermediate,81.3,Center of gravity too high
+sr_3e27cefc,ses_86449cba,2026-11-22T19:14:33Z,Soccer,Defensive Jockey,Intermediate,75.4,None
+sr_e7922ee1,ses_86449cba,2026-11-22T19:16:14Z,Soccer,Defensive Jockey,Intermediate,77.6,Center of gravity too high
+sr_d9d9bb3e,ses_86449cba,2026-11-22T19:26:14Z,Soccer,Defensive Jockey,Intermediate,81.1,Center of gravity too high
+sr_295d562d,ses_86449cba,2026-11-22T19:28:47Z,Soccer,Defensive Jockey,Intermediate,77.0,Lunging prematurely on feint
+sr_58fd6478,ses_dac2c55d,2026-11-22T22:48:16Z,Gym - Free Weights,Barbell Overhead Press,Intermediate,86.4,None
+sr_a4d361ab,ses_dac2c55d,2026-11-22T22:51:04Z,Gym - Free Weights,Barbell Back Squat,Intermediate,82.5,Knee valgus out of the hole
+sr_d5b34ee3,ses_dac2c55d,2026-11-22T22:54:45Z,Gym - Free Weights,Conventional Deadlift,Intermediate,78.5,Lumbar flexion off the floor
+sr_8cae1f9f,ses_b15d5c9e,2026-11-23T11:35:08Z,Basketball,Defensive Slide,Intermediate,66.5,Crossing feet on lateral recovery
+sr_2c5864ca,ses_b15d5c9e,2026-11-23T11:37:44Z,Basketball,Defensive Slide,Intermediate,29.7,Partial camera frame occlusion
+sr_1f0bb850,ses_b15d5c9e,2026-11-23T11:48:00Z,Basketball,Defensive Slide,Intermediate,65.0,Crossing feet on lateral recovery
+sr_8f08dbee,ses_b15d5c9e,2026-11-23T11:56:32Z,Basketball,Defensive Slide,Intermediate,64.0,Crossing feet on lateral recovery
+sr_e8f98cc5,ses_261e08af,2026-11-23T13:14:36Z,Soccer,Instep Shot,Intermediate,85.8,None
+sr_b3506bc8,ses_261e08af,2026-11-23T13:22:21Z,Soccer,Instep Shot,Intermediate,91.2,None
+sr_ea3f0032,ses_261e08af,2026-11-23T13:31:24Z,Soccer,Instep Shot,Intermediate,90.2,None
+sr_5a0ac429,ses_09a5b4d3,2026-11-23T15:41:24Z,Basketball,Free Throw,Beginner,72.5,Inconsistent guide-hand release
+sr_60f1f6dc,ses_09a5b4d3,2026-11-23T15:44:30Z,Basketball,Free Throw,Beginner,74.1,Incomplete wrist follow-through
+sr_c7103bbc,ses_ad1f949d,2026-11-23T19:49:02Z,MMA,Jab-Cross Combo,,71.1,Telegraphing cross with rear shoulder
+sr_9e17f66b,ses_6f01acf1,2026-11-23T19:52:40Z,Golf,7-Iron Approach,Intermediate,88.0,Over-the-top downswing path
+sr_d0a32030,ses_ad1f949d,2026-11-23T19:53:40Z,MMA,Jab-Cross Combo,,74.8,Telegraphing cross with rear shoulder
+sr_2ef1b0b5,ses_6f01acf1,2026-11-23T19:55:14Z,Golf,7-Iron Approach,Intermediate,86.7,Early wrist release (casting)
+sr_3ca496f4,ses_ad1f949d,2026-11-23T19:59:13Z,MMA,Jab-Cross Combo,,77.2,Telegraphing cross with rear shoulder
+sr_c3cc0754,ses_6f01acf1,2026-11-23T20:00:18Z,Golf,7-Iron Approach,Intermediate,85.5,None
+sr_ba1c3424,ses_10be5e06,2026-11-23T20:46:58Z,Snowboarding,Switch Transition,Advanced,90.3,None
+sr_885015cf,ses_10be5e06,2026-11-23T20:49:19Z,Snowboarding,Switch Transition,Advanced,85.0,Stiff ankles
+sr_42908a3e,ses_d5deeb01,2026-11-23T21:52:34Z,Gym - Machines,Lat Pulldown,Intermediate,69.3,Pulling behind neck with forward head
+sr_b4cd705e,ses_d5deeb01,2026-11-23T22:00:51Z,Gym - Machines,Lat Pulldown,Intermediate,70.5,Excessive torso swing backward
+sr_815e3b7e,ses_d5deeb01,2026-11-23T22:08:18Z,Gym - Machines,Lat Pulldown,Intermediate,70.5,Excessive torso swing backward
+sr_da8cd2c3,ses_d5deeb01,2026-11-23T22:15:31Z,Gym - Machines,Cable Seated Row,Intermediate,73.6,Using momentum lean-back
+sr_f93afc89,ses_3ff87c30,2026-11-24T14:04:03Z,Gym - Bodyweight,Forearm Plank,Intermediate,65.5,Anterior pelvic tilt under fatigue
+sr_05c673c1,ses_ef10e27e,2026-11-24T15:21:47Z,Pickleball,Third-Shot Drop,Beginner,49.5,Hitting while moving forward
+sr_ea9bc761,ses_ef10e27e,2026-11-24T15:26:43Z,Pickleball,Third-Shot Drop,Beginner,55.5,Hitting while moving forward
+sr_a00f53b2,ses_fb4f7983,2026-11-24T18:20:42Z,Tennis,Forehand Topspin,,73.2,None
+sr_63b9c737,ses_fb4f7983,2026-11-24T18:31:34Z,Tennis,Forehand Topspin,,74.5,Arm-only swing without torso coil
+sr_fe0647f5,ses_c14668cb,2026-11-24T23:44:59Z,Snowboarding,Ollie Takeoff,Intermediate,76.8,Jumping with both feet simultaneously
+sr_8e427413,ses_d59a0316,2026-11-25T01:57:06Z,Golf,Putting Stroke,Intermediate,77.7,Head lifting before strike
+sr_85085807,ses_d59a0316,2026-11-25T02:00:55Z,Golf,Putting Stroke,Intermediate,80.4,Head lifting before strike
+sr_614443b6,ses_d59a0316,2026-11-25T02:10:10Z,Golf,Driver Swing,Intermediate,86.5,Early extension through impact
+sr_6e5be0e5,ses_d59a0316,2026-11-25T02:14:11Z,Golf,Putting Stroke,Intermediate,76.9,None
+sr_1eee6de8,ses_b9e34167,2026-11-25T18:01:26Z,Golf,Pitch Shot,Intermediate,78.5,Weight falling onto trail heel
+sr_375ff344,ses_b9e34167,2026-11-25T18:11:35Z,Golf,Pitch Shot,Intermediate,76.9,Weight falling onto trail heel
+sr_a17a30f4,ses_b9e34167,2026-11-25T18:15:31Z,Golf,Pitch Shot,Intermediate,83.4,None
+sr_7354d5c9,ses_b9e34167,2026-11-25T18:25:14Z,Golf,Pitch Shot,Intermediate,80.0,Weight falling onto trail heel
+sr_4095f1df,ses_372f910a,2026-11-25T19:39:50Z,Muay Thai,Teep Push Kick,Beginner,57.3,Low knee chamber
+sr_a0b22369,ses_372f910a,2026-11-25T19:42:29Z,Muay Thai,Teep Push Kick,Beginner,56.5,Insufficient hip thrust at extension
+sr_7c6978b2,ses_d2b93a68,2026-11-25T21:08:19Z,Basketball,Jump Shot,Beginner,55.8,Inconsistent guide-hand thumb flick
+sr_86c5bd71,ses_c3f5bdca,2026-11-25T22:28:22Z,Gym - Machines,Leg Press,Beginner,55.0,Lower back lifting off pad at bottom
+sr_78bc3b0a,ses_c3f5bdca,2026-11-25T22:35:33Z,Gym - Machines,Leg Press,Beginner,59.0,None
+sr_c98f95ce,ses_c3f5bdca,2026-11-25T22:38:55Z,Gym - Machines,Leg Press,Beginner,58.4,Lower back lifting off pad at bottom
+sr_0b128927,ses_b6fa1607,2026-11-26T00:00:55Z,Muay Thai,Clinch Knee Strike,Beginner,75.4,Elbows flaring outside control
+sr_99f5acde,ses_b6fa1607,2026-11-26T00:08:54Z,Muay Thai,Clinch Knee Strike,Beginner,76.3,Pulling opponent without hip drive
+sr_dee8b9f4,ses_b6fa1607,2026-11-26T00:15:09Z,Muay Thai,Clinch Knee Strike,Beginner,72.5,Elbows flaring outside control
+sr_8bedd5bf,ses_3832e749,2026-11-26T12:26:27Z,Golf,Driver Swing,Advanced,96.5,None
+sr_a2da5c67,ses_3832e749,2026-11-26T12:32:26Z,Golf,Driver Swing,Advanced,93.8,None
+sr_d7f44444,ses_ac23d47b,2026-11-26T22:33:52Z,Pilates,Teaser Hold,Beginner,68.2,None
+sr_c77874c3,ses_ac23d47b,2026-11-26T22:41:55Z,Pilates,Teaser Hold,Beginner,66.4,Elevated shoulders toward ears
+sr_87fd82b8,ses_ac23d47b,2026-11-26T22:50:07Z,Pilates,The Hundred,Beginner,74.4,Neck strain with dropped chin
+sr_33acc291,ses_f92c75af,2026-11-27T00:11:15Z,Gym - Machines,Lat Pulldown,Beginner,42.5,Excessive torso swing backward
+sr_7156fb49,ses_f92c75af,2026-11-27T00:15:18Z,Gym - Machines,Lat Pulldown,Beginner,45.0,Pulling behind neck with forward head
+sr_805d18fa,ses_f92c75af,2026-11-27T00:22:18Z,Gym - Machines,Lat Pulldown,Beginner,48.3,Pulling behind neck with forward head
+sr_5fdd7813,ses_be077c3d,2026-11-27T13:18:39Z,Swimming,Butterfly Undulation,Intermediate,77.0,Flat torso without chest press
+sr_7680a757,ses_be077c3d,2026-11-27T13:29:32Z,Swimming,Butterfly Undulation,Intermediate,78.2,None
+sr_1c6ae570,ses_b1dcf0c5,2026-11-27T15:40:35Z,Skiing,Tuck Position,Intermediate,83.7,Elbows flaring outside knees
