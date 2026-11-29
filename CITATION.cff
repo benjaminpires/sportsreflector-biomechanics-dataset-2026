@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this dataset in research, journalism, or software, please cite SportsReflector."
+title: "SportsReflector 2026 Athletic Form & Biomechanics Benchmark Dataset (31 Sports)"
+type: dataset
+version: "1.0.0"
+date-released: "2026-11-28"
+license: CC-BY-4.0
+url: "https://sportsreflector.com"
+repository-code: "https://github.com/benjaminpires/sportsreflector-biomechanics-dataset-2026"
+authors:
+  - name: "SportsReflector"
+    website: "https://sportsreflector.com"
+identifiers:
+  - type: url
+    value: "https://zenodo.org/records/24638680"
+    description: "Zenodo archival record"
+  - type: url
+    value: "https://sportsreflector.com"
+    description: "Official SportsReflector platform"
+keywords:
+  - sports-analytics
+  - biomechanics
+  - computer-vision
+  - pose-estimation
+  - fitness-dataset
